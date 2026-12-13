@@ -1,0 +1,417 @@
+{
+  "id": "dimas",
+  "name": "Dimasik",
+  "translations": false,
+  "days": [
+    {
+      "day": 1,
+      "type": "Radio Check",
+      "title": "Radio Check: Alpha to Zulu",
+      "icon": "📻",
+      "goal": "Warm-up: ICAO phonetic alphabet and radio numbers",
+      "instruction": { "en": "Let's start with a radio check. Choose the correct answer.", "ru": "" },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Radiotelephony numbers",
+          "text": "In ICAO radiotelephony some numbers sound different: **3** → TREE, **5** → FIFE, **9** → NIN-er, **1000** → TOUSAND.\nAltitudes in thousands: 5000 → “fife tousand”. Flight levels digit by digit: FL120 → “flight level one two zero”."
+        },
+        { "kind": "choice", "say": "Delta Mike Alpha", "q": "Which code did you hear?", "options": ["DMA", "DNA", "BMA"], "answer": 0 },
+        { "kind": "choice", "q": "How do you say runway 09 on the radio?", "options": ["runway zero niner", "runway nine", "runway zero nine-ty"], "answer": 0 },
+        { "kind": "choice", "q": "How do you say 3500 feet?", "options": ["tree tousand fife hundred", "thirty-five hundred", "tree fife zero zero"], "answer": 0, "explain": "ICAO standard: thousands and hundreds are said as **tree tousand fife hundred**. “Thirty-five hundred” is common in the US, but it isn't ICAO standard." },
+        { "kind": "choice", "q": "Your car's number plate ends in “KX”. How do you spell it on the radio?", "options": ["Kilo X-ray", "King Xerox", "Kilo Xylophone"], "answer": 0 },
+        { "kind": "choice", "q": "What does “Say again” mean?", "options": ["Repeat your last message.", "Speak louder.", "Change frequency."], "answer": 0 },
+        { "kind": "choice", "q": "Which word means “I will comply”?", "options": ["Wilco", "Roger", "Affirm"], "answer": 0, "explain": "**Roger** only means “I have received your message”. **Wilco** means “I understand and **will co**mply”. Saying “Roger wilco” is redundant." }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Match the Pairs",
+      "title": "Estate or Wagon?",
+      "icon": "🚗",
+      "goal": "Car vocabulary: British vs American English",
+      "instruction": { "en": "Your red Focus is an “estate” in the UK, but a “wagon” in the US. Match the British word with the American one.", "ru": "" },
+      "steps": [
+        {
+          "kind": "match",
+          "pairs": [["estate car", "station wagon"], ["boot", "trunk"], ["bonnet", "hood"], ["windscreen", "windshield"], ["number plate", "license plate"], ["petrol", "gas"]]
+        },
+        { "kind": "choice", "q": "An American says: “Pop the hood.” What should you open?", "options": ["the bonnet", "the boot", "the fuel cap"], "answer": 0 },
+        { "kind": "choice", "q": "In the UK, where do you put the Christmas tree for the drive home?", "options": ["in the boot", "in the hood", "in the glove box"], "answer": 0, "explain": "Or on the **roof rack** 🎄😉" },
+        { "kind": "gaps", "text": "It's freezing — I need to scrape the ice off the ___ before I drive.", "hint": "the glass in front of the driver (UK)", "answer": ["windscreen", "windshield"] }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Interactive Dialogue",
+      "title": "Cleared for Take-off",
+      "icon": "🛫",
+      "goal": "Standard phraseology: readbacks of clearances",
+      "instruction": { "en": "You are the pilot of SantaAir 2512. Choose the correct readback.", "ru": "" },
+      "steps": [
+        {
+          "kind": "dialogue",
+          "scene": "🎧 Tower frequency, Christmas Eve",
+          "lines": [
+            { "who": "Tower", "emoji": "🗼", "en": "SantaAir two five one two, hold short of runway two four." },
+            { "who": "You", "options": ["Holding short runway two four, SantaAir two five one two.", "Roger, SantaAir two five one two.", "Lining up runway two four, SantaAir two five one two."], "answer": 0, "explain": "“Hold short” instructions must be **read back**, not just acknowledged with “roger”." },
+            { "who": "Tower", "emoji": "🗼", "en": "SantaAir two five one two, line up and wait runway two four." },
+            { "who": "You", "options": ["Lining up and waiting runway two four, SantaAir two five one two.", "Cleared for take-off runway two four, SantaAir two five one two.", "Wilco, holding position."], "answer": 0, "explain": "**Line up and wait** means: enter the runway and stop. You are not cleared for take-off yet." },
+            { "who": "Tower", "emoji": "🗼", "en": "SantaAir two five one two, wind two four zero degrees eight knots, runway two four, cleared for take-off." },
+            { "who": "You", "options": ["Runway two four, cleared for take-off, SantaAir two five one two.", "Wind two four zero, eight knots, SantaAir two five one two.", "Ready for departure, SantaAir two five one two."], "answer": 0, "explain": "Read back the runway and the clearance. You don't need to read back the wind." },
+            { "who": "Tower", "emoji": "🗼", "en": "SantaAir two five one two, contact departure one two six decimal fife. Merry Christmas!" },
+            { "who": "You", "options": ["One two six decimal fife, SantaAir two five one two. Merry Christmas!", "Contact departure, bye!", "Roger, changing frequency."], "answer": 0, "explain": "A frequency change must be read back with the frequency." }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Reading",
+      "title": "Winter METAR",
+      "icon": "🌨️",
+      "goal": "Decoding a METAR: wind, visibility, weather, clouds, temperature, QNH",
+      "instruction": { "en": "Decode the weather report for Sheremetyevo and answer the questions.", "ru": "" },
+      "steps": [
+        {
+          "kind": "read",
+          "title": "UUEE 241230Z 24008KT 9999 -SN BKN015 M04/M06 Q1012",
+          "text": [
+            { "en": "UUEE — Moscow Sheremetyevo. 241230Z — the 24th of the month, 12:30 UTC." },
+            { "en": "24008KT — wind from 240 degrees at 8 knots. 9999 — visibility 10 km or more." },
+            { "en": "-SN — light snow. BKN015 — broken clouds at 1,500 feet." },
+            { "en": "M04/M06 — temperature minus 4, dew point minus 6. Q1012 — QNH 1012 hectopascals." }
+          ],
+          "questions": [
+            { "q": "Where is the wind coming from?", "options": ["from 240°", "towards 240°", "from 080°"], "answer": 0, "explain": "Wind direction in a METAR is always the direction the wind is blowing **from**." },
+            { "q": "What does “-SN” mean?", "options": ["light snow", "no snow", "heavy snow"], "answer": 0, "explain": "**-** = light, no sign = moderate, **+** = heavy." },
+            { "q": "What is the cloud base?", "options": ["1,500 ft", "15,000 ft", "150 ft"], "answer": 0, "explain": "Cloud height is given in hundreds of feet: 015 × 100 = 1,500 ft." },
+            { "q": "What is the temperature?", "options": ["−4 °C", "+4 °C", "−6 °C"], "answer": 0, "explain": "**M** = minus. The second number (M06) is the dew point." }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Which change in the next METAR would be the worst news for de-icing crews?",
+          "options": ["-SN → +SN", "BKN015 → SCT030", "9999 → CAVOK"],
+          "answer": 0,
+          "explain": "+SN = heavy snow: more contamination on the wings and shorter holdover times."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Fill in the Gaps",
+      "title": "Gadget Garage",
+      "icon": "🔌",
+      "goal": "Vocabulary: car gadgets and accessories",
+      "instruction": { "en": "Your Focus needs some winter upgrades. Type the missing gadget.", "ru": "" },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Gadget words",
+          "words": [
+            { "en": "dash cam", "ru": "видеорегистратор", "emoji": "📹" },
+            { "en": "jump starter", "ru": "пусковое устройство (бустер)", "emoji": "⚡" },
+            { "en": "phone mount", "ru": "держатель для телефона", "emoji": "📱" },
+            { "en": "roof box", "ru": "бокс на крышу", "emoji": "📦" },
+            { "en": "tyre inflator", "ru": "компрессор для шин", "emoji": "🛞" },
+            { "en": "OBD scanner", "ru": "диагностический сканер", "emoji": "🔍" }
+          ]
+        },
+        { "kind": "gaps", "text": "It's minus 25 and the battery is dead. Luckily, I have a ___ in the boot.", "answer": "jump starter", "explain": "A **jump starter** is a portable battery that starts your car without another car." },
+        { "kind": "gaps", "text": "The ___ recorded the whole accident, so the insurance company believed me.", "answer": ["dash cam", "dashcam", "dashboard camera"] },
+        { "kind": "gaps", "text": "The check-engine light is on. Let's plug in the ___ and read the error code.", "answer": ["OBD scanner", "OBD2 scanner", "OBD-II scanner", "OBD reader"] },
+        { "kind": "gaps", "text": "We need more space for the skis and the presents — let's put a ___ on top of the car.", "answer": ["roof box", "roofbox", "cargo box"] },
+        { "kind": "gaps", "text": "Tyre pressure drops in cold weather, so I keep a small ___ in the car.", "answer": ["tyre inflator", "tire inflator", "air compressor", "compressor"] },
+        { "kind": "choice", "q": "Which gadget helps you use Yandex Navigator safely while driving?", "options": ["a phone mount", "a roof box", "a jump starter"], "answer": 0 }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Multiple Choice",
+      "title": "Take Off, Touch Down, Break Down",
+      "icon": "🔁",
+      "goal": "Phrasal verbs from aviation and driving",
+      "instruction": { "en": "Choose the right phrasal verb.", "ru": "" },
+      "steps": [
+        { "kind": "choice", "q": "We had to ___ because of a bird strike on the runway.", "options": ["go around", "take over", "pull up"], "answer": 0, "explain": "**Go around** — abort the landing and climb away." },
+        { "kind": "choice", "q": "The aircraft ___ at 23:58 — just in time for New Year.", "options": ["touched down", "took up", "landed off"], "answer": 0 },
+        { "kind": "choice", "q": "My car ___ on the motorway and I had to call a tow truck.", "options": ["broke down", "broke up", "broke out"], "answer": 0 },
+        { "kind": "choice", "q": "Can we stop at the petrol station? I need to ___.", "options": ["fill up", "fill in", "pick up"], "answer": 0 },
+        { "kind": "choice", "q": "A police car flashed its lights, so I ___ to the side of the road.", "options": ["pulled over", "pulled off", "turned up"], "answer": 0 },
+        { "kind": "choice", "q": "The engines are running. We're waiting for clearance to ___.", "options": ["take off", "set off", "get off"], "answer": 0 },
+        { "kind": "choice", "q": "Delays at the hub ___ the whole network.", "options": ["knocked on to", "had a knock-on effect on", "knocked down"], "answer": 1, "explain": "**A knock-on effect** — an indirect result that spreads further." }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Christmas Mystery",
+      "title": "The Strange Noise",
+      "icon": "🕵️",
+      "goal": "Modals of deduction: must / might / can't (be / have been)",
+      "instruction": { "en": "Something is wrong with the Focus on the way to a New Year party. Be the detective.", "ru": "" },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Deduction",
+          "text": "**must** — I'm sure it's true: It **must be** the battery.\n**might / could** — maybe: It **might be** the belt.\n**can't** — I'm sure it's NOT true: It **can't be** the fuel — the tank is full.\nPast: **must have / might have / can't have + V3**."
+        },
+        {
+          "kind": "read",
+          "title": "Clues",
+          "text": [
+            { "en": "It's −20 °C. The car started slowly this morning." },
+            { "en": "On the motorway, a high squealing noise appears every time the heater and the heated seats are on." },
+            { "en": "The fuel tank is full: you filled up yesterday." },
+            { "en": "The battery warning light flickers for a second when the noise starts." }
+          ],
+          "questions": [
+            { "q": "The fuel ___ be the problem — the tank is full.", "options": ["can't", "must", "might"], "answer": 0 },
+            { "q": "A squeal + battery light + heavy electrical load. It ___ be the alternator belt slipping.", "options": ["must", "can't", "mustn't"], "answer": 0, "explain": "All the clues point to it, so we're almost sure: **must**." },
+            { "q": "The car started slowly. The cold ___ have weakened the battery too.", "options": ["might", "can't", "must not to"], "answer": 0, "explain": "Possible, but not certain → **might have** + V3." }
+          ]
+        },
+        { "kind": "gaps", "text": "Someone ___ my car — there's a new scratch on the door! (must / hit)", "answer": ["must have hit", "must've hit"], "explain": "Past deduction: **must have + V3**." },
+        { "kind": "gaps", "text": "You ___ the lights on all night — the battery would be totally dead. (can't / leave)", "answer": ["can't have left", "cannot have left", "couldn't have left"] }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Listening",
+      "title": "ATIS Information Charlie",
+      "icon": "🎧",
+      "goal": "Listening for numbers and key information in an ATIS broadcast",
+      "instruction": { "en": "Listen to the ATIS and note down the information.", "ru": "" },
+      "steps": [
+        {
+          "kind": "listen",
+          "audio": [
+            { "en": "This is Pulkovo information Charlie, recorded at one four three zero." },
+            { "en": "Runway in use: two eight right." },
+            { "en": "Wind three one zero degrees, one two knots, gusting two two." },
+            { "en": "Visibility one thousand two hundred metres in moderate snow." },
+            { "en": "Temperature minus seven, dew point minus nine. QNH one zero zero four." },
+            { "en": "Runway two eight right: braking action medium. De-icing in progress at stand two zero." },
+            { "en": "Advise on initial contact you have information Charlie." }
+          ],
+          "questions": [
+            { "q": "Which runway is in use?", "options": ["28R", "28L", "10R"], "answer": 0 },
+            { "q": "What are the maximum gusts?", "options": ["22 knots", "12 knots", "31 knots"], "answer": 0 },
+            { "q": "What is the visibility?", "options": ["1,200 m", "12 km", "200 m"], "answer": 0 },
+            { "q": "What is the QNH?", "options": ["1004", "1040", "1014"], "answer": 0 },
+            { "q": "What must pilots say on first contact?", "options": ["that they have information Charlie", "their stand number", "the temperature"], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Spot the Mistake",
+      "title": "Technical Log",
+      "icon": "🔧",
+      "goal": "Passive voice and tenses in technical reports",
+      "instruction": { "en": "An engineer wrote these technical log entries in a hurry. Find the mistake in each.", "ru": "" },
+      "steps": [
+        { "kind": "mistake", "sentence": "The left main wheel was replace during the night stop.", "wrong": "replace", "correct": "The left main wheel was replaced during the night stop.", "explain": "Passive: was + **V3** (replaced)." },
+        { "kind": "mistake", "sentence": "The aircraft has been de-iced at 06:40 with Type I fluid.", "wrong": "has", "correct": "The aircraft was de-iced at 06:40 with Type I fluid.", "explain": "A specific time in the past (at 06:40) → Past Simple: **was** de-iced." },
+        { "kind": "mistake", "sentence": "No damage were found on the leading edge.", "wrong": "were", "correct": "No damage was found on the leading edge.", "explain": "**Damage** is uncountable → **was**." },
+        { "kind": "mistake", "sentence": "The APU is inspecting by the night shift right now.", "wrong": "inspecting", "correct": "The APU is being inspected by the night shift right now.", "explain": "Present Continuous passive: is **being inspected**." },
+        { "kind": "mistake", "sentence": "The fault could not been reproduced on the ground.", "wrong": "been", "correct": "The fault could not be reproduced on the ground.", "explain": "Modal passive: could not **be** + V3." },
+        { "kind": "mistake", "sentence": "Since 2024, all ground vehicles have equipped with GPS trackers.", "wrong": "have", "correct": "Since 2024, all ground vehicles have been equipped with GPS trackers.", "explain": "Present Perfect passive: have **been** + V3." }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Speaking",
+      "title": "Read It Back",
+      "icon": "🎙️",
+      "goal": "Speaking: clear radiotelephony readbacks with ICAO numbers",
+      "instruction": { "en": "Listen to each ATC instruction and record your readback, like on a real frequency.", "ru": "" },
+      "steps": [
+        {
+          "kind": "speak",
+          "task": { "en": "You are “SantaAir two five one two”. Press 🔊, listen to each instruction, then record all four readbacks in one go.", "ru": "" },
+          "questions": [
+            { "en": "SantaAir two five one two, climb flight level one two zero, turn left heading three three zero.", "hint": "Climb FL120, left heading 330, call sign" },
+            { "en": "SantaAir two five one two, squawk four six two one.", "hint": "Squawk 4621, call sign" },
+            { "en": "SantaAir two five one two, descend to altitude fife tousand feet, QNH one zero one two.", "hint": "Descend 5000 ft, QNH 1012, call sign" },
+            { "en": "SantaAir two five one two, reduce speed to two two zero knots, contact approach one one niner decimal tree.", "hint": "Speed 220, frequency 119.3, call sign" }
+          ],
+          "model": [
+            { "en": "Climb flight level one two zero, left heading three three zero, SantaAir two five one two." },
+            { "en": "Squawk four six two one, SantaAir two five one two." },
+            { "en": "Descend altitude fife tousand feet, QNH one zero one two, SantaAir two five one two." },
+            { "en": "Reduce speed two two zero knots, one one niner decimal tree, SantaAir two five one two." }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Reading",
+      "title": "Orange or Green?",
+      "icon": "🧊",
+      "goal": "Reading for detail: True / False / Not stated (aircraft de-icing)",
+      "instruction": { "en": "Read about aircraft de-icing. Are the statements True, False or Not stated?", "ru": "" },
+      "steps": [
+        {
+          "kind": "read",
+          "title": "De-icing and anti-icing",
+          "text": [
+            { "en": "Before take-off, wings must be clean: even a thin layer of frost can reduce lift." },
+            { "en": "De-icing removes snow and ice. It is usually done with Type I fluid, which is heated and often coloured orange." },
+            { "en": "Anti-icing protects the aircraft for a limited time after that. Type IV fluid, usually green, is thicker and stays on the wings until take-off." },
+            { "en": "The time the fluid protects the aircraft is called the holdover time. It depends on the fluid, the temperature and the type of precipitation." },
+            { "en": "If the holdover time runs out before take-off, the crew must not depart without another check, and the aircraft may need to be treated again." }
+          ],
+          "questions": [
+            { "q": "A thin layer of frost on the wings is not dangerous.", "options": ["True", "False", "Not stated"], "answer": 1 },
+            { "q": "Type I fluid is used hot.", "options": ["True", "False", "Not stated"], "answer": 0 },
+            { "q": "Type IV fluid is cheaper than Type I.", "options": ["True", "False", "Not stated"], "answer": 2, "explain": "Prices aren't mentioned in the text." },
+            { "q": "Holdover time is the same in all weather conditions.", "options": ["True", "False", "Not stated"], "answer": 1 },
+            { "q": "If the holdover time expires, the aircraft may need another treatment.", "options": ["True", "False", "Not stated"], "answer": 0 }
+          ]
+        },
+        { "kind": "choice", "q": "What's the car equivalent of anti-icing?", "options": ["spraying de-icer and covering the windscreen overnight", "driving faster", "turning the music up"], "answer": 0, "explain": "Protect it before the ice forms 😉" }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Fill in the Gaps",
+      "title": "Winter Driving Rules",
+      "icon": "❄️",
+      "goal": "Conditionals 0, 1, 2 with winter driving tips",
+      "instruction": { "en": "Type the correct form of the verb in brackets.", "ru": "" },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Conditionals",
+          "text": "**Zero** — facts: If you **brake** hard on ice, the car **skids**.\n**First** — real future: If it **snows** tonight, I**'ll leave** earlier.\n**Second** — imaginary: If I **had** a hangar, I**'d keep** the Focus there all winter."
+        },
+        { "kind": "gaps", "text": "If water freezes in the washer tank, the pump ___ work. (not / work)", "answer": ["doesn't", "does not", "won't", "will not"], "explain": "Zero conditional (a fact): doesn't work. First conditional (won't) is also fine." },
+        { "kind": "gaps", "text": "If the temperature ___ below −15 tonight, I'll put the car in the garage. (drop)", "answer": "drops", "explain": "First conditional: if + Present Simple." },
+        { "kind": "gaps", "text": "If I ___ you, I'd change to winter tyres right now. (be)", "answer": ["were", "was"], "explain": "**If I were you** — classic advice." },
+        { "kind": "gaps", "text": "If I won the lottery, I ___ a vintage Ford Mustang. (buy)", "answer": ["would buy", "'d buy"] },
+        { "kind": "gaps", "text": "If you don't scrape all the ice off, the police ___ you. (stop)", "answer": ["will stop", "'ll stop", "might stop", "may stop", "can stop"] },
+        { "kind": "choice", "q": "Which sentence is correct?", "options": ["If it snows, the flight might be delayed.", "If it will snow, the flight might be delayed.", "If it snowed, the flight might be delay."], "answer": 0 }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Reading",
+      "title": "Tracking Santa",
+      "icon": "🎅",
+      "goal": "Reading: a true Christmas aviation story; past tenses",
+      "instruction": { "en": "Read the true story behind “NORAD Tracks Santa” and answer the questions.", "ru": "" },
+      "steps": [
+        {
+          "kind": "read",
+          "title": "How the military started tracking Santa",
+          "text": [
+            { "en": "In December 1955, a newspaper advertisement in Colorado Springs invited children to call Santa. But the phone number was printed incorrectly." },
+            { "en": "Instead of Santa, the children reached the operations centre of CONAD, the Continental Air Defense Command." },
+            { "en": "Colonel Harry Shoup, who was on duty that night, realised what had happened. Instead of hanging up, he told his staff to check the radar and give the children Santa's current position." },
+            { "en": "In 1958, CONAD was replaced by NORAD, which kept the tradition." },
+            { "en": "Today, volunteers answer thousands of calls on Christmas Eve, and millions of people follow Santa's flight online." }
+          ],
+          "questions": [
+            { "q": "Why did children call the air defence centre?", "options": ["The phone number in the ad was wrong.", "They wanted to report a UFO.", "The colonel invited them on the radio."], "answer": 0 },
+            { "q": "What did Colonel Shoup do?", "options": ["He gave the children Santa's “position”.", "He hung up the phone.", "He called the newspaper."], "answer": 0 },
+            { "q": "When did NORAD take over the tradition?", "options": ["in 1958", "in 1955", "in 1985"], "answer": 0 },
+            { "q": "“He realised what **had happened**.” Why is the Past Perfect used here?", "options": ["The mistake happened before he realised it.", "It's a future action.", "It's a habit."], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Unscramble the Sentence",
+      "title": "What Did the Controller Say?",
+      "icon": "🗣️",
+      "goal": "Reported speech: instructions and questions",
+      "instruction": { "en": "You're telling the captain what ATC said. Build the reported sentences.", "ru": "" },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Reporting ATC",
+          "text": "Instruction → **told us to** + verb: “Hold short.” → She told us **to hold short**.\nNegative → **told us not to**.\nQuestion → **asked (us) if / what / when** + normal word order: “Are you ready?” → He asked **if we were ready**."
+        },
+        { "kind": "order", "answer": "The controller told us to hold short of runway two four." },
+        { "kind": "order", "answer": "She told us not to enter the runway." },
+        { "kind": "order", "answer": "Ground asked if we were ready to taxi." },
+        { "kind": "order", "answer": "They asked what our fuel endurance was." },
+        { "kind": "mistake", "sentence": "Approach asked us how many passengers did we have on board.", "wrong": "did", "correct": "Approach asked us how many passengers we had on board.", "explain": "Reported questions: no **did**, normal word order." }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Multiple Choice",
+      "title": "Mayday or Pan-Pan?",
+      "icon": "🚨",
+      "goal": "Emergency phraseology and squawk codes",
+      "instruction": { "en": "Choose the correct emergency procedure.", "ru": "" },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Distress vs urgency",
+          "text": "**MAYDAY, MAYDAY, MAYDAY** — distress: grave and imminent danger, immediate help needed.\n**PAN-PAN, PAN-PAN, PAN-PAN** — urgency: a serious situation, but no immediate danger.\nSquawk **7700** — emergency, **7600** — radio failure, **7500** — unlawful interference."
+        },
+        { "kind": "choice", "q": "An engine fire that cannot be put out. Which call?", "options": ["MAYDAY", "PAN-PAN", "Request priority"], "answer": 0 },
+        { "kind": "choice", "q": "A passenger is seriously ill and you need to land soon. Which call?", "options": ["PAN-PAN", "MAYDAY", "Wilco"], "answer": 0, "explain": "Urgent, but the aircraft itself isn't in immediate danger → **PAN-PAN** (some crews use MAYDAY if the passenger's life is in danger)." },
+        { "kind": "choice", "q": "Your radio fails completely. Which code do you squawk?", "options": ["7600", "7700", "7500"], "answer": 0 },
+        { "kind": "choice", "q": "How many times do you say “Mayday” at the start of the message?", "options": ["three times", "once", "twice"], "answer": 0 },
+        { "kind": "choice", "q": "Which is the correct order in a Mayday message?", "options": ["call sign → nature of emergency → intentions", "intentions → weather → call sign", "fuel → passengers → call sign"], "answer": 0 },
+        { "kind": "choice", "q": "And the car version: your Focus breaks down on a motorway at night. What do you do first?", "options": ["Turn on the hazard lights and put out the warning triangle.", "Open the bonnet and start repairing.", "Stay in the car and wait for the morning."], "answer": 0 }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Writing",
+      "title": "Santa's Sleigh Upgrade",
+      "icon": "🛷",
+      "goal": "Creative writing: second conditional + aviation and car vocabulary",
+      "instruction": { "en": "Santa has hired you as Chief Engineer. Write your upgrade plan for his sleigh.", "ru": "" },
+      "steps": [
+        {
+          "kind": "write",
+          "task": { "en": "Write 70–100 words. Explain which gadgets and systems you would add to Santa's sleigh and why. Use the second conditional (If I were…, I would…) and at least four words from this December.", "ru": "" },
+          "words": [
+            { "en": "dash cam" }, { "en": "de-icing" }, { "en": "transponder" }, { "en": "holdover time" }, { "en": "roof box" }, { "en": "jump starter" }, { "en": "go around" }
+          ],
+          "frame": "Dear Santa,\n\nIf I were your Chief Engineer, I would …\n\n\nBest regards,\nDimasik",
+          "minWords": 70,
+          "maxWords": 120,
+          "model": [
+            { "en": "If I were your Chief Engineer, I would start with a transponder, so that ATC could see you on radar. I would also install a heated de-icing system on the runners — Type I fluid would freeze the reindeer! A big roof box would give you more space for presents, and a dash cam would record the best moments. Finally, if the sleigh broke down over Siberia, a jump starter would save Christmas." }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "Final Approach",
+      "icon": "🎆",
+      "goal": "Review: phraseology, METAR, car vocabulary, grammar",
+      "instruction": { "en": "Final approach to 2027! Last checks before landing.", "ru": "" },
+      "steps": [
+        { "kind": "choice", "q": "“Roger” means…", "options": ["I have received all of your last message.", "I will comply.", "Yes."], "answer": 0 },
+        { "kind": "choice", "q": "How do you read “FL290”?", "options": ["flight level two niner zero", "flight level twenty-nine hundred", "two nine zero feet"], "answer": 0 },
+        { "kind": "choice", "q": "What is “BKN008” in a METAR?", "options": ["broken clouds at 800 ft", "visibility 800 m", "wind 8 knots"], "answer": 0 },
+        { "kind": "gaps", "text": "In the US, the boot of your Focus is called the ___.", "answer": "trunk" },
+        { "kind": "gaps", "text": "The aircraft ___ with Type IV fluid twenty minutes ago. (anti-ice, passive)", "answer": ["was anti-iced", "was anti iced"] },
+        { "kind": "choice", "q": "The car won't start and the lights are very dim. It ___ be the battery.", "options": ["must", "can't", "mustn't"], "answer": 0 },
+        { "kind": "order", "answer": "The tower told us to go around." },
+        { "kind": "choice", "say": "SantaAir two five one two, runway two four, cleared to land. Happy New Year!", "q": "What should you read back?", "options": ["Runway two four, cleared to land, SantaAir two five one two.", "Happy New Year, SantaAir two five one two.", "Roger."], "answer": 0 }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Dimasik,\nseventeen days — from “radio check” to “cleared to land”! You decoded METARs, read back clearances, solved the mystery of the strange noise and designed a new sleigh for Santa.\nThank you for being my favourite co-pilot. I wish you smooth flights, CAVOK skies, a Focus that always starts first time — and a very happy New Year together. ✈️🚗❤️",
+      "ru": ""
+    },
+    "signature": "With love ❤️"
+  }
+}

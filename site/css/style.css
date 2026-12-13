@@ -13,6 +13,7 @@
 .theme-lantern   { --bg1: #0e1d26; --bg2: #1d4a57; --door: #c0392b; --door2: #8e2a20; --accent: #e85d04; --accent2: #ffd166; }
 .theme-evergreen { --bg1: #0b2416; --bg2: #1d5235; --door: #2d6a4f; --door2: #1b4332; --accent: #c1121f; --accent2: #ffd166; }
 .theme-frost     { --bg1: #0a1128; --bg2: #24395c; --door: #3d5a80; --door2: #293e5c; --accent: #5e81ac; --accent2: #e0e6ed; }
+.theme-runway    { --bg1: #070d1a; --bg2: #1b2a44; --door: #b3202a; --door2: #7d1219; --accent: #e10600; --accent2: #ffcf3f; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--bg1); }
