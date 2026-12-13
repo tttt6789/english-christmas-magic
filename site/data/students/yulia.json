@@ -1,0 +1,1999 @@
+{
+  "id": "yulia",
+  "name": "Yulia",
+  "translations": true,
+  "days": [
+    {
+      "day": 1,
+      "type": "Vocabulary Quiz",
+      "title": "Countries Around the World",
+      "icon": "🌍",
+      "goal": "Повторяем: страны и национальности, I am from…",
+      "instruction": {
+        "en": "Where are these travellers from?",
+        "ru": "Откуда эти путешественники?"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Country → nationality",
+          "words": [
+            {
+              "en": "Italy → Italian",
+              "ru": "Италия → итальянец / итальянка",
+              "emoji": "🇮🇹"
+            },
+            {
+              "en": "Spain → Spanish",
+              "ru": "Испания → испанец / испанка",
+              "emoji": "🇪🇸"
+            },
+            {
+              "en": "France → French",
+              "ru": "Франция → француз / француженка",
+              "emoji": "🇫🇷"
+            },
+            {
+              "en": "Germany → German",
+              "ru": "Германия → немец / немка",
+              "emoji": "🇩🇪"
+            },
+            {
+              "en": "Russia → Russian",
+              "ru": "Россия → русский / русская",
+              "emoji": "🇷🇺"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I am from Russia. I am Russian.",
+              "ru": "Я из России. Я русская."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🗼🥐",
+          "q": "Paris is in…",
+          "options": [
+            "France",
+            "Spain",
+            "Italy"
+          ],
+          "answer": 0,
+          "ru": "Париж находится во Франции."
+        },
+        {
+          "kind": "choice",
+          "pic": "🍕🇮🇹",
+          "q": "Marco is from Italy. He is ___.",
+          "options": [
+            "Italian",
+            "Italy",
+            "French"
+          ],
+          "answer": 0,
+          "explain": "**Italy** — страна, **Italian** — национальность.",
+          "ru": "Марко из Италии. Он итальянец."
+        },
+        {
+          "kind": "choice",
+          "pic": "🇪🇸💃",
+          "q": "Carmen is ___. She is from Spain.",
+          "options": [
+            "Spanish",
+            "Spain",
+            "German"
+          ],
+          "answer": 0,
+          "ru": "Кармен — испанка. Она из Испании."
+        },
+        {
+          "kind": "choice",
+          "pic": "🇩🇪🥨",
+          "q": "Hans is from ___. He is German.",
+          "options": [
+            "Germany",
+            "German",
+            "France"
+          ],
+          "answer": 0,
+          "explain": "После **from** — страна: from Germany.",
+          "ru": "Ханс из Германии. Он немец."
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "Italy",
+              "Italian 🇮🇹"
+            ],
+            [
+              "Spain",
+              "Spanish 🇪🇸"
+            ],
+            [
+              "France",
+              "French 🇫🇷"
+            ],
+            [
+              "Germany",
+              "German 🇩🇪"
+            ],
+            [
+              "Russia",
+              "Russian 🇷🇺"
+            ]
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "I am from Russia.",
+          "ru": "Я из России."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Interactive Dialogue",
+      "title": "Passport Control",
+      "icon": "🛂",
+      "goal": "Повторяем: приветствие, знакомство, Where are you from? Вводим: passport, tourist, holiday",
+      "instruction": {
+        "en": "You are at passport control in Rome. Answer the officer.",
+        "ru": "Ты на паспортном контроле в Риме. Ответь сотруднику."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "New words",
+          "words": [
+            {
+              "en": "passport",
+              "ru": "паспорт",
+              "emoji": "🛂"
+            },
+            {
+              "en": "tourist",
+              "ru": "турист(ка)",
+              "emoji": "📸"
+            },
+            {
+              "en": "holiday",
+              "ru": "отпуск, каникулы",
+              "emoji": "🏖️"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I am a tourist.",
+              "ru": "Я туристка."
+            },
+            {
+              "en": "I am on holiday.",
+              "ru": "Я в отпуске."
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "scene": "✈️🇮🇹 Rome Airport",
+          "lines": [
+            {
+              "who": "Officer",
+              "emoji": "👮",
+              "en": "Good morning! Passport, please.",
+              "ru": "Доброе утро! Паспорт, пожалуйста."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Good morning! Here you are.",
+                "Good night! Here you are.",
+                "Goodbye! Here you are."
+              ],
+              "answer": 0,
+              "explain": "Утром здороваемся: **Good morning!** Good night — «спокойной ночи», goodbye — «до свидания».",
+              "ru": "Доброе утро! Вот, пожалуйста."
+            },
+            {
+              "who": "Officer",
+              "emoji": "👮",
+              "en": "What's your name?",
+              "ru": "Как вас зовут?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "My name is Yulia.",
+                "I name is Yulia.",
+                "My name Yulia."
+              ],
+              "answer": 0,
+              "explain": "**My name is** + имя. Без **is** нельзя.",
+              "ru": "Меня зовут Юлия."
+            },
+            {
+              "who": "Officer",
+              "emoji": "👮",
+              "en": "Where are you from?",
+              "ru": "Откуда вы?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "I'm from Russia.",
+                "I'm Russia.",
+                "I from Russia."
+              ],
+              "answer": 0,
+              "explain": "**I'm from** + страна. I'm Russia = «Я — Россия» 😄",
+              "ru": "Я из России."
+            },
+            {
+              "who": "Officer",
+              "emoji": "👮",
+              "en": "Are you a tourist?",
+              "ru": "Вы турист?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, I am. I'm on holiday.",
+                "Yes, I do. I'm on holiday.",
+                "Yes, I'm. I'm on holiday."
+              ],
+              "answer": 0,
+              "explain": "Вопрос с **Are you…?** → ответ **Yes, I am.** Сокращать в конце нельзя: не «Yes, I'm».",
+              "ru": "Да. Я в отпуске."
+            },
+            {
+              "who": "Officer",
+              "emoji": "👮",
+              "en": "Welcome to Italy! Merry Christmas!",
+              "ru": "Добро пожаловать в Италию! С Рождеством!"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thank you! Merry Christmas!",
+                "You're welcome!",
+                "Sorry!"
+              ],
+              "answer": 0,
+              "ru": "Спасибо! С Рождеством!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "“Where are you from?” — what is the question about?",
+          "qRu": "О чём вопрос «Where are you from?»",
+          "options": [
+            "your country 🌍",
+            "your name 📛",
+            "your hotel 🏨"
+          ],
+          "optionsRu": [
+            "твоя страна",
+            "твоё имя",
+            "твой отель"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "I am a tourist from Russia.",
+          "ru": "Я туристка из России."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Fill in the Gaps",
+      "title": "Am, Is or Are? At the Airport",
+      "icon": "🧳",
+      "goal": "Повторяем: глагол to be (am / is / are)",
+      "instruction": {
+        "en": "Choose am, is or are.",
+        "ru": "Выбери am, is или are."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "To be",
+          "text": "**I am** (I'm)\n**he / she / it is** (he's, she's, it's)\n**you / we / they are** (you're, we're, they're)",
+          "examples": [
+            {
+              "en": "I am at the airport.",
+              "ru": "Я в аэропорту."
+            },
+            {
+              "en": "The plane is big.",
+              "ru": "Самолёт большой."
+            },
+            {
+              "en": "We are tourists.",
+              "ru": "Мы туристы."
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🙋‍♀️✈️",
+          "text": "I ___ at the airport.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": "am",
+          "explain": "С **I** — всегда **am**.",
+          "ru": "Я в аэропорту."
+        },
+        {
+          "kind": "gaps",
+          "pic": "🛫",
+          "text": "The plane ___ big.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": "is",
+          "explain": "the plane = **it** → **is**.",
+          "ru": "Самолёт большой."
+        },
+        {
+          "kind": "gaps",
+          "pic": "👫",
+          "text": "We ___ tourists.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": "are",
+          "explain": "**we** → **are**.",
+          "ru": "Мы туристы."
+        },
+        {
+          "kind": "gaps",
+          "pic": "👩‍✈️",
+          "text": "She ___ a pilot. She is from Spain.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "is",
+          "explain": "**she** → **is**. (pilot — пилот)",
+          "ru": "Она пилот. Она из Испании."
+        },
+        {
+          "kind": "gaps",
+          "pic": "🧳🧳",
+          "text": "My bags ___ heavy.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": "are",
+          "explain": "bags (много) = **they** → **are**. (heavy — тяжёлый)",
+          "ru": "Мои сумки тяжёлые."
+        },
+        {
+          "kind": "gaps",
+          "pic": "❓",
+          "text": "___ you from Germany?",
+          "options": [
+            "Are",
+            "Is",
+            "Am"
+          ],
+          "answer": "Are",
+          "explain": "Вопрос: **Are you**…?",
+          "ru": "Вы из Германии?"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Listening",
+      "title": "Flight Numbers",
+      "icon": "🔢",
+      "goal": "Повторяем: числа. Вводим: flight, gate, seat",
+      "instruction": {
+        "en": "Listen to the airport announcements. Choose the numbers.",
+        "ru": "Послушай объявления в аэропорту. Выбери числа."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Airport words",
+          "words": [
+            {
+              "en": "flight",
+              "ru": "рейс",
+              "emoji": "✈️"
+            },
+            {
+              "en": "gate",
+              "ru": "выход на посадку",
+              "emoji": "🚪"
+            },
+            {
+              "en": "seat",
+              "ru": "место (в самолёте)",
+              "emoji": "💺"
+            }
+          ],
+          "examples": [
+            {
+              "en": "Flight 25 to Paris is at gate 7.",
+              "ru": "Рейс 25 в Париж — выход 7."
+            },
+            {
+              "en": "My seat is 14.",
+              "ru": "Моё место — 14."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "say": "Flight twelve to Rome. Gate five.",
+          "q": "What gate is it?",
+          "qRu": "Какой выход?",
+          "options": [
+            "5",
+            "15",
+            "12"
+          ],
+          "answer": 0,
+          "ru": "Рейс 12 в Рим. Выход 5."
+        },
+        {
+          "kind": "choice",
+          "say": "Flight thirty to Madrid. Gate nine.",
+          "q": "What flight is it?",
+          "qRu": "Какой рейс?",
+          "options": [
+            "30",
+            "13",
+            "9"
+          ],
+          "answer": 0,
+          "explain": "**thirty** = 30, **thirteen** = 13. Слушай конец слова: -ty или -teen.",
+          "ru": "Рейс 30 в Мадрид. Выход 9."
+        },
+        {
+          "kind": "choice",
+          "say": "Your seat is fourteen.",
+          "q": "What is the seat?",
+          "qRu": "Какое место?",
+          "options": [
+            "14",
+            "40",
+            "4"
+          ],
+          "answer": 0,
+          "explain": "**fourteen** = 14, **forty** = 40.",
+          "ru": "Ваше место — 14."
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Hello, passengers!",
+              "ru": "Здравствуйте, пассажиры!"
+            },
+            {
+              "en": "Flight twenty to Paris is at gate eight.",
+              "ru": "Рейс 20 в Париж — выход 8."
+            },
+            {
+              "en": "The time is ten fifteen.",
+              "ru": "Время — десять пятнадцать."
+            },
+            {
+              "en": "Merry Christmas and have a nice flight!",
+              "ru": "Счастливого Рождества и приятного полёта!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where is the flight to?",
+              "qRu": "Куда летит рейс?",
+              "options": [
+                "Paris",
+                "Rome",
+                "Berlin"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What gate is it?",
+              "qRu": "Какой выход?",
+              "options": [
+                "8",
+                "18",
+                "20"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What time is it?",
+              "qRu": "Сколько времени?",
+              "options": [
+                "10:15",
+                "10:50",
+                "2:15"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Match the Pairs",
+      "title": "Pack Your Suitcase",
+      "icon": "🧳",
+      "goal": "Вводим: suitcase, ticket, charger, sunglasses, warm jacket. Повторяем: passport",
+      "instruction": {
+        "en": "Pack your suitcase for a winter trip!",
+        "ru": "Собери чемодан в зимнюю поездку!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "What's in your suitcase?",
+          "words": [
+            {
+              "en": "suitcase",
+              "ru": "чемодан",
+              "emoji": "🧳"
+            },
+            {
+              "en": "ticket",
+              "ru": "билет",
+              "emoji": "🎫"
+            },
+            {
+              "en": "charger",
+              "ru": "зарядка",
+              "emoji": "🔌"
+            },
+            {
+              "en": "sunglasses",
+              "ru": "солнечные очки",
+              "emoji": "🕶️"
+            },
+            {
+              "en": "warm jacket",
+              "ru": "тёплая куртка",
+              "emoji": "🧥"
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "suitcase",
+              "🧳 чемодан"
+            ],
+            [
+              "ticket",
+              "🎫 билет"
+            ],
+            [
+              "charger",
+              "🔌 зарядка"
+            ],
+            [
+              "sunglasses",
+              "🕶️ солнечные очки"
+            ],
+            [
+              "warm jacket",
+              "🧥 тёплая куртка"
+            ],
+            [
+              "passport",
+              "🛂 паспорт"
+            ]
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "❄️🏔️",
+          "q": "It is cold in Lapland. What do you need?",
+          "qRu": "В Лапландии холодно. Что тебе нужно?",
+          "options": [
+            "a warm jacket 🧥",
+            "sunglasses 🕶️",
+            "a swimsuit 👙"
+          ],
+          "optionsRu": [
+            "тёплая куртка",
+            "солнечные очки",
+            "купальник"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "pic": "📱🪫",
+          "q": "My phone is dead. I need my ___.",
+          "options": [
+            "charger",
+            "ticket",
+            "suitcase"
+          ],
+          "answer": 0,
+          "ru": "Мой телефон разрядился. Мне нужна зарядка."
+        },
+        {
+          "kind": "choice",
+          "pic": "🚆",
+          "q": "Here is my train ___.",
+          "options": [
+            "ticket",
+            "charger",
+            "jacket"
+          ],
+          "answer": 0,
+          "ru": "Вот мой билет на поезд."
+        },
+        {
+          "kind": "order",
+          "answer": "My passport is in my suitcase.",
+          "ru": "Мой паспорт в чемодане."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Spot the Mistake",
+      "title": "Santa's Travel Notes",
+      "icon": "🔍",
+      "goal": "Повторяем: to be — утверждения, вопросы, отрицания (isn't / aren't / I'm not)",
+      "instruction": {
+        "en": "Santa writes travel notes, but he makes mistakes. Find them!",
+        "ru": "Санта пишет заметки о поездках, но ошибается. Найди ошибки!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Negatives and questions",
+          "text": "Отрицание: I'm **not**, he **isn't**, they **aren't**.\nВопрос: **Is** he…? **Are** you…?",
+          "examples": [
+            {
+              "en": "The hotel isn't big.",
+              "ru": "Отель небольшой."
+            },
+            {
+              "en": "Are you French? — No, I'm not.",
+              "ru": "Вы француженка? — Нет."
+            }
+          ]
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I is a tourist.",
+          "wrong": "is",
+          "correct": "I am a tourist.",
+          "explain": "С **I** — только **am**.",
+          "ru": "Я турист."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "She are from Spain.",
+          "wrong": "are",
+          "correct": "She is from Spain.",
+          "explain": "**she** → **is**.",
+          "ru": "Она из Испании."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The hotel aren't big.",
+          "wrong": "aren't",
+          "correct": "The hotel isn't big.",
+          "explain": "the hotel = it → **isn't**.",
+          "ru": "Отель небольшой."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "We is in Berlin today.",
+          "wrong": "is",
+          "correct": "We are in Berlin today.",
+          "explain": "**we** → **are**.",
+          "ru": "Мы сегодня в Берлине."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Is you Italian?",
+          "wrong": "Is",
+          "correct": "Are you Italian?",
+          "explain": "Вопрос с **you**: **Are** you…?",
+          "ru": "Вы итальянка?"
+        },
+        {
+          "kind": "choice",
+          "q": "Are you French?",
+          "qRu": "Вы француженка?",
+          "options": [
+            "No, I'm not. I'm Russian.",
+            "No, I amn't. I'm Russian.",
+            "No, I not. I'm Russian."
+          ],
+          "answer": 0,
+          "explain": "Отрицание с I: **I'm not**.",
+          "ru": "Нет. Я русская."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Interactive Dialogue",
+      "title": "At the Hotel Reception",
+      "icon": "🏨",
+      "goal": "Вводим: reservation, room, key, breakfast; вопросы What time…? Where is…?",
+      "instruction": {
+        "en": "Check in at a hotel in Vienna.",
+        "ru": "Заселись в отель в Вене."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Hotel words",
+          "words": [
+            {
+              "en": "reservation",
+              "ru": "бронь",
+              "emoji": "📋"
+            },
+            {
+              "en": "room",
+              "ru": "номер",
+              "emoji": "🛏️"
+            },
+            {
+              "en": "key",
+              "ru": "ключ",
+              "emoji": "🔑"
+            },
+            {
+              "en": "breakfast",
+              "ru": "завтрак",
+              "emoji": "🥐"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I have a reservation.",
+              "ru": "У меня есть бронь."
+            },
+            {
+              "en": "What time is breakfast?",
+              "ru": "Во сколько завтрак?"
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "scene": "🏨🎄 Hotel Snow, Vienna",
+          "lines": [
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Hello! Welcome to Hotel Snow.",
+              "ru": "Здравствуйте! Добро пожаловать в отель «Снег»."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Hello! I have a reservation.",
+                "Hello! I am a reservation.",
+                "Hello! Reservation is me."
+              ],
+              "answer": 0,
+              "explain": "**I have a reservation** — у меня есть бронь. I am a reservation = «я — бронь» 😄",
+              "ru": "Здравствуйте! У меня бронь."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "What's your name, please?",
+              "ru": "Как ваше имя?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yulia Ivanova.",
+                "I am fine.",
+                "From Russia."
+              ],
+              "answer": 0,
+              "explain": "Спрашивают имя → называем имя.",
+              "ru": "Юлия Иванова."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Thank you. Your room is 21. Here is your key.",
+              "ru": "Спасибо. Ваш номер 21. Вот ваш ключ."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thank you! What time is breakfast?",
+                "Thank you! What time breakfast?",
+                "Thank you! What is time breakfast?"
+              ],
+              "answer": 0,
+              "explain": "**What time is** + что? = Во сколько…?",
+              "ru": "Спасибо! Во сколько завтрак?"
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Breakfast is from seven to ten.",
+              "ru": "Завтрак с семи до десяти."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Great! Where is the lift?",
+                "Great! Where are the lift?",
+                "Great! Where the lift?"
+              ],
+              "answer": 0,
+              "explain": "**Where is** + одна вещь. (lift — лифт)",
+              "ru": "Отлично! Где лифт?"
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "It's on the left.",
+              "ru": "Он слева."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thank you very much!",
+                "You're welcome!",
+                "Good night, key!"
+              ],
+              "answer": 0,
+              "ru": "Большое спасибо!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🥐☕",
+          "q": "You want to know the time of breakfast. What do you ask?",
+          "qRu": "Ты хочешь узнать время завтрака. Что спросишь?",
+          "options": [
+            "What time is breakfast?",
+            "Where is breakfast time?",
+            "Is breakfast?"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "Where is my room?",
+          "ru": "Где мой номер?"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Christmas Mystery",
+      "title": "Whose Suitcase?",
+      "icon": "🕵️",
+      "goal": "Повторяем: he / she is, национальности, профессии путешественников",
+      "instruction": {
+        "en": "A red suitcase is lost at the airport. Read the clues and find the owner!",
+        "ru": "В аэропорту потерялся красный чемодан. Прочитай подсказки и найди хозяина!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "🧳 Three travellers",
+          "text": "👩 **Anna** is from Germany. She is a teacher. She is in Rome for Christmas.\n👨 **Luis** is from Spain. He is a doctor. He is in Paris.\n👩 **Sophie** is from France. She is a photographer. She is in Rome.",
+          "words": [
+            {
+              "en": "teacher",
+              "ru": "учитель",
+              "emoji": "👩‍🏫"
+            },
+            {
+              "en": "doctor",
+              "ru": "врач",
+              "emoji": "👨‍⚕️"
+            },
+            {
+              "en": "photographer",
+              "ru": "фотограф",
+              "emoji": "📷"
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "🔎 Clues",
+          "text": [
+            {
+              "en": "Clue 1: The owner is a woman.",
+              "ru": "Подсказка 1: хозяин — женщина."
+            },
+            {
+              "en": "Clue 2: The owner is in Rome.",
+              "ru": "Подсказка 2: хозяйка в Риме."
+            },
+            {
+              "en": "Clue 3: There is a camera in the suitcase.",
+              "ru": "Подсказка 3: в чемодане фотоаппарат."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Is Luis the owner?",
+              "qRu": "Луис — хозяин?",
+              "options": [
+                "No, he isn't. He is a man.",
+                "Yes, he is."
+              ],
+              "answer": 0,
+              "shuffle": false,
+              "explain": "Clue 1: the owner is **a woman**."
+            },
+            {
+              "q": "Anna and Sophie are in…",
+              "qRu": "Анна и Софи находятся в…",
+              "options": [
+                "Rome",
+                "Paris",
+                "Berlin"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Who is a photographer?",
+              "qRu": "Кто фотограф?",
+              "options": [
+                "Sophie",
+                "Anna",
+                "Luis"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Whose suitcase is it?",
+              "qRu": "Чей это чемодан?",
+              "options": [
+                "Sophie's 📷",
+                "Anna's 👩‍🏫",
+                "Luis's 👨‍⚕️"
+              ],
+              "answer": 0,
+              "explain": "Женщина ✔️, в Риме ✔️, фотограф — в чемодане фотоаппарат ✔️. Это **Sophie**!"
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🇫🇷📷",
+          "text": "Sophie is from France. She is ___.",
+          "answer": "French",
+          "ru": "Софи из Франции. Она француженка.",
+          "hint": "France → ?"
+        },
+        {
+          "kind": "order",
+          "answer": "She is a photographer from France.",
+          "ru": "Она фотограф из Франции."
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Speaking",
+      "title": "Order a Coffee",
+      "icon": "☕",
+      "goal": "Вводим: I'd like…, Can I have…? Повторяем: please, thank you",
+      "instruction": {
+        "en": "You are in a cafe in Prague. Order a drink and a snack.",
+        "ru": "Ты в кафе в Праге. Закажи напиток и перекус."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Polite ordering",
+          "words": [
+            {
+              "en": "I'd like…",
+              "ru": "Я бы хотела…",
+              "emoji": "🙋‍♀️"
+            },
+            {
+              "en": "Can I have…?",
+              "ru": "Можно мне…?",
+              "emoji": "🤲"
+            },
+            {
+              "en": "croissant",
+              "ru": "круассан",
+              "emoji": "🥐"
+            },
+            {
+              "en": "hot chocolate",
+              "ru": "горячий шоколад",
+              "emoji": "🍫"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I'd like a coffee, please.",
+              "ru": "Я бы хотела кофе, пожалуйста."
+            },
+            {
+              "en": "Can I have a croissant, please?",
+              "ru": "Можно мне круассан, пожалуйста?"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Which is polite?",
+          "qRu": "Какая фраза вежливая?",
+          "options": [
+            "I'd like a tea, please.",
+            "Tea. Now.",
+            "Give tea."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "pic": "🥐",
+          "text": "Can I ___ a croissant, please?",
+          "options": [
+            "have",
+            "has",
+            "am"
+          ],
+          "answer": "have",
+          "explain": "Фраза целиком: **Can I have**…?",
+          "ru": "Можно мне круассан, пожалуйста?"
+        },
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Record your order. Say 3 sentences.",
+            "ru": "Запиши свой заказ голосом: 3 фразы."
+          },
+          "questions": [
+            {
+              "en": "Hello! What would you like?",
+              "ru": "Здравствуйте! Что желаете?",
+              "hint": "Hello! I'd like a… , please."
+            },
+            {
+              "en": "Anything to eat?",
+              "ru": "Что-нибудь поесть?",
+              "hint": "Yes. Can I have a… , please?"
+            },
+            {
+              "en": "Here you are!",
+              "ru": "Пожалуйста!",
+              "hint": "Thank you very much!"
+            }
+          ],
+          "model": [
+            {
+              "en": "Hello! I'd like a hot chocolate, please.",
+              "ru": "Здравствуйте! Я бы хотела горячий шоколад, пожалуйста."
+            },
+            {
+              "en": "Yes. Can I have a croissant, please?",
+              "ru": "Да. Можно мне круассан, пожалуйста?"
+            },
+            {
+              "en": "Thank you very much!",
+              "ru": "Большое спасибо!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Multiple Choice",
+      "title": "Can or Can't?",
+      "icon": "💳",
+      "goal": "Вводим: can / can't в путешествии (Can I pay by card? I can't speak Italian.)",
+      "instruction": {
+        "en": "Choose can or can't.",
+        "ru": "Выбери can или can't."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Can / can't",
+          "text": "**can** — могу, умею: I **can** swim.\n**can't** — не могу, не умею: I **can't** ski.\nВопрос: **Can I** pay by card?",
+          "examples": [
+            {
+              "en": "Can I pay by card?",
+              "ru": "Можно оплатить картой?"
+            },
+            {
+              "en": "I can speak English a little.",
+              "ru": "Я немного говорю по-английски."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🇮🇹🤷‍♀️",
+          "q": "Sorry, I ___ speak Italian.",
+          "options": [
+            "can't",
+            "can"
+          ],
+          "answer": 0,
+          "explain": "Извиняемся → значит **не** умеем: **can't**.",
+          "ru": "Простите, я не говорю по-итальянски."
+        },
+        {
+          "kind": "choice",
+          "pic": "💳",
+          "q": "___ I pay by card?",
+          "options": [
+            "Can",
+            "Am",
+            "Is"
+          ],
+          "answer": 0,
+          "explain": "Просьба: **Can I**…?",
+          "ru": "Можно оплатить картой?"
+        },
+        {
+          "kind": "choice",
+          "pic": "🇬🇧🙂",
+          "q": "I ___ speak English a little.",
+          "options": [
+            "can",
+            "can't"
+          ],
+          "answer": 0,
+          "explain": "«a little» — немного, значит умеем: **can**.",
+          "ru": "Я немного говорю по-английски."
+        },
+        {
+          "kind": "choice",
+          "pic": "🚭",
+          "q": "This is a non-smoking room. You ___ smoke here.",
+          "options": [
+            "can't",
+            "can"
+          ],
+          "answer": 0,
+          "ru": "Это номер для некурящих. Здесь нельзя курить."
+        },
+        {
+          "kind": "choice",
+          "pic": "🗺️",
+          "q": "Excuse me, ___ you help me?",
+          "options": [
+            "can",
+            "are",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "Просьба о помощи: **Can you help me?**",
+          "ru": "Извините, вы можете мне помочь?"
+        },
+        {
+          "kind": "order",
+          "answer": "Can I have the menu, please?",
+          "ru": "Можно меню, пожалуйста?"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Unscramble the Sentence",
+      "title": "My Travel Habits",
+      "icon": "🗓️",
+      "goal": "Вводим: Present Simple с I / you / we / they (I travel, I don't like…)",
+      "instruction": {
+        "en": "Build sentences about travel habits.",
+        "ru": "Собери предложения о привычках в путешествиях."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Present Simple: привычки",
+          "text": "Чтобы рассказать, что делаешь **обычно**, используй Present Simple.\n**I travel** every summer. — Я путешествую каждое лето.\nОтрицание: I **don't** like long flights.\nСлова-помощники: **every** summer, **usually**, **often**.",
+          "words": [
+            {
+              "en": "every summer",
+              "ru": "каждое лето",
+              "emoji": "☀️"
+            },
+            {
+              "en": "usually",
+              "ru": "обычно",
+              "emoji": "🔁"
+            },
+            {
+              "en": "long flight",
+              "ru": "долгий перелёт",
+              "emoji": "✈️⏳"
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "I travel every summer.",
+          "ru": "Я путешествую каждое лето."
+        },
+        {
+          "kind": "order",
+          "answer": "We usually take a taxi to the hotel.",
+          "ru": "Мы обычно едем в отель на такси.",
+          "explain": "**usually** стоит перед глаголом: we usually take."
+        },
+        {
+          "kind": "order",
+          "answer": "I don't like long flights.",
+          "ru": "Я не люблю долгие перелёты.",
+          "explain": "Отрицание: **I don't** + глагол."
+        },
+        {
+          "kind": "order",
+          "answer": "My friends love the sea.",
+          "ru": "Мои друзья обожают море."
+        },
+        {
+          "kind": "choice",
+          "q": "Which sentence is correct?",
+          "qRu": "Какое предложение правильное?",
+          "options": [
+            "I usually travel in summer.",
+            "I usually am travel in summer.",
+            "I travel usually in summer."
+          ],
+          "answer": 0,
+          "explain": "Present Simple: **I + глагол**. Без am. usually — перед глаголом."
+        },
+        {
+          "kind": "gaps",
+          "pic": "✈️😴",
+          "text": "I ___ like night flights.",
+          "answer": [
+            "don't",
+            "do not"
+          ],
+          "explain": "С глаголом отрицание — **don't**: I don't like.",
+          "ru": "Я не люблю ночные рейсы.",
+          "hint": "not"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Listening",
+      "title": "Find the Way",
+      "icon": "🧭",
+      "goal": "Вводим: left, right, straight on; museum, station, bank. Повторяем: Where is…?",
+      "instruction": {
+        "en": "Listen and find the way.",
+        "ru": "Послушай и найди дорогу."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Directions",
+          "words": [
+            {
+              "en": "turn left",
+              "ru": "поверни налево",
+              "emoji": "⬅️"
+            },
+            {
+              "en": "turn right",
+              "ru": "поверни направо",
+              "emoji": "➡️"
+            },
+            {
+              "en": "go straight on",
+              "ru": "иди прямо",
+              "emoji": "⬆️"
+            },
+            {
+              "en": "museum",
+              "ru": "музей",
+              "emoji": "🏛️"
+            },
+            {
+              "en": "station",
+              "ru": "вокзал, станция",
+              "emoji": "🚉"
+            }
+          ],
+          "examples": [
+            {
+              "en": "Excuse me, where is the museum?",
+              "ru": "Простите, где музей?"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "say": "Turn left.",
+          "q": "Where do you go?",
+          "qRu": "Куда идти?",
+          "options": [
+            "⬅️",
+            "➡️",
+            "⬆️"
+          ],
+          "answer": 0,
+          "shuffle": false,
+          "ru": "Поверните налево."
+        },
+        {
+          "kind": "choice",
+          "say": "Go straight on.",
+          "q": "Where do you go?",
+          "qRu": "Куда идти?",
+          "options": [
+            "⬅️",
+            "➡️",
+            "⬆️"
+          ],
+          "answer": 2,
+          "shuffle": false,
+          "ru": "Идите прямо."
+        },
+        {
+          "kind": "choice",
+          "say": "Turn right.",
+          "q": "Where do you go?",
+          "qRu": "Куда идти?",
+          "options": [
+            "⬅️",
+            "➡️",
+            "⬆️"
+          ],
+          "answer": 1,
+          "shuffle": false,
+          "ru": "Поверните направо."
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "who": "You",
+              "en": "Excuse me, where is the museum?",
+              "ru": "Простите, где музей?"
+            },
+            {
+              "who": "Man",
+              "en": "Go straight on. Then turn left. The museum is next to the bank.",
+              "ru": "Идите прямо. Потом поверните налево. Музей рядом с банком."
+            }
+          ],
+          "questions": [
+            {
+              "q": "First you…",
+              "qRu": "Сначала ты…",
+              "options": [
+                "go straight on ⬆️",
+                "turn right ➡️",
+                "turn left ⬅️"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Then you…",
+              "qRu": "Потом ты…",
+              "options": [
+                "turn left ⬅️",
+                "turn right ➡️",
+                "stop ✋"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "The museum is next to the…",
+              "qRu": "Музей рядом с…",
+              "options": [
+                "bank 🏦",
+                "station 🚉",
+                "hotel 🏨"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "Excuse me, where is the station?",
+          "ru": "Простите, где вокзал?"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Fill in the Gaps",
+      "title": "Taxi, Bus or Train?",
+      "icon": "🚕",
+      "goal": "Вводим: транспорт (by bus, by train, on foot). Закрепляем: Present Simple, don't",
+      "instruction": {
+        "en": "How do people travel? Fill in the gaps.",
+        "ru": "Как люди путешествуют? Заполни пропуски."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Transport",
+          "words": [
+            {
+              "en": "by bus",
+              "ru": "на автобусе",
+              "emoji": "🚌"
+            },
+            {
+              "en": "by train",
+              "ru": "на поезде",
+              "emoji": "🚆"
+            },
+            {
+              "en": "by taxi",
+              "ru": "на такси",
+              "emoji": "🚕"
+            },
+            {
+              "en": "on foot",
+              "ru": "пешком",
+              "emoji": "🚶‍♀️"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I go to the airport by taxi.",
+              "ru": "Я езжу в аэропорт на такси."
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🚆🏔️",
+          "text": "We go to the mountains ___ train.",
+          "options": [
+            "by",
+            "on",
+            "in"
+          ],
+          "answer": "by",
+          "explain": "Транспорт: **by** train, **by** bus, **by** taxi.",
+          "ru": "Мы ездим в горы на поезде."
+        },
+        {
+          "kind": "gaps",
+          "pic": "🚶‍♀️🏛️",
+          "text": "The museum is near. I go on ___.",
+          "options": [
+            "foot",
+            "bus",
+            "taxi"
+          ],
+          "answer": "foot",
+          "explain": "Пешком — **on foot**.",
+          "ru": "Музей рядом. Я иду пешком."
+        },
+        {
+          "kind": "gaps",
+          "pic": "🚕💸",
+          "text": "Taxis are expensive. I ___ take a taxi.",
+          "options": [
+            "don't",
+            "am not",
+            "doesn't"
+          ],
+          "answer": "don't",
+          "explain": "С **I** — **don't** + глагол. (expensive — дорогой)",
+          "ru": "Такси дорогие. Я не езжу на такси."
+        },
+        {
+          "kind": "gaps",
+          "pic": "🚌",
+          "text": "We usually ___ the bus to the city centre.",
+          "answer": "take",
+          "explain": "С **we** глагол без -s: we take.",
+          "ru": "Мы обычно едем в центр города на автобусе.",
+          "hint": "take"
+        },
+        {
+          "kind": "gaps",
+          "pic": "✈️",
+          "text": "They ___ to Spain by plane.",
+          "answer": "fly",
+          "explain": "**they** → fly (без -s). (fly — летать)",
+          "ru": "Они летают в Испанию на самолёте.",
+          "hint": "fly"
+        },
+        {
+          "kind": "choice",
+          "q": "How do you go to the airport?",
+          "qRu": "Как ты добираешься до аэропорта?",
+          "options": [
+            "I go by taxi.",
+            "I am by taxi go.",
+            "By taxi I am."
+          ],
+          "answer": 0,
+          "ru": "Я езжу на такси."
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Interactive Dialogue",
+      "title": "Do You Speak English?",
+      "icon": "🗣️",
+      "goal": "Вводим: вопросы Present Simple с do (Do you…? — Yes, I do / No, I don't)",
+      "instruction": {
+        "en": "Talk to a tour guide at a Christmas tour.",
+        "ru": "Поговори с гидом на рождественской экскурсии."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Do you…?",
+          "text": "Вопрос в Present Simple: **Do you** + глагол?\nОтвет: **Yes, I do.** / **No, I don't.**",
+          "examples": [
+            {
+              "en": "Do you speak English? — Yes, I do.",
+              "ru": "Вы говорите по-английски? — Да."
+            },
+            {
+              "en": "Do you like museums? — No, I don't.",
+              "ru": "Вы любите музеи? — Нет."
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "scene": "🎄🚌 Christmas City Tour",
+          "lines": [
+            {
+              "who": "Guide",
+              "emoji": "🧑‍🦰",
+              "en": "Hello! Do you speak English?",
+              "ru": "Здравствуйте! Вы говорите по-английски?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, I do. A little.",
+                "Yes, I am. A little.",
+                "Yes, I speak. A little."
+              ],
+              "answer": 0,
+              "explain": "Вопрос с **Do** → ответ **Yes, I do.**",
+              "ru": "Да. Немного."
+            },
+            {
+              "who": "Guide",
+              "emoji": "🧑‍🦰",
+              "en": "Great! Do you like Christmas markets?",
+              "ru": "Отлично! Вы любите рождественские ярмарки?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, I do! I love them.",
+                "Yes, I like!",
+                "Yes, I does!"
+              ],
+              "answer": 0,
+              "ru": "Да! Я их обожаю."
+            },
+            {
+              "who": "Guide",
+              "emoji": "🧑‍🦰",
+              "en": "Do you want a ticket for the bus tour?",
+              "ru": "Хотите билет на автобусную экскурсию?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, please. How much is it?",
+                "Yes, please. How many is it?",
+                "Yes, please. What is much?"
+              ],
+              "answer": 0,
+              "explain": "Про цену: **How much is it?**",
+              "ru": "Да, пожалуйста. Сколько стоит?"
+            },
+            {
+              "who": "Guide",
+              "emoji": "🧑‍🦰",
+              "en": "It's fifteen euros.",
+              "ru": "Пятнадцать евро."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Can I pay by card?",
+                "Can I pay by foot?",
+                "Am I pay by card?"
+              ],
+              "answer": 0,
+              "ru": "Можно оплатить картой?"
+            },
+            {
+              "who": "Guide",
+              "emoji": "🧑‍🦰",
+              "en": "Of course! Here is your ticket.",
+              "ru": "Конечно! Вот ваш билет."
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "Do you like this city?",
+          "ru": "Тебе нравится этот город?"
+        },
+        {
+          "kind": "choice",
+          "q": "Do you like long flights?",
+          "qRu": "Вы любите долгие перелёты?",
+          "options": [
+            "No, I don't.",
+            "No, I'm not.",
+            "No, I not."
+          ],
+          "answer": 0,
+          "explain": "Вопрос с **Do** → **No, I don't.**"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Mini Story",
+      "title": "Christmas Market in Prague",
+      "icon": "🎪",
+      "goal": "Вводим: деньги и покупки (How much is it? euros, cheap, expensive). Повторяем: Present Simple",
+      "instruction": {
+        "en": "Read a short travel blog. Answer the questions.",
+        "ru": "Прочитай короткий тревел-блог и ответь на вопросы."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Money words",
+          "words": [
+            {
+              "en": "How much is it?",
+              "ru": "Сколько это стоит?",
+              "emoji": "💶"
+            },
+            {
+              "en": "cheap",
+              "ru": "дешёвый",
+              "emoji": "🪙"
+            },
+            {
+              "en": "expensive",
+              "ru": "дорогой",
+              "emoji": "💰"
+            },
+            {
+              "en": "gift",
+              "ru": "подарок",
+              "emoji": "🎁"
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "My blog: Prague ❄️",
+          "text": [
+            {
+              "en": "I am in Prague! It is cold, but the city is beautiful.",
+              "ru": "Я в Праге! Холодно, но город красивый."
+            },
+            {
+              "en": "Every evening I go to the Christmas market.",
+              "ru": "Каждый вечер я хожу на рождественскую ярмарку."
+            },
+            {
+              "en": "I drink hot chocolate. It is three euros. It's cheap!",
+              "ru": "Я пью горячий шоколад. Он стоит три евро. Это дёшево!"
+            },
+            {
+              "en": "I want to buy a gift for my mum.",
+              "ru": "Я хочу купить подарок маме."
+            },
+            {
+              "en": "The glass angel is forty euros. It's expensive.",
+              "ru": "Стеклянный ангел стоит сорок евро. Это дорого."
+            },
+            {
+              "en": "The candle is ten euros. I buy the candle!",
+              "ru": "Свеча стоит десять евро. Я покупаю свечу!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where is she?",
+              "qRu": "Где она?",
+              "options": [
+                "in Prague",
+                "in Rome",
+                "in Paris"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "How much is the hot chocolate?",
+              "qRu": "Сколько стоит горячий шоколад?",
+              "options": [
+                "€3",
+                "€13",
+                "€30"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "The glass angel is…",
+              "qRu": "Стеклянный ангел…",
+              "options": [
+                "expensive",
+                "cheap"
+              ],
+              "optionsRu": [
+                "дорогой",
+                "дешёвый"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What gift does she buy?",
+              "qRu": "Какой подарок она покупает?",
+              "options": [
+                "a candle 🕯️",
+                "an angel 👼",
+                "a hot chocolate 🍫"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🕯️💶",
+          "text": "How ___ is the candle?",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": "much",
+          "explain": "Цена: **How much is it?**",
+          "ru": "Сколько стоит свеча?"
+        },
+        {
+          "kind": "order",
+          "answer": "I want to buy a gift.",
+          "ru": "Я хочу купить подарок."
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Writing",
+      "title": "Postcard from a Trip",
+      "icon": "💌",
+      "goal": "Пишем 4–5 своих предложений: to be, can, I like, Present Simple",
+      "instruction": {
+        "en": "Write a postcard to your teacher from a dream trip.",
+        "ru": "Напиши учителю открытку из путешествия мечты."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "A postcard",
+          "examples": [
+            {
+              "en": "Hello from Vienna!",
+              "ru": "Привет из Вены!"
+            },
+            {
+              "en": "My hotel is small but cozy.",
+              "ru": "Мой отель маленький, но уютный."
+            },
+            {
+              "en": "I can see the mountains from my room.",
+              "ru": "Из номера мне видно горы."
+            },
+            {
+              "en": "I like the food here.",
+              "ru": "Мне нравится здешняя еда."
+            },
+            {
+              "en": "Every day I walk in the old town.",
+              "ru": "Каждый день я гуляю по старому городу."
+            }
+          ]
+        },
+        {
+          "kind": "write",
+          "task": {
+            "en": "Change the dots (…) to your words. Write 4–5 sentences.",
+            "ru": "Замени точки (…) своими словами. 4–5 предложений."
+          },
+          "frame": "Dear teacher,\nHello from …!\nMy hotel is …\nI can …\nI like …\nEvery day I …\nMerry Christmas!\nYulia",
+          "minWords": 22,
+          "words": [
+            {
+              "en": "cozy",
+              "ru": "уютный",
+              "emoji": "🛋️"
+            },
+            {
+              "en": "the sea",
+              "ru": "море",
+              "emoji": "🌊"
+            },
+            {
+              "en": "the mountains",
+              "ru": "горы",
+              "emoji": "⛰️"
+            },
+            {
+              "en": "walk",
+              "ru": "гулять",
+              "emoji": "🚶‍♀️"
+            }
+          ],
+          "model": [
+            {
+              "en": "Hello from Vienna!",
+              "ru": "Привет из Вены!"
+            },
+            {
+              "en": "My hotel is small but cozy.",
+              "ru": "Мой отель маленький, но уютный."
+            },
+            {
+              "en": "I can see the old town from my room.",
+              "ru": "Из номера мне видно старый город."
+            },
+            {
+              "en": "I like the Christmas markets.",
+              "ru": "Мне нравятся рождественские ярмарки."
+            },
+            {
+              "en": "Every day I drink hot chocolate.",
+              "ru": "Каждый день я пью горячий шоколад."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "Christmas Travel Quiz",
+      "icon": "🎆",
+      "goal": "Повторяем всё: to be, can, Present Simple, аэропорт, отель, транспорт",
+      "instruction": {
+        "en": "The last window! Show what you know.",
+        "ru": "Последнее окошко! Покажи, что ты знаешь."
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "pic": "🇪🇸",
+          "q": "Carlos is from Spain. He is ___.",
+          "options": [
+            "Spanish",
+            "Spain",
+            "Italian"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "pic": "👫",
+          "text": "We ___ tourists.",
+          "answer": "are",
+          "ru": "Мы туристы.",
+          "hint": "am / is / are"
+        },
+        {
+          "kind": "choice",
+          "say": "Flight sixteen to Berlin. Gate three.",
+          "q": "What is the flight number?",
+          "qRu": "Какой номер рейса?",
+          "options": [
+            "16",
+            "60",
+            "3"
+          ],
+          "answer": 0,
+          "ru": "Рейс 16 в Берлин. Выход 3."
+        },
+        {
+          "kind": "choice",
+          "pic": "🏨",
+          "q": "At the hotel: “Do you have a reservation?”",
+          "qRu": "В отеле: «У вас есть бронь?»",
+          "options": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "Yes, I have reservation am."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I doesn't like long flights.",
+          "wrong": "doesn't",
+          "correct": "I don't like long flights.",
+          "explain": "С **I** — **don't**.",
+          "ru": "Я не люблю долгие перелёты."
+        },
+        {
+          "kind": "choice",
+          "say": "Turn right.",
+          "q": "Where do you go?",
+          "qRu": "Куда идти?",
+          "options": [
+            "⬅️",
+            "➡️",
+            "⬆️"
+          ],
+          "answer": 1,
+          "shuffle": false
+        },
+        {
+          "kind": "gaps",
+          "pic": "💳",
+          "text": "___ I pay by card?",
+          "answer": [
+            "Can",
+            "May",
+            "Could"
+          ],
+          "ru": "Можно оплатить картой?",
+          "hint": "можно? — can"
+        },
+        {
+          "kind": "order",
+          "answer": "I can speak English!",
+          "ru": "Я умею говорить по-английски!"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Yulia,\nwhat a trip! This December you went through passport control, checked in at a hotel, ordered coffee, found the way and wrote a postcard — all in English. Now you can really travel with English. I am very proud of you!\nHappy New Year and a lot of new trips! ✈️✨",
+      "ru": "Дорогая Юля,\nвот это путешествие! В этом декабре ты прошла паспортный контроль, заселилась в отель, заказала кофе, нашла дорогу и написала открытку — и всё на английском. Теперь ты правда можешь путешествовать с английским. Я очень тобой горжусь!\nС Новым годом и множеством новых поездок! ✈️✨"
+    },
+    "signature": "Your teacher 🎄"
+  }
+}

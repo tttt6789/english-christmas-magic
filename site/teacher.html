@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Учитель · English Christmas Magic</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body { color: var(--ink); background: #f4efe6; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 20px 14px 60px; }
+  h1 { font-family: Georgia, serif; margin: 0 0 4px; }
+  h2 { font-family: Georgia, serif; margin: 28px 0 10px; }
+  .sub { color: var(--muted); margin: 0 0 10px; }
+  .links { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .lnk { background: #fff; border-radius: 14px; padding: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  .lnk .top { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 18px; }
+  .lnk .prog-badge { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--muted); }
+  .lnk input { width: 100%; margin: 8px 0; font: 14px ui-monospace, monospace; padding: 8px; border: 1.5px solid var(--line); border-radius: 8px; }
+  .lnk .row { margin-top: 0; }
+  .lnk .btn { min-height: 44px; font-size: 15px; padding: 8px 10px; }
+  .preview { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+  .phone { width: 390px; max-width: 100%; height: 780px; border: 12px solid #1c1c1e; border-radius: 40px; overflow: hidden; background: #000; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+  .phone iframe { width: 100%; height: 100%; border: 0; }
+  select { font: inherit; padding: 10px; border-radius: 10px; border: 1.5px solid var(--line); min-height: 48px; }
+  .tablebox { overflow: auto; background: #fff; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,0,0,.06); max-height: 85vh; }
+  table { border-collapse: separate; border-spacing: 0; font-size: 13px; }
+  th, td { border-bottom: 1px solid #eee5d6; border-right: 1px solid #eee5d6; padding: 8px; vertical-align: top; text-align: left; }
+  thead th { position: sticky; top: 0; background: #2d3142; color: #fff; z-index: 2; min-width: 190px; }
+  tbody th { position: sticky; left: 0; background: #faf6ef; z-index: 1; white-space: nowrap; }
+  thead th:first-child { left: 0; z-index: 3; min-width: 70px; }
+  .cell-type { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; padding: 2px 7px; border-radius: 99px; background: #e9e3ff; color: #3d2c8d; }
+  .cell-title { font-weight: 700; margin: 4px 0 2px; }
+  .cell-goal { color: var(--muted); }
+  .draft { color: #b45309; font-weight: 700; font-size: 11px; }
+  .ready { color: var(--ok); font-weight: 700; font-size: 11px; }
+  .legend { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .t-Listening { background: #dff3ff; color: #075985; }
+  .t-Speaking, .t-Writing { background: #ffe4ef; color: #9d174d; }
+  .t-Christmas-Mystery { background: #1f2937; color: #fff; }
+  .t-Final-Quiz { background: #fde68a; color: #78350f; }
+  .t-Reading, .t-Mini-Story { background: #dcfce7; color: #166534; }
+</style>
+</head>
+<body>
+<div class="wrap" id="t">Загрузка…</div>
+<div id="toast" role="status"></div>
+<script type="module" src="js/teacher.js"></script>
+</body>
+</html>

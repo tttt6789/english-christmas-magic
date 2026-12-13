@@ -1,0 +1,1212 @@
+{
+  "id": "alexander",
+  "name": "Alexander",
+  "translations": false,
+  "days": [
+    {
+      "day": 1,
+      "type": "Multiple Choice",
+      "title": "Everyday Life Warm-up",
+      "icon": "☕",
+      "goal": "Повторяем: Present Simple — утверждения, отрицания, -s / -es",
+      "instruction": {
+        "en": "A normal December week. Choose the correct form.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Present Simple: quick check",
+          "text": "I / you / we / they **work** — he / she / it **works**.\n-es после s, sh, ch, x, o: watch**es**, go**es**, finish**es**.\nОтрицание: **don't** / **doesn't** + глагол без -s."
+        },
+        {
+          "kind": "choice",
+          "q": "My brother ___ in a bank.",
+          "options": [
+            "works",
+            "work",
+            "is work"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "I ___ coffee in the morning. I prefer tea.",
+          "options": [
+            "don't drink",
+            "doesn't drink",
+            "not drink"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "She ___ work at 6 pm and goes to the gym.",
+          "options": [
+            "finishes",
+            "finishs",
+            "finish"
+          ],
+          "answer": 0,
+          "explain": "finish → finish**es** (после sh)."
+        },
+        {
+          "kind": "choice",
+          "q": "The shop ___ on Sundays.",
+          "options": [
+            "doesn't open",
+            "don't open",
+            "doesn't opens"
+          ],
+          "answer": 0,
+          "explain": "После **doesn't** — глагол без -s."
+        },
+        {
+          "kind": "choice",
+          "q": "We usually ___ New Year with friends.",
+          "options": [
+            "celebrate",
+            "celebrates",
+            "are celebrate"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "My flatmate ___ the dishes. It drives me crazy!",
+          "options": [
+            "never washes",
+            "washes never",
+            "never wash"
+          ],
+          "answer": 0,
+          "explain": "Наречие частоты — **перед** основным глаголом: never washes."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Unscramble the Sentence",
+      "title": "Build a Question",
+      "icon": "❓",
+      "goal": "Повторяем: вопросы в Present Simple и Past Simple (do / does / did, порядок слов)",
+      "instruction": {
+        "en": "Build the questions in the correct order.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Question order",
+          "text": "**(Question word) + do / does / did + subject + verb**\nWhere **do you** work? — What time **does she** start? — When **did they** arrive?"
+        },
+        {
+          "kind": "order",
+          "answer": "Where do you usually spend the holidays?"
+        },
+        {
+          "kind": "order",
+          "answer": "What time does your shift start?"
+        },
+        {
+          "kind": "order",
+          "answer": "Did you buy the tickets yesterday?"
+        },
+        {
+          "kind": "order",
+          "answer": "How often does he play football?"
+        },
+        {
+          "kind": "order",
+          "answer": "Why didn't they come to the party?"
+        },
+        {
+          "kind": "choice",
+          "q": "Which question is correct?",
+          "options": [
+            "Where did you meet your friends?",
+            "Where you met your friends?",
+            "Where did you met your friends?"
+          ],
+          "answer": 0,
+          "explain": "После **did** — первая форма глагола: did you **meet**."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Match the Pairs",
+      "title": "Irregular Verbs",
+      "icon": "🔗",
+      "goal": "Повторяем: неправильные глаголы (Past Simple)",
+      "instruction": {
+        "en": "Match the verb with its past form.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "buy",
+              "bought"
+            ],
+            [
+              "take",
+              "took"
+            ],
+            [
+              "leave",
+              "left"
+            ],
+            [
+              "spend",
+              "spent"
+            ],
+            [
+              "meet",
+              "met"
+            ],
+            [
+              "forget",
+              "forgot"
+            ]
+          ]
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "bring",
+              "brought"
+            ],
+            [
+              "think",
+              "thought"
+            ],
+            [
+              "drive",
+              "drove"
+            ],
+            [
+              "lose",
+              "lost"
+            ],
+            [
+              "pay",
+              "paid"
+            ],
+            [
+              "send",
+              "sent"
+            ]
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "Last year I ___ too much money on presents.",
+          "hint": "spend",
+          "answer": "spent"
+        },
+        {
+          "kind": "gaps",
+          "text": "He ___ his phone in a taxi.",
+          "hint": "leave",
+          "answer": "left"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Fill in the Gaps",
+      "title": "Last New Year's Eve",
+      "icon": "🎆",
+      "goal": "Повторяем: Past Simple в рассказе (утверждения, отрицания, did / didn't)",
+      "instruction": {
+        "en": "Read a short story about last New Year's Eve and put the verbs in the Past Simple.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "gaps",
+          "text": "Last New Year's Eve I ___ to my friend's flat.",
+          "hint": "go",
+          "answer": "went"
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ a big dinner and played board games.",
+          "hint": "cook",
+          "answer": "cooked"
+        },
+        {
+          "kind": "gaps",
+          "text": "At midnight we ___ outside to watch the fireworks.",
+          "hint": "run",
+          "answer": "ran",
+          "explain": "run → **ran**."
+        },
+        {
+          "kind": "gaps",
+          "text": "Unfortunately, I ___ the President's speech because I was in the kitchen.",
+          "hint": "not / hear",
+          "answer": [
+            "didn't hear",
+            "did not hear"
+          ],
+          "explain": "Отрицание: **didn't** + глагол."
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ to bed at 4 am.",
+          "hint": "get",
+          "answer": [
+            "got",
+            "went"
+          ],
+          "explain": "get to bed / go to bed → **got** / **went**."
+        },
+        {
+          "kind": "choice",
+          "q": "And you? ___ you stay up until morning last year?",
+          "options": [
+            "Did",
+            "Do",
+            "Were"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Find the Mistake",
+      "title": "Work Chat",
+      "icon": "💬",
+      "goal": "Повторяем: did / didn't, -s в 3-м лице, вспомогательные глаголы",
+      "instruction": {
+        "en": "Messages from a work chat. Find the mistake in each one.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "mistake",
+          "sentence": "Did you sent the report to the manager?",
+          "wrong": "sent",
+          "correct": "Did you send the report to the manager?",
+          "explain": "После **did** — первая форма: send."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I didn't saw your message, sorry.",
+          "wrong": "saw",
+          "correct": "I didn't see your message, sorry.",
+          "explain": "После **didn't** — первая форма: see."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Max don't work on Fridays.",
+          "wrong": "don't",
+          "correct": "Max doesn't work on Fridays.",
+          "explain": "Max = he → **doesn't**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The meeting start at 10 tomorrow.",
+          "wrong": "start",
+          "correct": "The meeting starts at 10 tomorrow.",
+          "explain": "Расписание → Present Simple, the meeting = it → start**s**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Who did take my charger?",
+          "wrong": "did",
+          "correct": "Who took my charger?",
+          "explain": "Вопрос **к подлежащему** (Who…?) — без did: Who **took**…?"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "We was in the office until 8 yesterday.",
+          "wrong": "was",
+          "correct": "We were in the office until 8 yesterday.",
+          "explain": "we → **were**."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Multiple Choice",
+      "title": "New Year Predictions",
+      "icon": "🔮",
+      "goal": "Повторяем: Future Simple (will / won't), предсказания и решения",
+      "instruction": {
+        "en": "What will 2027 bring? Choose the correct form.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Will",
+          "text": "**will + глагол** — прогноз, спонтанное решение, обещание.\nI think it **will** be a great year. — I**'ll** call you later.\nОтрицание: **won't** (= will not). Вопрос: **Will** you…?"
+        },
+        {
+          "kind": "choice",
+          "q": "I think I ___ a new job next year.",
+          "options": [
+            "will find",
+            "will finds",
+            "find will"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Don't worry, I ___ forget your birthday this time.",
+          "options": [
+            "won't",
+            "don't",
+            "willn't"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "___ you help me move to a new flat in January?",
+          "options": [
+            "Will",
+            "Do",
+            "Are"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The phone is ringing. — I ___ it!",
+          "options": [
+            "'ll get",
+            "get",
+            "got"
+          ],
+          "answer": 0,
+          "explain": "Решение в момент речи → **will**."
+        },
+        {
+          "kind": "choice",
+          "q": "Maybe prices ___ go down, but I doubt it.",
+          "options": [
+            "will",
+            "are",
+            "do"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "I promise I will start going to the gym."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Translate the Sentence",
+      "title": "Translate the Sentence",
+      "icon": "🔁",
+      "goal": "Автоматизация: перевод с русского — Present / Past / Future Simple",
+      "instruction": {
+        "en": "Translate the Russian sentence by putting the words in order.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "order",
+          "hint": "Я обычно работаю из дома по пятницам.",
+          "answer": "I usually work from home on Fridays."
+        },
+        {
+          "kind": "order",
+          "hint": "Она не любит шумные вечеринки.",
+          "answer": "She doesn't like noisy parties."
+        },
+        {
+          "kind": "order",
+          "hint": "Мы купили ёлку вчера вечером.",
+          "answer": "We bought a tree yesterday evening."
+        },
+        {
+          "kind": "order",
+          "hint": "Ты видел мои ключи?",
+          "answer": "Did you see my keys?",
+          "extra": [
+            "saw"
+          ]
+        },
+        {
+          "kind": "order",
+          "hint": "Я позвоню тебе после работы.",
+          "answer": "I will call you after work."
+        },
+        {
+          "kind": "order",
+          "hint": "Во сколько закрывается магазин?",
+          "answer": "What time does the shop close?",
+          "extra": [
+            "closes"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Interactive Dialogue",
+      "title": "Booking a Table",
+      "icon": "🍽️",
+      "goal": "Лексика: Food and Restaurants. Вежливые фразы: I'd like…, Could you…?",
+      "instruction": {
+        "en": "Call a restaurant and book a table for New Year's Day.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "dialogue",
+          "scene": "📞 Restaurant “Northern Lights”",
+          "lines": [
+            {
+              "who": "Host",
+              "emoji": "🧑‍🍳",
+              "en": "Good afternoon, Northern Lights. How can I help you?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Hello, I'd like to book a table for January 1st, please.",
+                "Hello, I want book table January 1st.",
+                "Hello, I'd like book a table for January 1st."
+              ],
+              "answer": 0,
+              "explain": "**I'd like to** + глагол."
+            },
+            {
+              "who": "Host",
+              "emoji": "🧑‍🍳",
+              "en": "Sure. For how many people?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "For four people.",
+                "Four peoples.",
+                "On four persons."
+              ],
+              "answer": 0,
+              "explain": "**for** four people (people — уже множественное число)."
+            },
+            {
+              "who": "Host",
+              "emoji": "🧑‍🍳",
+              "en": "And what time would you like?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "At 7 pm, if possible.",
+                "In 7 pm.",
+                "On 7 o'clock pm."
+              ],
+              "answer": 0,
+              "explain": "Время — **at**: at 7 pm."
+            },
+            {
+              "who": "Host",
+              "emoji": "🧑‍🍳",
+              "en": "No problem. Can I have your name and phone number?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Sure, it's Alexander. My number is 8-916-555-12-34.",
+                "Yes, you can have.",
+                "My name Alexander."
+              ],
+              "answer": 0
+            },
+            {
+              "who": "Host",
+              "emoji": "🧑‍🍳",
+              "en": "Thank you, Alexander. Your table is booked for four at 7 pm on January 1st."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Great, thank you! Could you give us a table by the window?",
+                "Great! Give us window.",
+                "Great, thanks. You could give a window?"
+              ],
+              "answer": 0,
+              "explain": "Вежливая просьба: **Could you** + глагол?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Fill in the Gaps",
+      "title": "Mixed Tenses Challenge",
+      "icon": "🌀",
+      "goal": "Повторяем: выбор времени — Present / Past / Future Simple по маркерам",
+      "instruction": {
+        "en": "Type the correct form of the verb. Look for time words!",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "gaps",
+          "text": "I ___ my parents every Sunday.",
+          "hint": "call",
+          "answer": "call",
+          "explain": "every Sunday → Present Simple."
+        },
+        {
+          "kind": "gaps",
+          "text": "Two days ago she ___ a new phone.",
+          "hint": "buy",
+          "answer": "bought",
+          "explain": "ago → Past Simple."
+        },
+        {
+          "kind": "gaps",
+          "text": "Next week we ___ to St Petersburg.",
+          "hint": "travel",
+          "answer": [
+            "will travel",
+            "'ll travel"
+          ],
+          "explain": "next week → will."
+        },
+        {
+          "kind": "gaps",
+          "text": "He ___ meat. He's a vegetarian.",
+          "hint": "not / eat",
+          "answer": [
+            "doesn't eat",
+            "does not eat"
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "___ you watch the match last night?",
+          "answer": "Did",
+          "explain": "last night → **Did**."
+        },
+        {
+          "kind": "gaps",
+          "text": "I'm tired. I think I ___ to bed early tonight.",
+          "hint": "go",
+          "answer": [
+            "will go",
+            "'ll go"
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "What time ___ the train leave?",
+          "answer": "does"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Listening",
+      "title": "Voice Message: Christmas Plans",
+      "icon": "🎧",
+      "goal": "Аудирование: понять детали голосового сообщения (время, место, планы)",
+      "instruction": {
+        "en": "Your friend Dan sent you a voice message. Listen and answer.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Hey, it's Dan! Listen, about the weekend."
+            },
+            {
+              "en": "We're not going to the ice rink on Saturday. It's closed for repairs."
+            },
+            {
+              "en": "So I want to go bowling instead. Let's meet at the shopping centre at six, near the cinema."
+            },
+            {
+              "en": "Kate can't come, she's working, but Mike will join us later, at about eight."
+            },
+            {
+              "en": "Oh, and please bring the board game. We can play at my place after bowling. Call me back!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why aren't they going to the ice rink?",
+              "options": [
+                "It's closed for repairs.",
+                "Kate is working.",
+                "It's too expensive."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What does Dan want to do instead?",
+              "options": [
+                "go bowling",
+                "go to the cinema",
+                "go shopping"
+              ],
+              "answer": 0,
+              "explain": "Они встречаются **возле** кинотеатра, но идут на боулинг."
+            },
+            {
+              "q": "What time will Mike come?",
+              "options": [
+                "at about 8",
+                "at 6",
+                "He won't come."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What should you bring?",
+              "options": [
+                "a board game",
+                "skates",
+                "food"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Multiple Choice",
+      "title": "Present Simple vs Present Continuous",
+      "icon": "⚖️",
+      "goal": "Вводим: Present Simple vs Present Continuous",
+      "instruction": {
+        "en": "Routine or right now? Choose the correct form.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Simple or Continuous?",
+          "text": "**Present Simple** — обычно, регулярно, факты: I **work** in an office.\n**Present Continuous** — прямо сейчас или временно: I**'m working** from home this week.\nМаркеры: usually, every day, often → Simple; now, right now, at the moment, this week → Continuous.\nГлаголы like, want, know, need обычно **не** ставятся в Continuous."
+        },
+        {
+          "kind": "choice",
+          "q": "I can't talk right now. I ___ dinner.",
+          "options": [
+            "'m cooking",
+            "cook"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "He ___ to work by metro every day.",
+          "options": [
+            "goes",
+            "is going"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "This week I ___ at my parents' place because my flat is being repaired.",
+          "options": [
+            "'m staying",
+            "stay"
+          ],
+          "answer": 0,
+          "explain": "Временная ситуация → Continuous."
+        },
+        {
+          "kind": "choice",
+          "q": "I ___ what you mean.",
+          "options": [
+            "know",
+            "am knowing"
+          ],
+          "answer": 0,
+          "explain": "**know** не ставится в Continuous."
+        },
+        {
+          "kind": "choice",
+          "q": "Look! It ___ again.",
+          "options": [
+            "'s snowing",
+            "snows"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "What ___ you usually ___ on weekends?",
+          "options": [
+            "do … do",
+            "are … doing"
+          ],
+          "answer": 0,
+          "explain": "usually → Present Simple."
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Christmas Mystery",
+      "title": "Who Broke the Office Printer?",
+      "icon": "🖨️",
+      "goal": "Вводим: Past Continuous (was / were + -ing) — что делал в момент в прошлом",
+      "instruction": {
+        "en": "Someone broke the office printer at 3 pm on Friday. Read the alibis and find who did it.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Past Continuous",
+          "text": "**was / were + глагол-ing** — что происходило в определённый момент в прошлом.\nAt 3 pm I **was having** a meeting. — They **were talking** on the phone.\nВопрос: What **were** you **doing** at 3 pm?"
+        },
+        {
+          "kind": "read",
+          "title": "The alibis",
+          "text": [
+            {
+              "who": "Anna",
+              "en": "At 3 pm I was having a video call with a client. You can check my calendar."
+            },
+            {
+              "who": "Igor",
+              "en": "I was eating a sandwich in the kitchen. I was alone there."
+            },
+            {
+              "who": "Max",
+              "en": "I was making coffee in the kitchen at 3 pm. I wasn't near the printer!"
+            },
+            {
+              "who": "Lena",
+              "en": "I wasn't in the office. I was driving to the airport. Here's my parking ticket."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What was Anna doing at 3 pm?",
+              "options": [
+                "She was having a video call.",
+                "She was printing.",
+                "She was eating."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Whose alibi has a problem?",
+              "options": [
+                "Max's",
+                "Anna's",
+                "Lena's"
+              ],
+              "answer": 0,
+              "explain": "Max says he was making coffee in the kitchen, but Igor says he was alone there. Max isn't telling the truth 😉"
+            },
+            {
+              "q": "Who broke the printer?",
+              "options": [
+                "Max",
+                "Igor",
+                "Lena"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "What ___ you doing at 3 pm on Friday?",
+          "answer": "were",
+          "hint": "be"
+        },
+        {
+          "kind": "gaps",
+          "text": "I ___ a sandwich when I heard the noise.",
+          "hint": "eat",
+          "answer": "was eating"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Multiple Choice",
+      "title": "Modal Verbs",
+      "icon": "🚦",
+      "goal": "Вводим: can / could / must / have to / should",
+      "instruction": {
+        "en": "Everyday situations. Choose the best modal verb.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Modal verbs",
+          "text": "**can** — могу, умею; **could** — мог (в прошлом) / вежливая просьба.\n**must** — должен (сам так считаю, правило); **have to** — приходится (обстоятельства).\n**should** — совет: You **should** rest.\nПосле модальных — глагол **без to** (кроме have to)."
+        },
+        {
+          "kind": "choice",
+          "q": "You look tired. You ___ take a day off.",
+          "options": [
+            "should",
+            "can",
+            "could"
+          ],
+          "answer": 0,
+          "explain": "Совет → **should**."
+        },
+        {
+          "kind": "choice",
+          "q": "I ___ get up at 6 tomorrow because my train leaves at 7.",
+          "options": [
+            "have to",
+            "can",
+            "should to"
+          ],
+          "answer": 0,
+          "explain": "Обстоятельства вынуждают → **have to**."
+        },
+        {
+          "kind": "choice",
+          "q": "When I was ten, I ___ swim really well.",
+          "options": [
+            "could",
+            "can",
+            "must"
+          ],
+          "answer": 0,
+          "explain": "Умел в прошлом → **could**."
+        },
+        {
+          "kind": "choice",
+          "q": "Passengers ___ show their passport at check-in.",
+          "options": [
+            "must",
+            "should",
+            "can"
+          ],
+          "answer": 0,
+          "explain": "Правило → **must**."
+        },
+        {
+          "kind": "choice",
+          "q": "___ you pass me the salt, please?",
+          "options": [
+            "Could",
+            "Must",
+            "Should"
+          ],
+          "answer": 0,
+          "explain": "Вежливая просьба → **Could you**…?"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "You should to call your mum.",
+          "wrong": "to",
+          "correct": "You should call your mum.",
+          "explain": "После **should** — без to."
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Find the Mistake",
+      "title": "Articles & Prepositions",
+      "icon": "🧷",
+      "goal": "Вводим: артикли a / an / the / — и предлоги времени и места (in / on / at)",
+      "instruction": {
+        "en": "Find the mistake in each sentence.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Quick rules",
+          "text": "**a / an** — один из многих, впервые: I bought **a** car.\n**the** — конкретный, уже известный: **The** car is red.\n**at** 7 pm, **at** the weekend · **on** Monday, **on** 31 December · **in** December, **in** 2027, **in** the morning."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I'll see you in Monday.",
+          "wrong": "in",
+          "correct": "I'll see you on Monday.",
+          "explain": "Дни недели — **on**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "She is an engineer and he is teacher.",
+          "wrong": "teacher",
+          "correct": "She is an engineer and he is a teacher.",
+          "explain": "Профессия — с **a / an**: he is **a** teacher."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "We met on the morning at the station.",
+          "wrong": "on",
+          "correct": "We met in the morning at the station.",
+          "explain": "**in** the morning."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Look at this photo. A man next to the tree is my boss.",
+          "wrong": "A",
+          "correct": "Look at this photo. The man next to the tree is my boss.",
+          "explain": "Конкретный человек на фото → **the**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "My birthday is at 3 March.",
+          "wrong": "at",
+          "correct": "My birthday is on 3 March.",
+          "explain": "Даты — **on**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "He lives in the Moscow.",
+          "wrong": "the",
+          "correct": "He lives in Moscow.",
+          "explain": "С названиями городов артикль не нужен."
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Reading",
+      "title": "Choosing a Holiday Destination",
+      "icon": "🏔️",
+      "goal": "Вводим: сравнительная и превосходная степень (cheaper, more interesting, the best)",
+      "instruction": {
+        "en": "You have a week off in January. Compare three places and choose.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Comparatives & superlatives",
+          "text": "Короткие: cheap → cheap**er** → **the** cheap**est**; big → big**ger** → the big**gest**.\nДлинные: interesting → **more** interesting → **the most** interesting.\nИсключения: good → **better** → **the best**; bad → **worse** → **the worst**.\nСравнение: X is cheaper **than** Y."
+        },
+        {
+          "kind": "read",
+          "title": "Three options",
+          "text": [
+            {
+              "en": "🏔️ Sheregesh: a ski resort in Siberia. A week costs about 60,000 roubles. It's the coldest place of the three, but the snow is amazing."
+            },
+            {
+              "en": "🌊 Sochi: mountains and the sea. A week costs about 75,000 roubles. It's warmer than Sheregesh, and you can ski in the mountains."
+            },
+            {
+              "en": "🏛️ Kazan: a city trip. A week costs about 35,000 roubles. It's the cheapest option, and the food is great, but there's no skiing."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which is the most expensive option?",
+              "options": [
+                "Sochi",
+                "Sheregesh",
+                "Kazan"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Kazan is ___ than Sheregesh.",
+              "options": [
+                "cheaper",
+                "more cheap",
+                "the cheapest"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Which place is the coldest?",
+              "options": [
+                "Sheregesh",
+                "Sochi",
+                "Kazan"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "You want to ski AND to spend the least money. Where should you go?",
+              "options": [
+                "Sheregesh",
+                "Kazan",
+                "Sochi"
+              ],
+              "answer": 0,
+              "explain": "В Казани лыж нет, а Шерегеш дешевле Сочи."
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "For me, a city trip is ___ interesting than a beach holiday.",
+          "answer": "more",
+          "hint": "interesting → ?"
+        },
+        {
+          "kind": "gaps",
+          "text": "That was the ___ holiday of my life!",
+          "answer": "best",
+          "hint": "good → ?"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Speaking",
+      "title": "Christmas Conversation",
+      "icon": "🎙️",
+      "goal": "Говорение: все времена группы Simple в живом разговоре",
+      "instruction": {
+        "en": "A friend asks you about the holidays. Answer each question in 2–3 sentences and record yourself.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Listen to each question (🔊) and answer in 2–3 sentences. Then record all your answers in one go.",
+            "ru": ""
+          },
+          "questions": [
+            {
+              "en": "What do you usually do on New Year's Eve?",
+              "hint": "Usually I… / We usually…"
+            },
+            {
+              "en": "How did you celebrate last New Year?",
+              "hint": "Last year I… We went… / We didn't…"
+            },
+            {
+              "en": "What are you doing these days to prepare for the holidays?",
+              "hint": "These days I'm… -ing"
+            },
+            {
+              "en": "What will you do on January 1st?",
+              "hint": "I think I'll… / I won't…"
+            },
+            {
+              "en": "What is the best present you have ever got?",
+              "hint": "The best present was…"
+            }
+          ],
+          "model": [
+            {
+              "en": "Usually I celebrate New Year with my friends. We cook together and watch the fireworks."
+            },
+            {
+              "en": "Last New Year I went to my parents' place. We didn't go out because it was very cold."
+            },
+            {
+              "en": "On January 1st I think I'll sleep until noon and then I'll go for a walk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "Christmas Grammar Quiz",
+      "icon": "🏆",
+      "goal": "Повторяем всё: Simple-времена, Continuous, модальные, артикли, сравнения",
+      "instruction": {
+        "en": "The final grammar quiz of the year. Let's go!",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "q": "My sister ___ in Moscow, but this month she ___ in Kazan.",
+          "options": [
+            "lives … is working",
+            "is living … works",
+            "live … working"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "___ you see the fireworks last night?",
+          "options": [
+            "Did",
+            "Do",
+            "Were"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ (have) dinner when the lights went out.",
+          "answer": "were having"
+        },
+        {
+          "kind": "choice",
+          "q": "I think 2027 ___ a great year.",
+          "options": [
+            "will be",
+            "is being",
+            "be"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "You ___ drive. You had two glasses of champagne.",
+          "options": [
+            "shouldn't",
+            "should",
+            "can"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "This winter is more cold than last winter.",
+          "wrong": "more",
+          "correct": "This winter is colder than last winter.",
+          "explain": "Короткое прилагательное: cold → **colder**."
+        },
+        {
+          "kind": "choice",
+          "q": "See you ___ 31 December ___ 10 pm!",
+          "options": [
+            "on … at",
+            "in … at",
+            "at … on"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "hint": "Что ты делал вчера в 8 вечера?",
+          "answer": "What were you doing at 8 pm yesterday?"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Alexander,\nseventeen days, seventeen challenges — and your grammar base is now much stronger. You built questions, translated sentences, solved the printer mystery and talked about your holidays in English.\nThe Simple tenses are your solid foundation now, and you've already started Continuous, modals and comparatives. Next year we'll build on it.\nHappy New Year! I wish you a great year, new opportunities and lots of reasons to speak English. 🎉",
+      "ru": ""
+    },
+    "signature": "Your teacher 🎄"
+  }
+}

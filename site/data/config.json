@@ -1,0 +1,14 @@
+{
+  "title": "English Christmas Magic",
+  "start": "2026-12-15",
+  "end": "2026-12-31",
+  "timezone": "Europe/Moscow",
+  "students": [
+    { "id": "marina", "name": "Marina", "theme": "cocoa", "emoji": "☕" },
+    { "id": "yulia", "name": "Yulia", "theme": "sky", "emoji": "✈️" },
+    { "id": "shagane", "name": "Shagane", "theme": "ribbon", "emoji": "🎀" },
+    { "id": "anzhelika", "name": "Anzhelika", "theme": "lantern", "emoji": "🏮" },
+    { "id": "tasya", "name": "Tasya", "theme": "evergreen", "emoji": "⭐" },
+    { "id": "alexander", "name": "Alexander", "theme": "frost", "emoji": "❄️" }
+  ]
+}

@@ -1,0 +1,2191 @@
+{
+  "id": "marina",
+  "name": "Marina",
+  "translations": true,
+  "days": [
+    {
+      "day": 1,
+      "type": "Interactive Dialogue",
+      "title": "Cozy Christmas Cafe",
+      "icon": "☕",
+      "goal": "Повторяем: want to + глагол, лексика кафе (waiter, to order, coffee lover)",
+      "instruction": {
+        "en": "You are in a Christmas cafe. Order a drink!",
+        "ru": "Ты в рождественском кафе. Закажи напиток!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Words for today",
+          "words": [
+            {
+              "en": "waiter",
+              "ru": "официант",
+              "emoji": "🤵"
+            },
+            {
+              "en": "to order",
+              "ru": "заказывать",
+              "emoji": "📝"
+            },
+            {
+              "en": "coffee lover",
+              "ru": "кофеман, любитель кофе",
+              "emoji": "☕❤️"
+            },
+            {
+              "en": "hot chocolate",
+              "ru": "горячий шоколад",
+              "emoji": "🍫"
+            },
+            {
+              "en": "cake",
+              "ru": "торт, пирожное",
+              "emoji": "🍰"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I want a coffee, please.",
+              "ru": "Я хочу кофе, пожалуйста."
+            },
+            {
+              "en": "I want to order a cake.",
+              "ru": "Я хочу заказать пирожное."
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "scene": "☕🎄 The Snowflake Cafe",
+          "lines": [
+            {
+              "who": "Waiter",
+              "emoji": "🤵",
+              "en": "Hello! Merry Christmas! Welcome to the Snowflake Cafe.",
+              "ru": "Здравствуйте! С Рождеством! Добро пожаловать в кафе «Снежинка»."
+            },
+            {
+              "who": "Waiter",
+              "emoji": "🤵",
+              "en": "What do you want to order?",
+              "ru": "Что вы хотите заказать?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "I want a cappuccino, please.",
+                "I want cappuccino order.",
+                "Cappuccino I want, please."
+              ],
+              "answer": 0,
+              "explain": "Порядок слов: **I want + a + напиток + please**.",
+              "ru": "Я хочу капучино, пожалуйста."
+            },
+            {
+              "who": "Waiter",
+              "emoji": "🤵",
+              "en": "Big or small?",
+              "ru": "Большой или маленький?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Big, please.",
+                "Yes, please.",
+                "I am big."
+              ],
+              "answer": 0,
+              "explain": "На вопрос «big **or** small?» нельзя ответить yes — нужно выбрать. А **I am big** = «Я большая» 😄",
+              "ru": "Большой, пожалуйста."
+            },
+            {
+              "who": "Waiter",
+              "emoji": "🤵",
+              "en": "Do you want a cake? We have a Christmas cake today.",
+              "ru": "Хотите пирожное? Сегодня у нас рождественский торт."
+            },
+            {
+              "who": "You",
+              "options": [
+                "No, thank you. I don't want a cake.",
+                "No, thank you. I doesn't want a cake.",
+                "No, thank you. I not want a cake."
+              ],
+              "answer": 0,
+              "explain": "С **I** отрицание — **don't**: I don't want.",
+              "ru": "Нет, спасибо. Я не хочу пирожное."
+            },
+            {
+              "who": "Waiter",
+              "emoji": "🤵",
+              "en": "You are a real coffee lover!",
+              "ru": "Вы настоящий кофеман!"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes! I drink coffee every morning.",
+                "Yes! I drinks coffee every morning.",
+                "Yes! I drinking coffee every morning."
+              ],
+              "answer": 0,
+              "explain": "С **I** глагол без -s: **I drink**.",
+              "ru": "Да! Я пью кофе каждое утро."
+            },
+            {
+              "who": "Waiter",
+              "emoji": "🤵",
+              "en": "Here is your cappuccino. Enjoy!",
+              "ru": "Вот ваш капучино. Приятного аппетита!"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thank you very much!",
+                "You're welcome!",
+                "Goodbye, waiter!"
+              ],
+              "answer": 0,
+              "explain": "**You're welcome** — это ответ на «спасибо». Здесь благодарим мы: **Thank you very much!**",
+              "ru": "Большое спасибо!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🤵",
+          "q": "Who takes your order in a cafe?",
+          "qRu": "Кто принимает заказ в кафе?",
+          "options": [
+            "a waiter",
+            "a coffee lover",
+            "a bill"
+          ],
+          "optionsRu": [
+            "официант",
+            "кофеман",
+            "счёт"
+          ],
+          "answer": 0,
+          "explain": "**Waiter** — официант. Он принимает заказ."
+        },
+        {
+          "kind": "order",
+          "answer": "I want to order a hot chocolate.",
+          "ru": "Я хочу заказать горячий шоколад.",
+          "explain": "**want to + глагол**: want to order, want to drink."
+        },
+        {
+          "kind": "gaps",
+          "pic": "☕❤️",
+          "text": "I am a coffee ___! I drink coffee every day.",
+          "options": [
+            "lover",
+            "waiter",
+            "order"
+          ],
+          "answer": "lover",
+          "ru": "Я кофеман! Я пью кофе каждый день."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Vocabulary Quiz",
+      "title": "Christmas Breakfast",
+      "icon": "🍳",
+      "goal": "Повторяем: еда (fried eggs, omelette, grilled vegetables, scramble)",
+      "instruction": {
+        "en": "It's Christmas morning! Choose your breakfast.",
+        "ru": "Рождественское утро! Выбери себе завтрак."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Christmas breakfast menu",
+          "words": [
+            {
+              "en": "fried eggs",
+              "ru": "яичница-глазунья",
+              "emoji": "🍳"
+            },
+            {
+              "en": "omelette",
+              "ru": "омлет",
+              "emoji": "🥚"
+            },
+            {
+              "en": "scrambled eggs",
+              "ru": "яичница-болтунья",
+              "emoji": "🥄"
+            },
+            {
+              "en": "grilled vegetables",
+              "ru": "овощи на гриле",
+              "emoji": "🫑"
+            }
+          ],
+          "examples": [
+            {
+              "en": "For breakfast, I usually eat fried eggs.",
+              "ru": "На завтрак я обычно ем глазунью."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🍳",
+          "q": "What is it?",
+          "qRu": "Что это?",
+          "options": [
+            "fried eggs",
+            "grilled vegetables",
+            "coffee"
+          ],
+          "answer": 0,
+          "ru": "Это яичница-глазунья."
+        },
+        {
+          "kind": "choice",
+          "pic": "🥚 + 🥛 ➡️ 🍳",
+          "q": "Eggs and milk in a pan. What is it?",
+          "qRu": "Яйца и молоко на сковороде. Что это?",
+          "options": [
+            "an omelette",
+            "a bill",
+            "a train"
+          ],
+          "answer": 0,
+          "explain": "Яйца + молоко = **omelette** (омлет)."
+        },
+        {
+          "kind": "choice",
+          "pic": "🫑🍆🔥",
+          "q": "What is it?",
+          "qRu": "Что это?",
+          "options": [
+            "grilled vegetables",
+            "fried eggs",
+            "an omelette"
+          ],
+          "answer": 0,
+          "ru": "Это овощи на гриле."
+        },
+        {
+          "kind": "choice",
+          "pic": "🥚🥄🔄",
+          "q": "You scramble eggs in a pan. What is it?",
+          "qRu": "Ты перемешиваешь яйца на сковороде. Что получится?",
+          "options": [
+            "scrambled eggs",
+            "fried eggs",
+            "grilled vegetables"
+          ],
+          "answer": 0,
+          "explain": "**to scramble** — перемешивать. **Scrambled eggs** — яичница-болтунья."
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "fried eggs",
+              "🍳 глазунья"
+            ],
+            [
+              "omelette",
+              "🥚 омлет"
+            ],
+            [
+              "scrambled eggs",
+              "🥄 болтунья"
+            ],
+            [
+              "grilled vegetables",
+              "🫑 овощи на гриле"
+            ],
+            [
+              "coffee",
+              "☕ кофе"
+            ]
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🥚",
+          "text": "For breakfast, I usually ___ an omelette.",
+          "options": [
+            "eat",
+            "eats",
+            "eating"
+          ],
+          "answer": "eat",
+          "explain": "С **I** глагол без -s: I eat.",
+          "ru": "На завтрак я обычно ем омлет."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Multiple Choice",
+      "title": "Much or Many?",
+      "icon": "🛒",
+      "goal": "Повторяем: much / many / a lot of, исчисляемые и неисчисляемые",
+      "instruction": {
+        "en": "Make a Christmas shopping list. Choose much, many or a lot of.",
+        "ru": "Составь рождественский список покупок. Выбери much, many или a lot of."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Much, many, a lot of",
+          "text": "**many** — с тем, что можно посчитать: many presents 🎁, many cookies 🍪\n**much** — с тем, что нельзя посчитать: much coffee ☕, much snow ❄️, much money 💶 (чаще в вопросах и отрицаниях)\n**a lot of** — с любыми словами: a lot of presents, a lot of snow",
+          "examples": [
+            {
+              "en": "How many presents do you want?",
+              "ru": "Сколько подарков ты хочешь?"
+            },
+            {
+              "en": "I don't drink much coffee.",
+              "ru": "Я пью не много кофе."
+            },
+            {
+              "en": "There is a lot of snow!",
+              "ru": "Как много снега!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🎁🎁🎁",
+          "q": "How ___ presents do you want?",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": 0,
+          "explain": "Подарки можно посчитать (1, 2, 3 🎁) → **many**.",
+          "ru": "Сколько подарков ты хочешь?"
+        },
+        {
+          "kind": "choice",
+          "pic": "☕",
+          "q": "How ___ coffee do you drink every day?",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 0,
+          "explain": "Кофе нельзя посчитать (нельзя сказать «два кофе-жидкости») → **much**.",
+          "ru": "Сколько кофе ты пьёшь каждый день?"
+        },
+        {
+          "kind": "choice",
+          "pic": "❄️❄️❄️",
+          "q": "There is ___ snow in the city today!",
+          "options": [
+            "a lot of",
+            "many"
+          ],
+          "answer": 0,
+          "explain": "Снег — неисчисляемое, поэтому не many. В утверждении лучше **a lot of**.",
+          "ru": "Сегодня в городе много снега!"
+        },
+        {
+          "kind": "choice",
+          "pic": "💶",
+          "q": "I don't have ___ money for presents.",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 0,
+          "explain": "Money — неисчисляемое. В отрицании: **not much**.",
+          "ru": "У меня не так много денег на подарки."
+        },
+        {
+          "kind": "choice",
+          "pic": "🥚🥚🥚🥚",
+          "q": "We need ___ eggs for the Christmas cake.",
+          "options": [
+            "a lot of",
+            "much"
+          ],
+          "answer": 0,
+          "explain": "Яйца можно посчитать → не much. **A lot of** подходит ко всему.",
+          "ru": "Нам нужно много яиц для рождественского торта."
+        },
+        {
+          "kind": "choice",
+          "pic": "🎉👩‍👩‍👧‍👦",
+          "q": "How ___ people are at the party?",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": 0,
+          "explain": "**people** — люди, их можно посчитать → **many**.",
+          "ru": "Сколько людей на вечеринке?"
+        },
+        {
+          "kind": "choice",
+          "q": "Which one is uncountable?",
+          "qRu": "Что из этого нельзя посчитать?",
+          "options": [
+            "milk 🥛",
+            "an apple 🍎",
+            "a cookie 🍪"
+          ],
+          "optionsRu": [
+            "молоко",
+            "яблоко",
+            "печенье"
+          ],
+          "answer": 0,
+          "explain": "Яблоки и печенье можно посчитать. **Milk** — нет: much milk, a lot of milk."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Unscramble the Sentence",
+      "title": "My Christmas Morning",
+      "icon": "🌅",
+      "goal": "Повторяем: порядок слов в Present Simple, usually / sometimes / every morning",
+      "instruction": {
+        "en": "Build sentences about your morning.",
+        "ru": "Собери предложения о своём утре."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Word order",
+          "text": "Порядок слов: **I + usually / sometimes + глагол + …**\nВопрос: **Do you** + глагол…?\nОтрицание: I **don't** + глагол.",
+          "examples": [
+            {
+              "en": "I usually drink coffee.",
+              "ru": "Я обычно пью кофе."
+            },
+            {
+              "en": "Do you walk every day?",
+              "ru": "Ты гуляешь каждый день?"
+            },
+            {
+              "en": "I don't drink tea.",
+              "ru": "Я не пью чай."
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "I usually drink coffee every morning.",
+          "ru": "Я обычно пью кофе каждое утро.",
+          "explain": "**usually** стоит перед глаголом: I usually drink."
+        },
+        {
+          "kind": "order",
+          "answer": "I sometimes listen to music in the morning.",
+          "ru": "Иногда я слушаю музыку утром.",
+          "explain": "**listen to music** — слушать музыку (не забываем **to**)."
+        },
+        {
+          "kind": "order",
+          "answer": "I don't drink tea in the morning.",
+          "ru": "Я не пью чай утром.",
+          "explain": "Отрицание: **I don't + глагол**."
+        },
+        {
+          "kind": "order",
+          "answer": "Do you walk every day?",
+          "ru": "Ты гуляешь каждый день?",
+          "explain": "Вопрос начинается с **Do**: Do you…?"
+        },
+        {
+          "kind": "order",
+          "answer": "It depends on my mood.",
+          "ru": "Это зависит от моего настроения.",
+          "explain": "**depend on** — зависеть от. It → depend**s**."
+        },
+        {
+          "kind": "choice",
+          "q": "Which sentence is correct?",
+          "qRu": "Какое предложение правильное?",
+          "options": [
+            "I usually walk in the park.",
+            "I walk usually in the park.",
+            "Usually walk I in the park."
+          ],
+          "answer": 0,
+          "explain": "**usually** — перед глаголом.",
+          "ru": "Я обычно гуляю в парке."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Listening",
+      "title": "At the Station",
+      "icon": "🚆",
+      "goal": "Повторяем: travel, train, plane, family, conversation (на слух)",
+      "instruction": {
+        "en": "Listen to Kate. She talks about her winter trips.",
+        "ru": "Послушай Кейт. Она рассказывает о своих зимних поездках."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Words to help you",
+          "words": [
+            {
+              "en": "by train",
+              "ru": "на поезде",
+              "emoji": "🚆"
+            },
+            {
+              "en": "by plane",
+              "ru": "на самолёте",
+              "emoji": "✈️"
+            },
+            {
+              "en": "slow",
+              "ru": "медленный",
+              "emoji": "🐢"
+            },
+            {
+              "en": "to talk",
+              "ru": "разговаривать",
+              "emoji": "💬"
+            }
+          ]
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Hi! My name is Kate.",
+              "ru": "Привет! Меня зовут Кейт."
+            },
+            {
+              "en": "I love to travel.",
+              "ru": "Я люблю путешествовать."
+            },
+            {
+              "en": "Every winter, I travel with my family.",
+              "ru": "Каждую зиму я путешествую со своей семьёй."
+            },
+            {
+              "en": "We don't go by plane. We go by train.",
+              "ru": "Мы не летаем на самолёте. Мы ездим на поезде."
+            },
+            {
+              "en": "The train is slow, but it is quiet.",
+              "ru": "Поезд медленный, но в нём тихо."
+            },
+            {
+              "en": "On the train, we talk and drink tea.",
+              "ru": "В поезде мы разговариваем и пьём чай."
+            },
+            {
+              "en": "I love these conversations!",
+              "ru": "Я обожаю эти разговоры!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who does Kate travel with?",
+              "qRu": "С кем путешествует Кейт?",
+              "options": [
+                "with her family",
+                "with her friend",
+                "with her dog"
+              ],
+              "optionsRu": [
+                "с семьёй",
+                "с подругой",
+                "с собакой"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "How do they travel?",
+              "qRu": "На чём они путешествуют?",
+              "options": [
+                "by train 🚆",
+                "by plane ✈️",
+                "by car 🚗"
+              ],
+              "optionsRu": [
+                "на поезде",
+                "на самолёте",
+                "на машине"
+              ],
+              "answer": 0,
+              "explain": "We don't go by plane. We go **by train**."
+            },
+            {
+              "q": "The train is…",
+              "qRu": "Поезд…",
+              "options": [
+                "slow and quiet",
+                "fast and quiet",
+                "slow and noisy"
+              ],
+              "optionsRu": [
+                "медленный и тихий",
+                "быстрый и тихий",
+                "медленный и шумный"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What do they do on the train?",
+              "qRu": "Что они делают в поезде?",
+              "options": [
+                "They talk and drink tea.",
+                "They sleep and eat.",
+                "They listen to music."
+              ],
+              "optionsRu": [
+                "Разговаривают и пьют чай.",
+                "Спят и едят.",
+                "Слушают музыку."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "When does Kate travel?",
+              "qRu": "Когда Кейт путешествует?",
+              "options": [
+                "every winter ❄️",
+                "every summer ☀️",
+                "every morning 🌅"
+              ],
+              "optionsRu": [
+                "каждую зиму",
+                "каждое лето",
+                "каждое утро"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "We travel by train.",
+          "ru": "Мы путешествуем на поезде."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Spot the Mistake",
+      "title": "She Drinks, He Walks",
+      "icon": "🔍",
+      "goal": "Повторяем: -s с he / she / it, don't / doesn't",
+      "instruction": {
+        "en": "Santa's elf writes sentences, but he makes mistakes. Help him!",
+        "ru": "Эльф Санты пишет предложения, но ошибается. Помоги ему!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "He, she, it",
+          "text": "**he / she / it** + глагол с **-s**: She drink**s** coffee.\nОтрицание: She **doesn't** drink (без -s!).\nВопрос: **Does** she drink…? (без -s!)",
+          "examples": [
+            {
+              "en": "She drinks coffee.",
+              "ru": "Она пьёт кофе."
+            },
+            {
+              "en": "He doesn't drink tea.",
+              "ru": "Он не пьёт чай."
+            },
+            {
+              "en": "Does she like music?",
+              "ru": "Она любит музыку?"
+            }
+          ]
+        },
+        {
+          "kind": "mistake",
+          "sentence": "My friend drink coffee every morning.",
+          "wrong": "drink",
+          "correct": "My friend drinks coffee every morning.",
+          "explain": "My friend = she / he → глагол с **-s**: drinks.",
+          "ru": "Моя подруга пьёт кофе каждое утро."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "She don't like grilled vegetables.",
+          "wrong": "don't",
+          "correct": "She doesn't like grilled vegetables.",
+          "explain": "С **she** отрицание — **doesn't**.",
+          "ru": "Она не любит овощи на гриле."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "He doesn't walks in the park.",
+          "wrong": "walks",
+          "correct": "He doesn't walk in the park.",
+          "explain": "После **doesn't** глагол без -s: doesn't walk.",
+          "ru": "Он не гуляет в парке."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Anna listen to music every evening.",
+          "wrong": "listen",
+          "correct": "Anna listens to music every evening.",
+          "explain": "Anna = she → **listens**.",
+          "ru": "Анна слушает музыку каждый вечер."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Does she wants a coffee?",
+          "wrong": "wants",
+          "correct": "Does she want a coffee?",
+          "explain": "В вопросе с **Does** глагол без -s: Does she want…?",
+          "ru": "Она хочет кофе?"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I usually reads in the library.",
+          "wrong": "reads",
+          "correct": "I usually read in the library.",
+          "explain": "С **I** глагол без -s: I read.",
+          "ru": "Я обычно читаю в библиотеке."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Speaking",
+      "title": "It Depends on My Mood",
+      "icon": "🎧",
+      "goal": "Повторяем: usually / sometimes, It depends on my mood. Учимся отвечать полной фразой",
+      "instruction": {
+        "en": "Answer in full sentences, not in one word!",
+        "ru": "Отвечай полными фразами, а не одним словом!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "One word → a full sentence",
+          "text": "❌ Do you drink coffee? — **Yes.**\n✅ Do you drink coffee? — **Yes, I do. I drink coffee every morning.**\n\nЦелая фраза звучит увереннее! 💪",
+          "examples": [
+            {
+              "en": "Do you walk every day? — Sometimes. It depends on my mood.",
+              "ru": "Ты гуляешь каждый день? — Иногда. Это зависит от моего настроения."
+            },
+            {
+              "en": "Do you like music? — Yes, I do. I listen to music every day.",
+              "ru": "Ты любишь музыку? — Да. Я слушаю музыку каждый день."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "“Do you listen to music every day?” Which answer is the best?",
+          "qRu": "«Ты слушаешь музыку каждый день?» Какой ответ лучше всего?",
+          "options": [
+            "Yes, I do. I listen to music every morning.",
+            "Music.",
+            "Yes, music, morning."
+          ],
+          "answer": 0,
+          "explain": "Полная фраза: **Yes, I do.** + ещё одно предложение."
+        },
+        {
+          "kind": "choice",
+          "q": "Do you walk in the evening? — Sometimes. It ___ on my mood.",
+          "options": [
+            "depends",
+            "depend",
+            "depending"
+          ],
+          "answer": 0,
+          "explain": "**It** → глагол с -s: it depend**s**.",
+          "ru": "Ты гуляешь вечером? — Иногда. Это зависит от моего настроения."
+        },
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Record your answers. Speak in full sentences!",
+            "ru": "Запиши ответы голосом. Говори полными фразами!"
+          },
+          "questions": [
+            {
+              "en": "Do you drink coffee every day?",
+              "ru": "Ты пьёшь кофе каждый день?",
+              "hint": "Yes, I do. I drink… / No, I don't. I drink tea."
+            },
+            {
+              "en": "What music do you listen to?",
+              "ru": "Какую музыку ты слушаешь?",
+              "hint": "I listen to … music. It depends on my mood."
+            },
+            {
+              "en": "Do you walk in the evening?",
+              "ru": "Ты гуляешь вечером?",
+              "hint": "Sometimes. I usually walk…"
+            }
+          ],
+          "model": [
+            {
+              "en": "Yes, I do. I drink coffee every morning. I am a coffee lover!",
+              "ru": "Да. Я пью кофе каждое утро. Я кофеман!"
+            },
+            {
+              "en": "I listen to different music. It depends on my mood.",
+              "ru": "Я слушаю разную музыку. Это зависит от моего настроения."
+            },
+            {
+              "en": "Sometimes. I usually walk in the park on Sundays.",
+              "ru": "Иногда. Обычно я гуляю в парке по воскресеньям."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Interactive Dialogue",
+      "title": "Hotel Check-in",
+      "icon": "🛎️",
+      "goal": "Вводим: At the Hotel (reservation, room, key, passport). Повторяем: am / is / are",
+      "instruction": {
+        "en": "You arrive at a hotel. Talk to the receptionist.",
+        "ru": "Ты приехала в отель. Поговори с администратором."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "New words",
+          "words": [
+            {
+              "en": "reservation",
+              "ru": "бронь",
+              "emoji": "📋"
+            },
+            {
+              "en": "room",
+              "ru": "номер (в отеле)",
+              "emoji": "🛏️"
+            },
+            {
+              "en": "key",
+              "ru": "ключ",
+              "emoji": "🔑"
+            },
+            {
+              "en": "passport",
+              "ru": "паспорт",
+              "emoji": "🛂"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I have a reservation.",
+              "ru": "У меня есть бронь."
+            },
+            {
+              "en": "Here is your key.",
+              "ru": "Вот ваш ключ."
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "scene": "🏨❄️ The Winter Hotel",
+          "lines": [
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Good evening! Welcome to the Winter Hotel.",
+              "ru": "Добрый вечер! Добро пожаловать в отель «Зима»."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Do you have a reservation?",
+              "ru": "У вас есть бронь?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, I do. My name is Marina.",
+                "Yes, I am. My name is Marina.",
+                "Yes, I does. My name is Marina."
+              ],
+              "answer": 0,
+              "explain": "Вопрос начинается с **Do** → отвечаем **Yes, I do.**",
+              "ru": "Да. Меня зовут Марина."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Can I see your passport, please?",
+              "ru": "Можно ваш паспорт, пожалуйста?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, of course. Here it is.",
+                "Yes, I can see.",
+                "No, I am a passport."
+              ],
+              "answer": 0,
+              "explain": "**Here it is** — «вот, пожалуйста», когда мы что-то даём.",
+              "ru": "Да, конечно. Вот он."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Thank you. Your room is 305. Here is your key.",
+              "ru": "Спасибо. Ваш номер 305. Вот ваш ключ."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thank you! Is the room quiet?",
+                "Thank you! Are the room quiet?",
+                "Thank you! Is quiet the room?"
+              ],
+              "answer": 0,
+              "explain": "the room = it → **is**. В вопросе **Is** ставим первым: Is the room quiet?",
+              "ru": "Спасибо! В номере тихо?"
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Yes, it is very quiet. Breakfast is from 7 to 10.",
+              "ru": "Да, там очень тихо. Завтрак с 7 до 10."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Great! Where is the restaurant?",
+                "Great! Where are the restaurant?",
+                "Great! Where the restaurant is?"
+              ],
+              "answer": 0,
+              "explain": "the restaurant = it → **Where is**…?",
+              "ru": "Отлично! Где ресторан?"
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "It's on the first floor.",
+              "ru": "Он на первом этаже."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thank you very much!",
+                "You're welcome!",
+                "Goodbye, key!"
+              ],
+              "answer": 0,
+              "explain": "**You're welcome** — ответ на «спасибо». Благодарим: **Thank you very much!**",
+              "ru": "Большое спасибо!"
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "🛎️",
+              "en": "Enjoy your stay! Merry Christmas!",
+              "ru": "Хорошего отдыха! С Рождеством!"
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "reservation",
+              "📋 бронь"
+            ],
+            [
+              "room",
+              "🛏️ номер"
+            ],
+            [
+              "key",
+              "🔑 ключ"
+            ],
+            [
+              "passport",
+              "🛂 паспорт"
+            ],
+            [
+              "floor",
+              "🏢 этаж"
+            ]
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🛏️🤫",
+          "text": "The room ___ very quiet.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "is",
+          "explain": "the room = it → **is**.",
+          "ru": "В номере очень тихо."
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Mini Story",
+      "title": "A Christmas Walk",
+      "icon": "📚",
+      "goal": "Повторяем: Present Simple с he / she, library, building, quiet, to paint",
+      "instruction": {
+        "en": "Read a short story about Lena. Then answer the questions.",
+        "ru": "Прочитай короткую историю о Лене и ответь на вопросы."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Words from the story",
+          "words": [
+            {
+              "en": "library",
+              "ru": "библиотека",
+              "emoji": "📚"
+            },
+            {
+              "en": "building",
+              "ru": "здание",
+              "emoji": "🏛️"
+            },
+            {
+              "en": "quiet",
+              "ru": "тихий",
+              "emoji": "🤫"
+            },
+            {
+              "en": "to paint",
+              "ru": "рисовать красками",
+              "emoji": "🎨"
+            },
+            {
+              "en": "card",
+              "ru": "открытка",
+              "emoji": "💌"
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "Lena's Saturday",
+          "text": [
+            {
+              "en": "This is Lena. She lives in a small town.",
+              "ru": "Это Лена. Она живёт в маленьком городе."
+            },
+            {
+              "en": "Every Saturday, she walks in the old town.",
+              "ru": "Каждую субботу она гуляет по старому городу."
+            },
+            {
+              "en": "She usually goes to the library.",
+              "ru": "Обычно она ходит в библиотеку."
+            },
+            {
+              "en": "The library is a big old building.",
+              "ru": "Библиотека — это большое старое здание."
+            },
+            {
+              "en": "It is very quiet there. Lena likes quiet places.",
+              "ru": "Там очень тихо. Лена любит тихие места."
+            },
+            {
+              "en": "She reads books about travel.",
+              "ru": "Она читает книги о путешествиях."
+            },
+            {
+              "en": "Then she drinks coffee in a small cafe. She is a real coffee lover!",
+              "ru": "Потом она пьёт кофе в маленьком кафе. Она настоящий кофеман!"
+            },
+            {
+              "en": "At Christmas, she paints cards for her family.",
+              "ru": "На Рождество она рисует открытки для своей семьи."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where does Lena walk every Saturday?",
+              "qRu": "Где Лена гуляет каждую субботу?",
+              "options": [
+                "in the old town",
+                "in the park",
+                "at the station"
+              ],
+              "optionsRu": [
+                "по старому городу",
+                "в парке",
+                "на вокзале"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "The library is…",
+              "qRu": "Библиотека — это…",
+              "options": [
+                "a big old building",
+                "a small new cafe",
+                "a hotel"
+              ],
+              "optionsRu": [
+                "большое старое здание",
+                "маленькое новое кафе",
+                "отель"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What does Lena read?",
+              "qRu": "Что читает Лена?",
+              "options": [
+                "books about travel",
+                "books about food",
+                "Christmas cards"
+              ],
+              "optionsRu": [
+                "книги о путешествиях",
+                "книги о еде",
+                "рождественские открытки"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What does she do at Christmas?",
+              "qRu": "Что она делает на Рождество?",
+              "options": [
+                "She paints cards.",
+                "She builds a house.",
+                "She travels by plane."
+              ],
+              "optionsRu": [
+                "Рисует открытки.",
+                "Строит дом.",
+                "Летит на самолёте."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Lena drinks tea in the cafe.",
+              "qRu": "Лена пьёт чай в кафе.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 1,
+              "explain": "Лена пьёт **кофе** — she is a coffee lover!"
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🚶‍♀️",
+          "text": "Lena ___ in the old town every Saturday.",
+          "answer": "walks",
+          "explain": "Lena = she → глагол с -s: **walks**.",
+          "ru": "Лена гуляет по старому городу каждую субботу.",
+          "hint": "walk"
+        },
+        {
+          "kind": "gaps",
+          "pic": "🎨💌",
+          "text": "She ___ cards for her family.",
+          "answer": "paints",
+          "explain": "She → **paints**.",
+          "ru": "Она рисует открытки для своей семьи.",
+          "hint": "paint"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Fill in the Gaps",
+      "title": "Shopping Challenge",
+      "icon": "🛍️",
+      "goal": "Вводим: Shopping (How much is it?, gift, expensive, cheap). Повторяем: price, much / many",
+      "instruction": {
+        "en": "You are at a Christmas shop. Buy gifts!",
+        "ru": "Ты в рождественском магазине. Купи подарки!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Shopping words",
+          "words": [
+            {
+              "en": "gift",
+              "ru": "подарок",
+              "emoji": "🎁"
+            },
+            {
+              "en": "How much is it?",
+              "ru": "Сколько это стоит?",
+              "emoji": "💶"
+            },
+            {
+              "en": "expensive",
+              "ru": "дорогой",
+              "emoji": "💰"
+            },
+            {
+              "en": "cheap",
+              "ru": "дешёвый",
+              "emoji": "🪙"
+            }
+          ],
+          "examples": [
+            {
+              "en": "How much is it? — It's ten euros.",
+              "ru": "Сколько это стоит? — Десять евро."
+            },
+            {
+              "en": "The price is good!",
+              "ru": "Хорошая цена!"
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "pic": "🧣",
+          "text": "How ___ is this scarf?",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": "much",
+          "explain": "Цену спрашиваем так: **How much is it?**",
+          "ru": "Сколько стоит этот шарф?"
+        },
+        {
+          "kind": "gaps",
+          "pic": "🧣💶",
+          "text": "It ___ twenty euros.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": "is",
+          "explain": "О цене: **It's** (it is) twenty euros.",
+          "ru": "Он стоит двадцать евро."
+        },
+        {
+          "kind": "gaps",
+          "pic": "💍😱",
+          "text": "The price is 300 euros! It's very ___.",
+          "options": [
+            "expensive",
+            "cheap"
+          ],
+          "answer": "expensive",
+          "ru": "Цена — 300 евро! Это очень дорого."
+        },
+        {
+          "kind": "gaps",
+          "pic": "🕯️😊",
+          "text": "The price is two euros. It's ___!",
+          "options": [
+            "cheap",
+            "expensive"
+          ],
+          "answer": "cheap",
+          "ru": "Цена — два евро. Это дёшево!"
+        },
+        {
+          "kind": "gaps",
+          "pic": "🎁🎁🎁",
+          "text": "How ___ gifts do you want to buy?",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": "many",
+          "explain": "Подарки можно посчитать → **many**. (to buy — купить)",
+          "ru": "Сколько подарков ты хочешь купить?"
+        },
+        {
+          "kind": "dialogue",
+          "scene": "🎄🛍️ The Christmas Shop",
+          "lines": [
+            {
+              "who": "Shop assistant",
+              "emoji": "🧑‍💼",
+              "en": "Hello! Can I help you?",
+              "ru": "Здравствуйте! Чем могу помочь?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, please. How much is this candle?",
+                "Yes, please. How many is this candle?",
+                "Yes, please. How much are this candle?"
+              ],
+              "answer": 0,
+              "explain": "Про цену: **How much is**…? (candle 🕯️ — свеча)",
+              "ru": "Да, пожалуйста. Сколько стоит эта свеча?"
+            },
+            {
+              "who": "Shop assistant",
+              "emoji": "🧑‍💼",
+              "en": "It's eight euros.",
+              "ru": "Восемь евро."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Great! I want it. Thank you!",
+                "Great! I want to it. Thank you!",
+                "Great! I wants it. Thank you!"
+              ],
+              "answer": 0,
+              "explain": "**I want it** — я хочу это (беру). После want to нужен глагол, а здесь глагола нет.",
+              "ru": "Отлично! Беру. Спасибо!"
+            },
+            {
+              "who": "Shop assistant",
+              "emoji": "🧑‍💼",
+              "en": "Here you are. Merry Christmas!",
+              "ru": "Пожалуйста. С Рождеством!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Christmas Mystery",
+      "title": "Who Ate the Christmas Cookies?",
+      "icon": "🕵️",
+      "goal": "Повторяем: вопросы с Do / Does и отрицания в Present Simple",
+      "instruction": {
+        "en": "Someone ate the Christmas cookies! Be a detective and find the cookie thief.",
+        "ru": "Кто-то съел рождественское печенье! Стань детективом и найди похитителя."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "🍪 The Christmas Cookie Mystery",
+          "text": "The cookies are gone! Ask questions and find the thief.\nПеченье пропало! Задавай вопросы и найди вора.\n\n**Suspects / Подозреваемые:**\n👨‍🍳 Tom — the cook (повар)\n👩 Kate — the waiter (официантка)\n🐶 Max — the dog (собака)",
+          "words": [
+            {
+              "en": "thief",
+              "ru": "вор",
+              "emoji": "🦹"
+            },
+            {
+              "en": "sweet",
+              "ru": "сладкий",
+              "emoji": "🍬"
+            },
+            {
+              "en": "crumbs",
+              "ru": "крошки",
+              "emoji": "🍪"
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "instruction": {
+            "en": "Choose the correct question.",
+            "ru": "Выбери правильный вопрос."
+          },
+          "lines": [
+            {
+              "who": "You",
+              "options": [
+                "Tom, do you like cookies?",
+                "Tom, does you like cookies?",
+                "Tom, you like cookies do?"
+              ],
+              "answer": 0,
+              "explain": "С **you** — **do**: Do you like…?",
+              "ru": "Том, ты любишь печенье?"
+            },
+            {
+              "who": "Tom",
+              "emoji": "👨‍🍳",
+              "en": "No, I don't. I don't like sweet food.",
+              "ru": "Нет. Я не люблю сладкое."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Kate, do you like cookies?",
+                "Kate, do you likes cookies?",
+                "Kate, are you like cookies?"
+              ],
+              "answer": 0,
+              "explain": "После **do** глагол без -s. **are** здесь не нужен.",
+              "ru": "Кейт, ты любишь печенье?"
+            },
+            {
+              "who": "Kate",
+              "emoji": "👩",
+              "en": "Yes, I do! But I don't work on Sundays. Today is Sunday. I am at home!",
+              "ru": "Да! Но я не работаю по воскресеньям. Сегодня воскресенье. Я дома!"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Tom, does Max like cookies?",
+                "Tom, do Max like cookies?",
+                "Tom, does Max likes cookies?"
+              ],
+              "answer": 0,
+              "explain": "Max = he → **Does** + глагол без -s: Does Max like…?",
+              "ru": "Том, а Макс любит печенье?"
+            },
+            {
+              "who": "Tom",
+              "emoji": "👨‍🍳",
+              "en": "Oh yes, he loves cookies! And look — there are crumbs on his nose!",
+              "ru": "О да, он обожает печенье! И посмотри — у него крошки на носу!"
+            },
+            {
+              "who": "Max",
+              "emoji": "🐶",
+              "en": "Woof!",
+              "ru": "Гав!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🕵️❓",
+          "q": "Who is the cookie thief?",
+          "qRu": "Кто похитил печенье?",
+          "options": [
+            "Max the dog 🐶",
+            "Tom the cook 👨‍🍳",
+            "Kate the waiter 👩"
+          ],
+          "answer": 0,
+          "explain": "Tom **doesn't** like sweet food. Kate **doesn't** work on Sundays. А у Макса крошки на носу! 🐶🍪"
+        },
+        {
+          "kind": "gaps",
+          "pic": "👨‍🍳🙅",
+          "text": "Tom ___ like sweet food.",
+          "answer": [
+            "doesn't",
+            "does not"
+          ],
+          "explain": "Tom = he → **doesn't**.",
+          "ru": "Том не любит сладкое.",
+          "hint": "not (do / does)"
+        },
+        {
+          "kind": "gaps",
+          "pic": "👩🏠",
+          "text": "Kate ___ work on Sundays.",
+          "answer": [
+            "doesn't",
+            "does not"
+          ],
+          "explain": "Kate = she → **doesn't** + глагол.",
+          "ru": "Кейт не работает по воскресеньям.",
+          "hint": "not (do / does)"
+        },
+        {
+          "kind": "order",
+          "answer": "Does Max like cookies?",
+          "ru": "Макс любит печенье?"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Match the Pairs",
+      "title": "Hobbies and Free Time",
+      "icon": "🎨",
+      "goal": "Вводим: Hobbies (free time, to dance, to cook). Повторяем: to paint, to walk, to listen to music",
+      "instruction": {
+        "en": "What do you do in your free time?",
+        "ru": "Что ты делаешь в свободное время?"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "New words",
+          "words": [
+            {
+              "en": "free time",
+              "ru": "свободное время",
+              "emoji": "⏰"
+            },
+            {
+              "en": "to dance",
+              "ru": "танцевать",
+              "emoji": "💃"
+            },
+            {
+              "en": "to cook",
+              "ru": "готовить (еду)",
+              "emoji": "🍲"
+            }
+          ],
+          "examples": [
+            {
+              "en": "In my free time, I listen to music.",
+              "ru": "В свободное время я слушаю музыку."
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "to paint",
+              "🎨 рисовать красками"
+            ],
+            [
+              "to walk",
+              "🚶 гулять"
+            ],
+            [
+              "to listen to music",
+              "🎧 слушать музыку"
+            ],
+            [
+              "to read",
+              "📚 читать"
+            ],
+            [
+              "to dance",
+              "💃 танцевать"
+            ],
+            [
+              "to cook",
+              "🍲 готовить"
+            ]
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "📚",
+          "q": "I ___ books in the library.",
+          "options": [
+            "read",
+            "cook",
+            "dance"
+          ],
+          "answer": 0,
+          "ru": "Я читаю книги в библиотеке."
+        },
+        {
+          "kind": "choice",
+          "pic": "🎨🖼️",
+          "q": "I ___ pictures.",
+          "options": [
+            "paint",
+            "listen",
+            "walk"
+          ],
+          "answer": 0,
+          "ru": "Я рисую картины."
+        },
+        {
+          "kind": "choice",
+          "pic": "🍝",
+          "q": "My friend ___ pasta for Christmas.",
+          "options": [
+            "cooks",
+            "dances",
+            "reads"
+          ],
+          "answer": 0,
+          "explain": "My friend = she / he → **cooks**.",
+          "ru": "Мой друг готовит пасту на Рождество."
+        },
+        {
+          "kind": "order",
+          "answer": "What do you do in your free time?",
+          "ru": "Что ты делаешь в свободное время?"
+        },
+        {
+          "kind": "gaps",
+          "pic": "💃🎉",
+          "text": "I want ___ dance at the Christmas party.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": "to",
+          "explain": "**want to + глагол**: want to dance.",
+          "ru": "Я хочу потанцевать на рождественской вечеринке."
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Listening",
+      "title": "How Do You Feel?",
+      "icon": "😊",
+      "goal": "Вводим: Feelings (happy, tired, sad, calm). Повторяем: feel, mood, depends on",
+      "instruction": {
+        "en": "Listen to people. How do they feel?",
+        "ru": "Послушай людей. Как они себя чувствуют?"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Feelings",
+          "words": [
+            {
+              "en": "happy",
+              "ru": "радостный, счастливый",
+              "emoji": "😊"
+            },
+            {
+              "en": "tired",
+              "ru": "уставший",
+              "emoji": "😴"
+            },
+            {
+              "en": "sad",
+              "ru": "грустный",
+              "emoji": "😢"
+            },
+            {
+              "en": "calm",
+              "ru": "спокойный",
+              "emoji": "😌"
+            }
+          ],
+          "examples": [
+            {
+              "en": "How do you feel? — I feel happy!",
+              "ru": "Как ты себя чувствуешь? — Мне радостно!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "say": "I work every day. I don't sleep much. I feel very tired.",
+          "q": "How does this person feel?",
+          "qRu": "Как себя чувствует этот человек?",
+          "options": [
+            "tired 😴",
+            "happy 😊",
+            "calm 😌"
+          ],
+          "answer": 0,
+          "ru": "Я работаю каждый день. Я мало сплю. Я очень устала."
+        },
+        {
+          "kind": "choice",
+          "say": "It's Christmas! I have a lot of presents. I feel happy!",
+          "q": "How does this person feel?",
+          "qRu": "Как себя чувствует этот человек?",
+          "options": [
+            "happy 😊",
+            "sad 😢",
+            "tired 😴"
+          ],
+          "answer": 0,
+          "ru": "Рождество! У меня много подарков. Мне радостно!"
+        },
+        {
+          "kind": "choice",
+          "say": "My friend lives in another country. I miss her. I feel sad.",
+          "q": "How does this person feel?",
+          "qRu": "Как себя чувствует этот человек?",
+          "options": [
+            "sad 😢",
+            "happy 😊",
+            "calm 😌"
+          ],
+          "answer": 0,
+          "ru": "Моя подруга живёт в другой стране. Я скучаю по ней. Мне грустно."
+        },
+        {
+          "kind": "choice",
+          "say": "I walk in a quiet park and listen to music. I feel calm.",
+          "q": "How does this person feel?",
+          "qRu": "Как себя чувствует этот человек?",
+          "options": [
+            "calm 😌",
+            "tired 😴",
+            "sad 😢"
+          ],
+          "answer": 0,
+          "ru": "Я гуляю в тихом парке и слушаю музыку. Мне спокойно."
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Hi, I'm Tom.",
+              "ru": "Привет, я Том."
+            },
+            {
+              "en": "In the morning, I am usually tired.",
+              "ru": "Утром я обычно уставший."
+            },
+            {
+              "en": "But after my coffee, I feel happy!",
+              "ru": "Но после кофе мне радостно!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How does Tom feel in the morning?",
+              "qRu": "Как Том чувствует себя утром?",
+              "options": [
+                "tired 😴",
+                "happy 😊",
+                "sad 😢"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "How does Tom feel after coffee?",
+              "qRu": "Как Том чувствует себя после кофе?",
+              "options": [
+                "happy 😊",
+                "tired 😴",
+                "calm 😌"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "How do you feel today?",
+          "qRu": "Как ты себя чувствуешь сегодня?",
+          "options": [
+            "I feel happy, thank you!",
+            "I am feel happy.",
+            "I feeling happy."
+          ],
+          "answer": 0,
+          "explain": "**I feel + слово**: I feel happy. (без am!)"
+        },
+        {
+          "kind": "gaps",
+          "pic": "☀️🌧️",
+          "text": "My mood ___ on the weather.",
+          "answer": "depends",
+          "explain": "My mood = it → **depends**. (weather — погода)",
+          "ru": "Моё настроение зависит от погоды.",
+          "hint": "depend"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Unscramble the Sentence",
+      "title": "At the Restaurant",
+      "icon": "🍽️",
+      "goal": "Вводим: At the Restaurant (a table for two, menu, Can I have…?). Повторяем: waiter, to order, bill",
+      "instruction": {
+        "en": "A Christmas dinner at a restaurant. Build the phrases.",
+        "ru": "Рождественский ужин в ресторане. Собери фразы."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Restaurant phrases",
+          "words": [
+            {
+              "en": "a table for two",
+              "ru": "столик на двоих",
+              "emoji": "🍽️"
+            },
+            {
+              "en": "menu",
+              "ru": "меню",
+              "emoji": "📜"
+            },
+            {
+              "en": "Can I have…?",
+              "ru": "Можно мне…?",
+              "emoji": "🙋"
+            },
+            {
+              "en": "delicious",
+              "ru": "очень вкусный",
+              "emoji": "😋"
+            }
+          ],
+          "examples": [
+            {
+              "en": "Can I have the bill, please?",
+              "ru": "Можно счёт, пожалуйста?"
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "A table for two, please.",
+          "ru": "Столик на двоих, пожалуйста."
+        },
+        {
+          "kind": "order",
+          "answer": "Can I see the menu, please?",
+          "ru": "Можно посмотреть меню, пожалуйста?"
+        },
+        {
+          "kind": "order",
+          "answer": "I want to order grilled vegetables.",
+          "ru": "Я хочу заказать овощи на гриле."
+        },
+        {
+          "kind": "order",
+          "answer": "Can I have the bill, please?",
+          "ru": "Можно счёт, пожалуйста?"
+        },
+        {
+          "kind": "choice",
+          "pic": "💳",
+          "q": "You want to pay. What do you say to the waiter?",
+          "qRu": "Ты хочешь заплатить. Что ты скажешь официанту?",
+          "options": [
+            "Can I have the bill, please?",
+            "Can I see the menu, please?",
+            "A table for two, please."
+          ],
+          "answer": 0,
+          "explain": "**bill** — счёт."
+        },
+        {
+          "kind": "choice",
+          "pic": "😋",
+          "q": "The food is very good! What do you say?",
+          "qRu": "Еда очень хорошая! Что ты скажешь?",
+          "options": [
+            "It's delicious!",
+            "It's expensive!",
+            "It's a bill!"
+          ],
+          "answer": 0,
+          "ru": "Очень вкусно!"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Multiple Choice",
+      "title": "Yesterday at the Christmas Market",
+      "icon": "🎪",
+      "goal": "Вводим: Past Simple — первые шаги (was, went, ate, walked)",
+      "instruction": {
+        "en": "Yesterday you went to a Christmas market. Tell about it!",
+        "ru": "Вчера ты ходила на рождественскую ярмарку. Расскажи об этом!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Today → Yesterday",
+          "text": "Сегодня — **today**: I go, I eat.\nВчера — **yesterday**: I **went**, I **ate**.\n\nПравильные глаголы + **ed**: walk → walk**ed**, listen → listen**ed**.\nНеправильные запоминаем: go → **went**, eat → **ate**, drink → **drank**, is → **was**.",
+          "words": [
+            {
+              "en": "yesterday",
+              "ru": "вчера",
+              "emoji": "📅"
+            },
+            {
+              "en": "went",
+              "ru": "ходил(а), ездил(а)",
+              "emoji": "🚶‍♀️"
+            },
+            {
+              "en": "ate",
+              "ru": "ел(а)",
+              "emoji": "🍰"
+            },
+            {
+              "en": "was",
+              "ru": "был(а), было",
+              "emoji": "✨"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "🎪",
+          "q": "Yesterday I ___ to the Christmas market.",
+          "options": [
+            "went",
+            "go",
+            "goes"
+          ],
+          "answer": 0,
+          "explain": "**Yesterday** → прошлое: go → **went**.",
+          "ru": "Вчера я ходила на рождественскую ярмарку."
+        },
+        {
+          "kind": "choice",
+          "pic": "🍰",
+          "q": "Yesterday I ___ a big piece of cake there.",
+          "options": [
+            "ate",
+            "eat",
+            "eats"
+          ],
+          "answer": 0,
+          "explain": "eat → **ate** (неправильный глагол). (a piece of — кусочек)",
+          "ru": "Вчера я съела там большой кусок торта."
+        },
+        {
+          "kind": "choice",
+          "pic": "✨🎄✨",
+          "q": "Yesterday the market ___ very beautiful.",
+          "options": [
+            "was",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "is → **was** в прошлом.",
+          "ru": "Вчера ярмарка была очень красивой."
+        },
+        {
+          "kind": "choice",
+          "pic": "🚶‍♀️🏰",
+          "q": "Yesterday evening, we ___ in the old town.",
+          "options": [
+            "walked",
+            "walk",
+            "walks"
+          ],
+          "answer": 0,
+          "explain": "Правильный глагол: walk + **ed** = walked.",
+          "ru": "Вчера вечером мы гуляли по старому городу."
+        },
+        {
+          "kind": "choice",
+          "pic": "☕ / 🍵",
+          "q": "I usually ___ coffee, but yesterday I drank tea.",
+          "options": [
+            "drink",
+            "drank",
+            "drinks"
+          ],
+          "answer": 0,
+          "explain": "**usually** — это привычка, значит настоящее время: I drink.",
+          "ru": "Обычно я пью кофе, но вчера я пила чай."
+        },
+        {
+          "kind": "order",
+          "answer": "Yesterday I went to the Christmas market.",
+          "ru": "Вчера я ходила на рождественскую ярмарку."
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Writing",
+      "title": "Christmas Postcard: My Dream Trip",
+      "icon": "💌",
+      "goal": "Строим 3–4 своих предложения по образцу: want to, Present Simple",
+      "instruction": {
+        "en": "Write a Christmas postcard to your teacher about your dream trip.",
+        "ru": "Напиши учителю рождественскую открытку о путешествии мечты."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Words to help you",
+          "words": [
+            {
+              "en": "to see",
+              "ru": "увидеть",
+              "emoji": "👀"
+            },
+            {
+              "en": "the sea",
+              "ru": "море",
+              "emoji": "🌊"
+            },
+            {
+              "en": "mountains",
+              "ru": "горы",
+              "emoji": "⛰️"
+            },
+            {
+              "en": "Italy",
+              "ru": "Италия",
+              "emoji": "🇮🇹"
+            },
+            {
+              "en": "Spain",
+              "ru": "Испания",
+              "emoji": "🇪🇸"
+            }
+          ],
+          "examples": [
+            {
+              "en": "I want to travel to Spain.",
+              "ru": "Я хочу поехать в Испанию."
+            },
+            {
+              "en": "I want to see the sea.",
+              "ru": "Я хочу увидеть море."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "I want ___ to Italy.",
+          "options": [
+            "to travel",
+            "travel",
+            "travelling"
+          ],
+          "answer": 0,
+          "explain": "**want to + глагол**: I want to travel.",
+          "ru": "Я хочу поехать в Италию."
+        },
+        {
+          "kind": "write",
+          "task": {
+            "en": "Write 3–4 sentences about your dream trip. Change the dots (…) to your words.",
+            "ru": "Напиши 3–4 предложения о путешествии мечты. Замени точки (…) своими словами."
+          },
+          "frame": "Dear teacher,\nMerry Christmas!\nI want to travel to …\nI want to see …\nI usually … when I travel.\nLove, Marina",
+          "minWords": 18,
+          "model": [
+            {
+              "en": "I want to travel to Italy.",
+              "ru": "Я хочу поехать в Италию."
+            },
+            {
+              "en": "I want to see Rome and the sea.",
+              "ru": "Я хочу увидеть Рим и море."
+            },
+            {
+              "en": "I usually walk a lot and drink coffee in small cafes when I travel.",
+              "ru": "Когда я путешествую, я обычно много гуляю и пью кофе в маленьких кафе."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "New Year Party Quiz",
+      "icon": "🎆",
+      "goal": "Повторяем всё: Present Simple, much / many, кафе, отель, магазин, Past Simple",
+      "instruction": {
+        "en": "The last window! Show what you know.",
+        "ru": "Последнее окошко! Покажи, что ты знаешь."
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "pic": "🍪🍪🍪",
+          "q": "How ___ cookies do you want?",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": 0,
+          "explain": "Печенье можно посчитать → **many**.",
+          "ru": "Сколько печенья ты хочешь?"
+        },
+        {
+          "kind": "gaps",
+          "pic": "☕",
+          "text": "She ___ coffee every morning.",
+          "answer": "drinks",
+          "explain": "She → **drinks**.",
+          "ru": "Она пьёт кофе каждое утро.",
+          "hint": "drink"
+        },
+        {
+          "kind": "choice",
+          "pic": "🛎️",
+          "q": "“Do you have a reservation?”",
+          "qRu": "«У вас есть бронь?»",
+          "options": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "Yes, I does."
+          ],
+          "answer": 0,
+          "explain": "Вопрос с **Do** → Yes, I **do**."
+        },
+        {
+          "kind": "choice",
+          "say": "Can I have the bill, please?",
+          "q": "What does the person want?",
+          "qRu": "Что хочет этот человек?",
+          "options": [
+            "to pay 💳",
+            "to eat 🍽️",
+            "to sleep 😴"
+          ],
+          "optionsRu": [
+            "заплатить",
+            "поесть",
+            "поспать"
+          ],
+          "answer": 0,
+          "ru": "Можно счёт, пожалуйста?"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "He don't like tea.",
+          "wrong": "don't",
+          "correct": "He doesn't like tea.",
+          "explain": "He → **doesn't**.",
+          "ru": "Он не любит чай."
+        },
+        {
+          "kind": "choice",
+          "pic": "🧣",
+          "q": "How much ___ this scarf?",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 0,
+          "ru": "Сколько стоит этот шарф?"
+        },
+        {
+          "kind": "choice",
+          "pic": "🎉",
+          "q": "Yesterday I ___ to a Christmas party.",
+          "options": [
+            "went",
+            "go",
+            "goes"
+          ],
+          "answer": 0,
+          "explain": "Yesterday → **went**.",
+          "ru": "Вчера я ходила на рождественскую вечеринку."
+        },
+        {
+          "kind": "order",
+          "answer": "I want to travel to a new country.",
+          "ru": "Я хочу поехать в новую страну."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Marina,\nyou did a great job this December! You ordered coffee, checked in at a hotel, went shopping and wrote a postcard in English. Step by step, you speak more and more. I am very proud of you!\nHappy New Year! Let's travel the world with English! ✨",
+      "ru": "Дорогая Марина,\nты отлично поработала в этом декабре! Ты заказывала кофе, заселялась в отель, ходила за покупками и написала открытку на английском. Шаг за шагом ты говоришь всё больше. Я очень тобой горжусь!\nС Новым годом! Давай путешествовать по миру с английским! ✨"
+    },
+    "signature": "Your teacher 🎄"
+  }
+}

@@ -1,0 +1,1511 @@
+{
+  "id": "shagane",
+  "name": "Shagane",
+  "translations": false,
+  "days": [
+    {
+      "day": 1,
+      "type": "Reading",
+      "title": "Secret Messages",
+      "icon": "📱",
+      "goal": "Повторяем: attention seeker, two-faced, pick me, I'm still waiting for you, nine out of ten",
+      "instruction": {
+        "en": "Read the group chat and the private messages. What is really going on?"
+      },
+      "steps": [
+        {
+          "kind": "read",
+          "title": "💬 Group chat: “Xmas Squad 🎄”",
+          "text": [
+            {
+              "who": "Mia",
+              "en": "Guys, my Christmas party is on Friday! Who's coming? 🎄"
+            },
+            {
+              "who": "Zoe",
+              "en": "Me!!! Pick me to do the music!!! 🙋‍♀️🙋‍♀️🙋‍♀️ Everyone says I'm the best DJ in school 😎"
+            },
+            {
+              "who": "Lily",
+              "en": "Of course I'm coming! Mia, your parties are always amazing ❤️"
+            },
+            {
+              "who": "Lily → Kate (private)",
+              "en": "Honestly, Mia's parties are so boring. I'm only going for the food 😂"
+            },
+            {
+              "who": "Kate → Lily (private)",
+              "en": "Wait… you just told her the opposite?"
+            },
+            {
+              "who": "Mia",
+              "en": "Kate, I'm still waiting for your answer about the cake! 🍰"
+            },
+            {
+              "who": "Kate",
+              "en": "Sorry! Yes, I'll bring it. Nine out of ten people love my chocolate cake 😄"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who is behaving like an attention seeker?",
+              "options": [
+                "Zoe",
+                "Kate",
+                "Mia"
+              ],
+              "answer": 0,
+              "explain": "Zoe uses lots of emojis, says **“Pick me!”** and praises herself — she wants everyone's attention."
+            },
+            {
+              "q": "Who is two-faced?",
+              "options": [
+                "Lily",
+                "Zoe",
+                "Kate"
+              ],
+              "answer": 0,
+              "explain": "Lily is nice to Mia in the group chat but criticises her in private. That's **two-faced** (= double-faced)."
+            },
+            {
+              "q": "“I'm still waiting for your answer” means that Mia…",
+              "options": [
+                "hasn't got an answer yet",
+                "is waiting at the door",
+                "is angry with Kate forever"
+              ],
+              "answer": 0,
+              "explain": "**still** = the situation continues: there's no answer yet."
+            },
+            {
+              "q": "“Nine out of ten people love my cake” means…",
+              "options": [
+                "almost everyone loves it",
+                "nine people came to the party",
+                "the cake has ten pieces"
+              ],
+              "answer": 0
+            },
+            {
+              "kind": "gaps",
+              "text": "Lily is ___: nice to your face, but mean behind your back.",
+              "answer": [
+                "two-faced",
+                "double-faced",
+                "two faced",
+                "double faced"
+              ],
+              "hint": "Two words joined by a hyphen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Spot the Mistake",
+      "title": "Grammar Detective: Coach's Messages",
+      "icon": "🔍",
+      "goal": "Повторяем: Present Simple vs Present Continuous, Past Simple, глаголы состояния",
+      "instruction": {
+        "en": "Your gymnastics coach typed these messages in a hurry. Find the wrong word in each one."
+      },
+      "steps": [
+        {
+          "kind": "mistake",
+          "sentence": "Masha usually train on Saturdays.",
+          "wrong": "train",
+          "correct": "Masha usually trains on Saturdays.",
+          "explain": "A routine with **he / she** → Present Simple with **-s**: she trains."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Be quiet, the judges watches the routine now.",
+          "wrong": "watches",
+          "correct": "Be quiet, the judges are watching the routine now.",
+          "explain": "**now** → an action in progress: Present Continuous (are watching)."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Yesterday we practise the new routine for three hours.",
+          "wrong": "practise",
+          "correct": "Yesterday we practised the new routine for three hours.",
+          "explain": "**Yesterday** → Past Simple: practised."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Did you saw my ribbon after training?",
+          "wrong": "saw",
+          "correct": "Did you see my ribbon after training?",
+          "explain": "After **did** we use the base form: Did you see…?"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Liza doesn't eats sweets before competitions.",
+          "wrong": "eats",
+          "correct": "Liza doesn't eat sweets before competitions.",
+          "explain": "After **doesn't** — base form, no -s."
+        },
+        {
+          "kind": "choice",
+          "q": "Which message is correct?",
+          "options": [
+            "I know you can do it!",
+            "I'm knowing you can do it!",
+            "I am know you can do it!"
+          ],
+          "answer": 0,
+          "explain": "**know, like, want, believe, need** are state verbs. We don't usually use them in the continuous form."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Listening",
+      "title": "American English Challenge",
+      "icon": "🇺🇸",
+      "goal": "Произношение: flap T, gonna / wanna / gotta. Повторяем: still, nine out of ten",
+      "instruction": {
+        "en": "Listen to real American speech. Pay attention to how the words change."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "How Americans really speak",
+          "text": "**Flap T:** between vowels, T sounds like a soft D: wa**t**er → “wader”, be**tt**er → “bedder”, par**t**y → “pardy”.\n**Reductions:** going to → **gonna**, want to → **wanna**, (have) got to → **gotta**.\nUse them when you speak, but not in formal writing!",
+          "examples": [
+            {
+              "en": "Can I get a bottle of water?"
+            },
+            {
+              "en": "I'm gonna be late for practice."
+            },
+            {
+              "en": "I wanna go, but I gotta finish my homework."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "say": "I'm gonna be late for practice.",
+          "q": "What does “gonna” mean?",
+          "options": [
+            "going to",
+            "got to",
+            "want to"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "say": "Sorry, I gotta go. My coach is calling.",
+          "q": "What does “gotta” mean here?",
+          "options": [
+            "have to",
+            "want to",
+            "going to"
+          ],
+          "answer": 0,
+          "explain": "**gotta** = (have) got to = have to."
+        },
+        {
+          "kind": "choice",
+          "q": "Which word has a flap T (sounds like a soft D) in American English?",
+          "options": [
+            "water",
+            "ten",
+            "stop"
+          ],
+          "answer": 0,
+          "explain": "The T in **water** is between two vowel sounds, so Americans say “wader”. In **ten** and **stop** it's a clear T."
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "who": "Jess",
+              "en": "Hey, are you gonna come to the party on Saturday?"
+            },
+            {
+              "who": "Amy",
+              "en": "I wanna, but I gotta finish my history project first."
+            },
+            {
+              "who": "Jess",
+              "en": "Come on! Nine out of ten people from our class will be there."
+            },
+            {
+              "who": "Amy",
+              "en": "Okay, okay. I'm still thinking. I'll text you later."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Does Amy want to go to the party?",
+              "options": [
+                "Yes, she does.",
+                "No, she doesn't."
+              ],
+              "answer": 0,
+              "shuffle": false,
+              "explain": "“I **wanna**” = I want to."
+            },
+            {
+              "q": "What is the problem?",
+              "options": [
+                "She has to finish a project.",
+                "She is ill.",
+                "She has no money."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "“Nine out of ten people will be there” means…",
+              "options": [
+                "almost the whole class",
+                "nine people",
+                "only a few people"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Has Amy decided?",
+              "options": [
+                "No, she's still thinking.",
+                "Yes, she's going.",
+                "Yes, she isn't going."
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Fill in the Gaps",
+      "title": "Character Lab: Word Formation",
+      "icon": "🧪",
+      "goal": "Повторяем: Word Formation (-able, -ship, -ness, -less, un-, dis-)",
+      "instruction": {
+        "en": "Form a word from the word in the black box. Type it."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Useful word endings",
+          "text": "Adjectives: rely → **reliable**, care → **careful / careless**, trust → **trustworthy**\nNouns: friend → **friendship**, kind → **kindness**, honest → **honesty**, attend → **attention**\nNegative prefixes: **un**trustworthy, **dis**honesty, **un**reliable"
+        },
+        {
+          "kind": "gaps",
+          "text": "You can always count on Kate. She is very ___.",
+          "word": "RELY",
+          "answer": "reliable",
+          "explain": "rely → **reliable** (you can rely on her)."
+        },
+        {
+          "kind": "gaps",
+          "text": "Our ___ started at gymnastics camp five years ago.",
+          "word": "FRIEND",
+          "answer": "friendship",
+          "explain": "We need a noun: friend → **friendship**."
+        },
+        {
+          "kind": "gaps",
+          "text": "Lying to your friends is a sign of ___.",
+          "word": "HONEST",
+          "answer": "dishonesty",
+          "explain": "Noun with a negative meaning: **dis** + honest + **y** = dishonesty."
+        },
+        {
+          "kind": "gaps",
+          "text": "Zoe tells everyone's secrets. She is completely ___.",
+          "word": "TRUST",
+          "answer": [
+            "untrustworthy"
+          ],
+          "explain": "**un** + trust + **worthy** = untrustworthy (you can't trust her)."
+        },
+        {
+          "kind": "gaps",
+          "text": "It was really ___ of him to forget my birthday again.",
+          "word": "CARE",
+          "answer": "careless",
+          "explain": "**-less** = without: careless = without care."
+        },
+        {
+          "kind": "gaps",
+          "text": "Her ___ made everyone at the party feel welcome.",
+          "word": "KIND",
+          "answer": "kindness",
+          "explain": "Noun: kind → **kindness**."
+        },
+        {
+          "kind": "gaps",
+          "text": "Attention seekers always want ___ from everyone around them.",
+          "word": "ATTEND",
+          "answer": "attention",
+          "explain": "Noun: attend → **attention**."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Interactive Dialogue",
+      "title": "Friendship Problems",
+      "icon": "🤝",
+      "goal": "Повторяем: communicate with each other. Вводим: Everyday Communication (I feel left out, I see where you're coming from, I'm in)",
+      "instruction": {
+        "en": "Your friend cancels your plans — again. Choose replies that are honest but kind."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Phrases for difficult conversations",
+          "examples": [
+            {
+              "en": "I feel a bit left out."
+            },
+            {
+              "en": "I see where you're coming from, but…"
+            },
+            {
+              "en": "Can we talk about it?"
+            },
+            {
+              "en": "Sounds great — I'm in!"
+            }
+          ],
+          "text": "Good friends **communicate with each other**: they say how they feel without attacking."
+        },
+        {
+          "kind": "dialogue",
+          "lines": [
+            {
+              "who": "Sasha",
+              "emoji": "🧑",
+              "en": "Hey… I'm so sorry, I can't come to the ice rink tomorrow. Something came up 😕"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Oh no, that's the third time this month. Is everything okay?",
+                "Whatever. You always do this.",
+                "Fine. I didn't want to go with you anyway."
+              ],
+              "answer": 0,
+              "explain": "You show how you feel **and** that you care. “Whatever” sounds dismissive; the third reply is passive-aggressive."
+            },
+            {
+              "who": "Sasha",
+              "emoji": "🧑",
+              "en": "Yeah… it's just that my new friends invited me to a party."
+            },
+            {
+              "who": "You",
+              "options": [
+                "I see. Honestly, I feel a bit left out.",
+                "So they're more important than me? Great.",
+                "Cool, have fun, I don't care 🙂"
+              ],
+              "answer": 0,
+              "explain": "An **“I feel…”** sentence explains your feelings without blaming. **left out** = not included."
+            },
+            {
+              "who": "Sasha",
+              "emoji": "🧑",
+              "en": "I didn't think about it like that. I'm really sorry."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Thanks for saying that. Can we plan something together this weekend?",
+                "You never think about anyone but yourself.",
+                "It's fine. It doesn't matter."
+              ],
+              "answer": 0,
+              "explain": "Suggesting a solution helps. “It doesn't matter” hides your real feelings — and the problem stays."
+            },
+            {
+              "who": "Sasha",
+              "emoji": "🧑",
+              "en": "Definitely! What about Sunday? Skating and then hot chocolate?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Sounds great — I'm in!",
+                "Sounds great — I'm on!",
+                "Sounds great — I'm at!"
+              ],
+              "answer": 0,
+              "explain": "**I'm in!** = Count me in, I'll join."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Your teammate says: “I think we should change our routine.” You partly agree. What do you say?",
+          "options": [
+            "I see where you're coming from, but I like the ending.",
+            "You're wrong.",
+            "Whatever, do what you want."
+          ],
+          "answer": 0,
+          "explain": "**I see where you're coming from** = I understand your point of view."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Mini Story",
+      "title": "A Christmas Story",
+      "icon": "📖",
+      "goal": "Повторяем: Past Simple — неправильные глаголы, вопросы и отрицания",
+      "instruction": {
+        "en": "Read the story, answer the questions, then use the Past Simple yourself."
+      },
+      "steps": [
+        {
+          "kind": "read",
+          "title": "The Missing Cookies",
+          "text": [
+            {
+              "en": "Last Christmas Eve, Alina went to a party at her friend's house."
+            },
+            {
+              "en": "She wore her favourite dress and brought a box of homemade cookies."
+            },
+            {
+              "en": "At first, everything was perfect: people danced, laughed and took selfies."
+            },
+            {
+              "en": "But at nine o'clock, someone noticed that the cookies were gone. Nobody saw who took them."
+            },
+            {
+              "en": "Alina didn't say anything, but she felt upset."
+            },
+            {
+              "en": "Later, her little brother came into the kitchen with chocolate all over his face."
+            },
+            {
+              "en": "“I didn't steal them,” he said. “I just… borrowed them!”"
+            },
+            {
+              "en": "Everyone laughed, and Alina forgave him."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What did Alina bring to the party?",
+              "options": [
+                "homemade cookies",
+                "a chocolate cake",
+                "a present"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Did anyone see who took the cookies?",
+              "options": [
+                "No, nobody did.",
+                "Yes, everybody did.",
+                "Yes, Alina did."
+              ],
+              "answer": 0
+            },
+            {
+              "q": "How did Alina feel when the cookies disappeared?",
+              "options": [
+                "upset",
+                "excited",
+                "bored"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Why is “I just borrowed them” funny?",
+              "options": [
+                "You can't give back cookies you have eaten.",
+                "He bought new cookies.",
+                "Alina never had cookies."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "Alina ___ her favourite dress.",
+          "hint": "wear",
+          "answer": "wore",
+          "explain": "wear → **wore** → worn."
+        },
+        {
+          "kind": "gaps",
+          "text": "Nobody ___ who took them.",
+          "hint": "see",
+          "answer": "saw",
+          "explain": "see → **saw** → seen."
+        },
+        {
+          "kind": "gaps",
+          "text": "Alina ___ anything.",
+          "hint": "not / say",
+          "answer": [
+            "didn't say",
+            "did not say"
+          ],
+          "explain": "Negative: **didn't** + base form."
+        },
+        {
+          "kind": "gaps",
+          "text": "___ Alina forgive her brother? — Yes, she did.",
+          "answer": "Did",
+          "explain": "Past Simple question: **Did** + subject + base form."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Vocabulary Quiz",
+      "title": "Guess the Character",
+      "icon": "🎭",
+      "goal": "Вводим: Personality — considerate, stubborn, insecure, outgoing, manipulative",
+      "instruction": {
+        "en": "Read about each person and choose the best adjective."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Personality words",
+          "words": [
+            {
+              "en": "considerate",
+              "ru": "thinks about others' feelings",
+              "emoji": "🤍"
+            },
+            {
+              "en": "stubborn",
+              "ru": "never changes their mind",
+              "emoji": "🪨"
+            },
+            {
+              "en": "insecure",
+              "ru": "not confident, worried about themselves",
+              "emoji": "😟"
+            },
+            {
+              "en": "outgoing",
+              "ru": "friendly, loves meeting people",
+              "emoji": "🥳"
+            },
+            {
+              "en": "manipulative",
+              "ru": "controls people in a hidden, unfair way",
+              "emoji": "🎭"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Mia never changes her mind, even when she's clearly wrong.",
+          "options": [
+            "stubborn",
+            "outgoing",
+            "considerate"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Dan loves meeting new people and talks to everyone at parties.",
+          "options": [
+            "outgoing",
+            "insecure",
+            "stubborn"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Kira always asks if you're okay and never forgets your birthday.",
+          "options": [
+            "considerate",
+            "manipulative",
+            "stubborn"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Lena worries that people don't like her and always compares herself to others.",
+          "options": [
+            "insecure",
+            "outgoing",
+            "reliable"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Max makes his friends feel guilty, so they always do what he wants.",
+          "options": [
+            "manipulative",
+            "considerate",
+            "insecure"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The opposite of “outgoing” is…",
+          "options": [
+            "shy",
+            "stubborn",
+            "reliable"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Fill in the Gaps",
+      "title": "Competition Report",
+      "icon": "🎀",
+      "goal": "Сравнение трёх времён: Present Simple, Present Continuous, Past Simple",
+      "instruction": {
+        "en": "You're writing a report about the city gymnastics championship. Put the verbs in the correct form."
+      },
+      "steps": [
+        {
+          "kind": "gaps",
+          "text": "Every December, our club ___ part in the city championship.",
+          "hint": "take",
+          "answer": "takes",
+          "explain": "**Every December** → a regular event → Present Simple: takes."
+        },
+        {
+          "kind": "gaps",
+          "text": "Right now, I ___ this report on the bus home.",
+          "hint": "write",
+          "answer": [
+            "am writing",
+            "'m writing",
+            "’m writing"
+          ],
+          "explain": "**Right now** → Present Continuous: am writing."
+        },
+        {
+          "kind": "gaps",
+          "text": "Yesterday, Liza ___ a perfect score for her ball routine.",
+          "hint": "get",
+          "answer": "got",
+          "explain": "**Yesterday** → Past Simple: get → got."
+        },
+        {
+          "kind": "gaps",
+          "text": "She usually ___ nervous before competitions, but yesterday she looked calm.",
+          "hint": "feel",
+          "answer": "feels",
+          "explain": "**usually** → Present Simple with she: feels."
+        },
+        {
+          "kind": "gaps",
+          "text": "Why ___ the coach look so happy yesterday?",
+          "hint": "do",
+          "answer": "did",
+          "explain": "Past Simple question: **did** + base form."
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ the team event, but we were proud of ourselves.",
+          "hint": "not / win",
+          "answer": [
+            "didn't win",
+            "did not win"
+          ],
+          "explain": "Past Simple negative: **didn't** + base form."
+        },
+        {
+          "kind": "gaps",
+          "text": "Look! The coach ___ at the camera.",
+          "hint": "smile",
+          "answer": [
+            "is smiling",
+            "'s smiling",
+            "’s smiling"
+          ],
+          "explain": "**Look!** → happening now → Present Continuous."
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Speaking",
+      "title": "American English Challenge 2",
+      "icon": "🎙️",
+      "goal": "Интонация и связная речь: голосовое сообщение 40 секунд",
+      "instruction": {
+        "en": "Record a voice message like a real American teenager."
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "q": "In American English, a yes/no question (“Are you coming?”) usually goes…",
+          "options": [
+            "up ↗ at the end",
+            "down ↘ at the end"
+          ],
+          "answer": 0,
+          "shuffle": false,
+          "explain": "Yes/no questions usually **rise** ↗. Wh-questions (“Where are you?”) usually **fall** ↘."
+        },
+        {
+          "kind": "choice",
+          "say": "What time does the show start?",
+          "q": "Listen. Does the voice go up or down at the end?",
+          "options": [
+            "down ↘",
+            "up ↗"
+          ],
+          "answer": 0,
+          "shuffle": false,
+          "explain": "A wh-question (what, where, when…) usually falls at the end."
+        },
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Record a 40-second voice message to a friend. Invite them to your gymnastics show."
+          },
+          "questions": [
+            {
+              "en": "Say hi and what's happening.",
+              "hint": "Hey! So, guess what…"
+            },
+            {
+              "en": "When and where is the show?",
+              "hint": "It's gonna be on… at…"
+            },
+            {
+              "en": "Why should they come?",
+              "hint": "I really wanna… / It's gonna be awesome because…"
+            },
+            {
+              "en": "Ask a question and say goodbye.",
+              "hint": "Are you free? ↗ … Text me! I gotta go."
+            }
+          ],
+          "model": [
+            {
+              "en": "Hey! So, guess what? Our club is having a Christmas show!"
+            },
+            {
+              "en": "It's gonna be on Saturday at five, at the sports center on Lenin Street."
+            },
+            {
+              "en": "I'm doing a new ribbon routine, and I really wanna see you there. It's gonna be awesome!"
+            },
+            {
+              "en": "Are you free on Saturday? Text me later — I gotta go to practice. Bye!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Christmas Mystery",
+      "title": "The Missing Medal",
+      "icon": "🥇",
+      "goal": "Повторяем: steal. Вводим: must have / can't have / might have + V3 (догадки о прошлом)",
+      "instruction": {
+        "en": "You're a young lawyer. A gold medal has disappeared. Use the evidence to decide what must, might or can't have happened."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Making deductions about the past",
+          "text": "**must have + V3** — I'm almost sure it happened.\n**might have + V3** — it's possible.\n**can't have + V3** — I'm sure it didn't happen.",
+          "examples": [
+            {
+              "en": "She must have forgotten her keys."
+            },
+            {
+              "en": "He might have taken the bus."
+            },
+            {
+              "en": "They can't have seen us — it was dark."
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "📁 Case file: the gold medal",
+          "text": [
+            {
+              "en": "The night before the final, Liza's gold medal disappeared from the changing room between 6 and 7 pm."
+            },
+            {
+              "en": "Coach Irina was in a meeting with the judges for the whole hour. Five people saw her there."
+            },
+            {
+              "en": "Max, the cleaner, has keys to every room. A camera shows him near the changing room at 6:40, but he says he only took out the rubbish."
+            },
+            {
+              "en": "Daria, Liza's teammate, says she was at home all evening. Last year Liza beat her, and Daria was very upset."
+            },
+            {
+              "en": "Under the bench in the changing room, the coach found a pink hair tie — the one Daria always wears."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Coach Irina ___ taken the medal. Five people saw her in the meeting.",
+              "options": [
+                "can't have",
+                "must have",
+                "might have"
+              ],
+              "answer": 0,
+              "explain": "There's strong evidence she was elsewhere → **can't have**."
+            },
+            {
+              "q": "Max had keys and was near the room. He ___ taken it, but there's no real proof.",
+              "options": [
+                "might have",
+                "must have",
+                "can't have"
+              ],
+              "answer": 0,
+              "explain": "Possible, but not certain → **might have**."
+            },
+            {
+              "q": "Daria's hair tie was under the bench. She ___ been in the changing room.",
+              "options": [
+                "must have",
+                "can't have",
+                "might have"
+              ],
+              "answer": 0,
+              "explain": "Very strong evidence → **must have**."
+            },
+            {
+              "q": "So who is the main suspect?",
+              "options": [
+                "Daria",
+                "Coach Irina",
+                "Max"
+              ],
+              "answer": 0,
+              "explain": "Daria had a reason (she was upset), she lied about being at home, and her hair tie was found at the scene."
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "“Daria, you ___ to us. Your hair tie was in the changing room!”",
+          "hint": "must / lie",
+          "answer": [
+            "must have lied",
+            "must've lied"
+          ],
+          "explain": "must have + V3: lie → **lied**."
+        },
+        {
+          "kind": "gaps",
+          "text": "“The medal ___ itself. Someone took it!”",
+          "hint": "can't / disappear",
+          "answer": [
+            "can't have disappeared",
+            "cannot have disappeared"
+          ],
+          "explain": "can't have + V3: **can't have disappeared** by itself."
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Match the Pairs",
+      "title": "Emotions: Fine Differences",
+      "icon": "💭",
+      "goal": "Вводим: overwhelmed, relieved, frustrated, jealous vs envious, embarrassed vs ashamed",
+      "instruction": {
+        "en": "Match the feelings with their meanings. Then choose the right feeling for each situation."
+      },
+      "steps": [
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "overwhelmed",
+              "too much to deal with at once"
+            ],
+            [
+              "relieved",
+              "happy because a worry is over"
+            ],
+            [
+              "frustrated",
+              "annoyed because you can't do something"
+            ],
+            [
+              "envious",
+              "wanting what someone else has"
+            ],
+            [
+              "jealous",
+              "afraid of losing someone to another person"
+            ],
+            [
+              "embarrassed",
+              "uncomfortable after a silly mistake in public"
+            ],
+            [
+              "ashamed",
+              "feeling bad about something wrong you did"
+            ]
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "You fell during your routine in front of the whole audience. You feel…",
+          "options": [
+            "embarrassed",
+            "ashamed",
+            "relieved"
+          ],
+          "answer": 0,
+          "explain": "A public, silly moment → **embarrassed**. **Ashamed** is for doing something morally wrong."
+        },
+        {
+          "kind": "choice",
+          "q": "You lied to your best friend, and she found out. You feel…",
+          "options": [
+            "ashamed",
+            "embarrassed",
+            "envious"
+          ],
+          "answer": 0,
+          "explain": "You did something wrong → **ashamed**."
+        },
+        {
+          "kind": "choice",
+          "q": "The results are finally out — you made the team! You feel…",
+          "options": [
+            "relieved",
+            "overwhelmed",
+            "frustrated"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Your best friend spends all her time with a new girl. You feel…",
+          "options": [
+            "jealous",
+            "envious",
+            "relieved"
+          ],
+          "answer": 0,
+          "explain": "You're afraid of losing a person → **jealous**. **Envious** = you want something another person has (e.g. her new phone)."
+        },
+        {
+          "kind": "choice",
+          "q": "Three tests, a competition and a birthday party — all this week! You feel…",
+          "options": [
+            "overwhelmed",
+            "relieved",
+            "ashamed"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Reading",
+      "title": "Social Media and Attention Seeking",
+      "icon": "📲",
+      "goal": "Вводим: Social Media (go viral, engagement, unfollow). Повторяем: attention seeker, pick me",
+      "instruction": {
+        "en": "Read the article. Are the statements True, False or Not Stated?"
+      },
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Likes, Drama and “Pick-Me” Culture",
+          "text": [
+            {
+              "en": "Every day, millions of teenagers post photos and videos, hoping they will go viral."
+            },
+            {
+              "en": "Likes and comments — what social media companies call “engagement” — can feel like proof that people care about you."
+            },
+            {
+              "en": "But psychologists warn that chasing attention online can become a trap."
+            },
+            {
+              "en": "Some users start to act like attention seekers: they post dramatic stories, start arguments or exaggerate their problems just to get a reaction."
+            },
+            {
+              "en": "The term “pick-me” describes people who try too hard to be chosen or approved, often by putting others down."
+            },
+            {
+              "en": "Experts say the healthiest users treat social media as a tool, not a mirror. They post what they enjoy, unfollow accounts that make them feel bad and spend time with friends offline."
+            },
+            {
+              "en": "As one fifteen-year-old put it: “My real friends don't need a notification to know I exist.”"
+            }
+          ],
+          "questions": [
+            {
+              "q": "“Engagement” means likes and comments.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Psychologists say that all social media is dangerous.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "explain": "They warn that **chasing attention** can be a trap — not that all social media is dangerous."
+            },
+            {
+              "q": "Most attention seekers are boys.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "explain": "The article doesn't mention boys or girls."
+            },
+            {
+              "q": "A “pick-me” person sometimes criticises others to look better.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "explain": "“…often by **putting others down**.”"
+            },
+            {
+              "q": "Experts advise teenagers to delete their accounts.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "explain": "They advise using social media as a tool and unfollowing accounts that make you feel bad — not deleting accounts."
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "Her dance video ___ viral overnight — two million views!",
+          "answer": "went",
+          "explain": "The collocation is **go viral** (past: went viral).",
+          "hint": "go"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Listening",
+      "title": "Find the Liar",
+      "icon": "🤥",
+      "goal": "Вводим: Present Perfect vs Past Simple (опыт vs конкретное время в прошлом)",
+      "instruction": {
+        "en": "Three classmates talk about trips to the USA. One of them is lying. Listen carefully!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Present Perfect or Past Simple?",
+          "text": "**Present Perfect** (have + V3) — life experience, no exact time: I**'ve been** to New York. **Have** you **ever** tried pancakes?\n**Past Simple** — a finished time: I **went** there **last summer / in 2023**.\nDon't mix them: ❌ I have been there last year."
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "who": "Emma",
+              "en": "I've never been to the US, but I've watched a lot of American shows. That's how I learned my accent."
+            },
+            {
+              "who": "Nick",
+              "en": "I went to New York last July. I saw the giant Christmas tree at Rockefeller Center. It was amazing!"
+            },
+            {
+              "who": "Sara",
+              "en": "I've been to Los Angeles twice. The last time was in 2023, and I visited Hollywood."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who has never been to the US?",
+              "options": [
+                "Emma",
+                "Nick",
+                "Sara"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "How many times has Sara been to Los Angeles?",
+              "options": [
+                "twice",
+                "once",
+                "three times"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Why does Nick say “went”, not “have been”?",
+              "options": [
+                "He names a finished time: last July.",
+                "Because it was a long trip.",
+                "Because New York is far away."
+              ],
+              "answer": 0,
+              "explain": "**last July** is a finished time → Past Simple."
+            },
+            {
+              "q": "Who is lying?",
+              "options": [
+                "Nick",
+                "Emma",
+                "Sara"
+              ],
+              "answer": 0,
+              "explain": "The Rockefeller Center Christmas tree stands only in winter (from late November to January). Nick says he saw it in **July**!"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "___ you ever been to New York?",
+          "options": [
+            "Have",
+            "Did",
+            "Were"
+          ],
+          "answer": 0,
+          "explain": "**ever** + experience → Present Perfect: Have you ever been…?"
+        },
+        {
+          "kind": "choice",
+          "q": "I ___ to Miami in 2024.",
+          "options": [
+            "went",
+            "have gone",
+            "have been"
+          ],
+          "answer": 0,
+          "explain": "**in 2024** is a finished time → Past Simple."
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Unscramble the Sentence",
+      "title": "Cross-Examination",
+      "icon": "⚖️",
+      "goal": "Вводим: косвенные вопросы (Can you tell me where you were?)",
+      "instruction": {
+        "en": "Lawyers ask polite but sharp questions. Build indirect questions for the witness."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Indirect questions",
+          "text": "Direct: Where **were you**? → Indirect: Can you tell me where **you were**?\nDirect: What time **did you leave**? → Indirect: Do you remember what time **you left**?\nAfter the opening phrase, use **statement word order** and **no do / does / did**.",
+          "examples": [
+            {
+              "en": "Can you tell me where you were at six?"
+            },
+            {
+              "en": "Do you know who took the medal?"
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "Can you tell me where you were at six?"
+        },
+        {
+          "kind": "order",
+          "answer": "Do you remember what time you left?"
+        },
+        {
+          "kind": "order",
+          "answer": "Could you explain why your hair tie was there?"
+        },
+        {
+          "kind": "order",
+          "answer": "I'd like to know who you talked to."
+        },
+        {
+          "kind": "choice",
+          "q": "Which question is correct?",
+          "options": [
+            "Can you tell me where she went?",
+            "Can you tell me where did she go?",
+            "Can you tell me where went she?"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Do you know what time did the competition start?",
+          "wrong": "did",
+          "correct": "Do you know what time the competition started?",
+          "explain": "In an indirect question there's no **did**: …what time the competition **started**."
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Multiple Choice",
+      "title": "American Slang in Context",
+      "icon": "🗽",
+      "goal": "Вводим: lowkey, spill the tea, salty, ghosting, no way, for real",
+      "instruction": {
+        "en": "What do these American teens really mean?"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Slang dictionary",
+          "words": [
+            {
+              "en": "lowkey",
+              "ru": "a little / secretly",
+              "emoji": "🤫"
+            },
+            {
+              "en": "spill the tea",
+              "ru": "tell the gossip",
+              "emoji": "🫖"
+            },
+            {
+              "en": "salty",
+              "ru": "annoyed about something small",
+              "emoji": "🧂"
+            },
+            {
+              "en": "ghosting",
+              "ru": "suddenly ignoring someone's messages",
+              "emoji": "👻"
+            },
+            {
+              "en": "for real?",
+              "ru": "seriously? / really?",
+              "emoji": "😳"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "“Okay, spill the tea! What happened at the party?”",
+          "options": [
+            "Tell me the gossip!",
+            "Make me some tea!",
+            "Clean the table!"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“He's still salty about losing the game.”",
+          "options": [
+            "He's still annoyed.",
+            "He's hungry.",
+            "He's very happy."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“She stopped answering my messages a week ago.” — “Wow, she's ___ you.”",
+          "options": [
+            "ghosting",
+            "spilling",
+            "salting"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“I lowkey want to stay home tonight.”",
+          "options": [
+            "I secretly / kind of want to stay home.",
+            "I really don't want to stay home.",
+            "I want to stay home very loudly."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“I got a perfect ten on my ribbon routine!” — “No way! For real?” The friend is…",
+          "options": [
+            "surprised and excited",
+            "angry",
+            "bored"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which sentence is NOT good for an email to a teacher?",
+          "options": [
+            "I'm lowkey stressed about the test lol",
+            "I'm a bit worried about the test.",
+            "Could you explain this topic again, please?"
+          ],
+          "answer": 0,
+          "explain": "Slang is great with friends but sounds too informal in emails to teachers — or in court! ⚖️"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Writing",
+      "title": "Be the Lawyer",
+      "icon": "📜",
+      "goal": "Применяем: must have / can't have / might have, Past Simple, лексика характера",
+      "instruction": {
+        "en": "Your friend Kate is accused of breaking the school's trophy cabinet. Defend her in court!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "📁 The facts",
+          "text": "• The trophy cabinet was broken at **4:15 pm** on Friday (camera timestamp).\n• Kate had a dentist appointment from **3:45 to 4:30 pm** — there's a receipt.\n• A boy in a red hoodie was seen running from the hall at 4:20.\n• Kate is the team captain. Teachers say she is **reliable** and **considerate**.\n• Kate's water bottle was found near the cabinet — but she left it there on **Thursday**."
+        },
+        {
+          "kind": "write",
+          "task": {
+            "en": "Write a closing statement (80–100 words). Use must have / can't have / might have and at least one personality adjective."
+          },
+          "frame": "Ladies and gentlemen of the jury,\n\nKate can't have broken the cabinet because …\n\nThe water bottle …\n\nThe boy in the red hoodie might have …\n\nEveryone knows that Kate is …\n\nTherefore, …",
+          "minWords": 80,
+          "maxWords": 110,
+          "model": [
+            {
+              "en": "Ladies and gentlemen of the jury, Kate can't have broken the cabinet because she was at the dentist from 3:45 to 4:30 — we have the receipt."
+            },
+            {
+              "en": "Yes, her water bottle was near the cabinet, but she must have left it there on Thursday after practice."
+            },
+            {
+              "en": "The boy in the red hoodie, however, was running from the hall at 4:20. He might have seen something — or done something."
+            },
+            {
+              "en": "Everyone knows that Kate is a reliable and considerate captain. Therefore, I ask you to find her not guilty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "Grand Quiz Show",
+      "icon": "🎆",
+      "goal": "Повторяем всё: времена, Word Formation, модальные для догадок, Present Perfect, косвенные вопросы, сленг",
+      "instruction": {
+        "en": "The final round! Can you get a perfect ten?"
+      },
+      "steps": [
+        {
+          "kind": "gaps",
+          "text": "Never share secrets with her — she's totally ___.",
+          "word": "TRUST",
+          "answer": "untrustworthy"
+        },
+        {
+          "kind": "choice",
+          "q": "Look! Liza ___ her new routine.",
+          "options": [
+            "is practising",
+            "practises",
+            "practised"
+          ],
+          "answer": 0,
+          "explain": "**Look!** → now → Present Continuous."
+        },
+        {
+          "kind": "choice",
+          "q": "The lights are off and nobody answers. They ___ gone out.",
+          "options": [
+            "must have",
+            "can't have",
+            "must"
+          ],
+          "answer": 0,
+          "explain": "Strong evidence → **must have** + V3."
+        },
+        {
+          "kind": "choice",
+          "q": "I ___ never ___ to Chicago.",
+          "options": [
+            "have … been",
+            "did … go",
+            "was … be"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "You forgot your lines on stage. You feel…",
+          "options": [
+            "embarrassed",
+            "ashamed",
+            "envious"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "Do you know where the coach went?"
+        },
+        {
+          "kind": "choice",
+          "q": "“Stop being so salty, it was just a game!” means…",
+          "options": [
+            "Stop being annoyed!",
+            "Stop eating chips!",
+            "Stop crying!"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "She is a real attention seeker: she always want everyone to look at her.",
+          "wrong": "want",
+          "correct": "She is a real attention seeker: she always wants everyone to look at her.",
+          "explain": "she → **wants**."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Shagane,\nthis December you were a detective, a lawyer, a journalist and a real American teenager — and you did it all in English! You solved mysteries, found the liar, defended your friend and sounded more and more natural. Nine out of ten teachers would be proud of you — and I'm the tenth, who is the proudest! 😉\nHappy New Year — may 2027 bring you perfect scores, true friends and lots of confidence! ✨",
+      "ru": ""
+    },
+    "signature": "Your teacher 🎄"
+  }
+}

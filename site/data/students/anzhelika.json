@@ -1,0 +1,1543 @@
+{
+  "id": "anzhelika",
+  "name": "Anzhelika",
+  "translations": true,
+  "days": [
+    {
+      "day": 1,
+      "type": "Vocabulary Quiz",
+      "title": "Travel Vocabulary Quiz",
+      "icon": "🧳",
+      "goal": "Повторяем: delay, check in, pick someone up, lack of sleep, cozy, to arrange a trip",
+      "instruction": {
+        "en": "A busy December at the travel agency. Choose the right word.",
+        "ru": "Горячий декабрь в турагентстве. Выбери правильное слово."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Your travel words",
+          "words": [
+            {
+              "en": "delay",
+              "ru": "задержка",
+              "emoji": "⏳"
+            },
+            {
+              "en": "to check in",
+              "ru": "зарегистрироваться, заселиться",
+              "emoji": "🛎️"
+            },
+            {
+              "en": "to pick someone up",
+              "ru": "встретить, забрать кого-то",
+              "emoji": "🚐"
+            },
+            {
+              "en": "lack of sleep",
+              "ru": "недосып",
+              "emoji": "😴"
+            },
+            {
+              "en": "cozy",
+              "ru": "уютный",
+              "emoji": "🛋️"
+            },
+            {
+              "en": "to arrange a trip",
+              "ru": "организовать поездку",
+              "emoji": "🗺️"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "pic": "✈️⏳",
+          "q": "The flight to Seoul has a two-hour ___.",
+          "options": [
+            "delay",
+            "check-in",
+            "lack"
+          ],
+          "answer": 0,
+          "ru": "У рейса в Сеул задержка на два часа."
+        },
+        {
+          "kind": "choice",
+          "pic": "🚐🛬",
+          "q": "Our driver will ___ you ___ at the airport.",
+          "options": [
+            "pick … up",
+            "check … in",
+            "arrange … up"
+          ],
+          "answer": 0,
+          "explain": "**pick someone up** — встретить и забрать (на машине).",
+          "ru": "Наш водитель встретит вас в аэропорту."
+        },
+        {
+          "kind": "choice",
+          "pic": "🏨🛎️",
+          "q": "You can ___ at the hotel from 2 pm.",
+          "options": [
+            "check in",
+            "pick up",
+            "delay"
+          ],
+          "answer": 0,
+          "ru": "Заселиться в отель можно с 14:00."
+        },
+        {
+          "kind": "choice",
+          "pic": "😴☕",
+          "q": "After a night flight, many tourists suffer from ___.",
+          "options": [
+            "lack of sleep",
+            "cozy",
+            "check-in"
+          ],
+          "answer": 0,
+          "ru": "После ночного рейса многие туристы страдают от недосыпа."
+        },
+        {
+          "kind": "choice",
+          "pic": "🕯️🛋️",
+          "q": "The guesthouse is small but very ___.",
+          "options": [
+            "cozy",
+            "delayed",
+            "arranged"
+          ],
+          "answer": 0,
+          "ru": "Гостевой дом маленький, но очень уютный."
+        },
+        {
+          "kind": "choice",
+          "pic": "🗺️🇰🇷",
+          "q": "I ___ trips to Korea for our clients.",
+          "options": [
+            "arrange",
+            "pick",
+            "delay"
+          ],
+          "answer": 0,
+          "ru": "Я организую поездки в Корею для наших клиентов."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Multiple Choice",
+      "title": "Busy Season at the Agency",
+      "icon": "🗂️",
+      "goal": "Повторяем: Present Simple vs Present Continuous",
+      "instruction": {
+        "en": "Is it a routine or something happening now? Choose the correct form.",
+        "ru": "Это привычка или то, что происходит сейчас? Выбери правильную форму."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Simple or Continuous?",
+          "text": "**Present Simple** — привычки, расписания, факты: We **work** from 9 to 6.\n**Present Continuous** — сейчас, в этот период: I**'m preparing** a tour to Seoul **at the moment**.\nПодсказки: usually, every day, often → Simple; now, at the moment, this week → Continuous."
+        },
+        {
+          "kind": "choice",
+          "q": "Our agency usually ___ at 9 am.",
+          "options": [
+            "opens",
+            "is opening"
+          ],
+          "answer": 0,
+          "explain": "**usually** → Present Simple.",
+          "ru": "Наше агентство обычно открывается в 9 утра."
+        },
+        {
+          "kind": "choice",
+          "q": "Sorry, I can't talk now. I ___ to a client.",
+          "options": [
+            "am talking",
+            "talk"
+          ],
+          "answer": 0,
+          "explain": "**now** → Present Continuous.",
+          "ru": "Простите, не могу говорить. Я разговариваю с клиентом."
+        },
+        {
+          "kind": "choice",
+          "q": "This week we ___ a lot of New Year tours.",
+          "options": [
+            "are selling",
+            "sell"
+          ],
+          "answer": 0,
+          "explain": "**this week** — временный период → Present Continuous.",
+          "ru": "На этой неделе мы продаём много новогодних туров."
+        },
+        {
+          "kind": "choice",
+          "q": "The bus to the airport ___ every 30 minutes.",
+          "options": [
+            "leaves",
+            "is leaving"
+          ],
+          "answer": 0,
+          "explain": "Расписание → Present Simple.",
+          "ru": "Автобус в аэропорт ходит каждые 30 минут."
+        },
+        {
+          "kind": "choice",
+          "q": "Look! The clients ___ in the lobby.",
+          "options": [
+            "are waiting",
+            "wait"
+          ],
+          "answer": 0,
+          "ru": "Смотри! Клиенты ждут в лобби."
+        },
+        {
+          "kind": "choice",
+          "q": "Korean tourists often ___ Russia in summer.",
+          "options": [
+            "visit",
+            "are visiting"
+          ],
+          "answer": 0,
+          "explain": "**often** → Present Simple.",
+          "ru": "Корейские туристы часто приезжают в Россию летом."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Listening",
+      "title": "Airport Emergency: Flight Delay",
+      "icon": "🛫",
+      "goal": "Повторяем: delay. Вводим: gate, boarding, departure, cancelled",
+      "instruction": {
+        "en": "Your clients are at the airport. Listen to the announcement and help them.",
+        "ru": "Ваши клиенты в аэропорту. Послушай объявление и помоги им."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Airport announcements",
+          "words": [
+            {
+              "en": "gate",
+              "ru": "выход на посадку",
+              "emoji": "🚪"
+            },
+            {
+              "en": "boarding",
+              "ru": "посадка",
+              "emoji": "🎫"
+            },
+            {
+              "en": "departure",
+              "ru": "вылет",
+              "emoji": "🛫"
+            },
+            {
+              "en": "cancelled",
+              "ru": "отменён",
+              "emoji": "❌"
+            }
+          ]
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Attention, please. Flight KE924 to Seoul Incheon is delayed."
+            },
+            {
+              "en": "The new departure time is fourteen thirty."
+            },
+            {
+              "en": "Boarding will start at thirteen fifty at gate twenty-one."
+            },
+            {
+              "en": "We apologize for the delay. Passengers can get a free meal at the café near gate twelve."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where is the flight going?",
+              "qRu": "Куда летит рейс?",
+              "options": [
+                "to Seoul",
+                "to Busan",
+                "to Tokyo"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is the new departure time?",
+              "qRu": "Какое новое время вылета?",
+              "options": [
+                "14:30",
+                "13:50",
+                "12:21"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What gate is it?",
+              "qRu": "Какой выход?",
+              "options": [
+                "21",
+                "12",
+                "24"
+              ],
+              "answer": 0,
+              "explain": "Выход для посадки — **21**. Gate 12 — это где кафе."
+            },
+            {
+              "q": "What can passengers get?",
+              "qRu": "Что могут получить пассажиры?",
+              "options": [
+                "a free meal",
+                "a hotel room",
+                "a new ticket"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Your client asks: “Is our flight cancelled?” What do you say?",
+          "qRu": "Клиент спрашивает: «Наш рейс отменили?» Что ответишь?",
+          "options": [
+            "No, it isn't. It's delayed until 14:30.",
+            "Yes, it's boarding.",
+            "No, it doesn't. It's delay."
+          ],
+          "answer": 0,
+          "explain": "Рейс не отменён (**cancelled**), а задержан (**delayed**). Is it…? → No, it **isn't**.",
+          "ru": "Нет. Он задержан до 14:30."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Unscramble the Sentence",
+      "title": "Arranging a Trip to Seoul",
+      "icon": "🗺️",
+      "goal": "Повторяем: Present Continuous, to arrange a trip, check in, pick someone up",
+      "instruction": {
+        "en": "Tell your manager about the Seoul group. Build the sentences.",
+        "ru": "Расскажи руководителю о группе в Сеул. Собери предложения."
+      },
+      "steps": [
+        {
+          "kind": "order",
+          "answer": "I am arranging a trip to Seoul for ten clients.",
+          "ru": "Я организую поездку в Сеул для десяти клиентов."
+        },
+        {
+          "kind": "order",
+          "answer": "They are flying on December 27.",
+          "ru": "Они летят 27 декабря.",
+          "explain": "Present Continuous тоже говорит о **запланированном** будущем: They are flying on…"
+        },
+        {
+          "kind": "order",
+          "answer": "Our partner is picking them up at the airport.",
+          "ru": "Наш партнёр встречает их в аэропорту."
+        },
+        {
+          "kind": "order",
+          "answer": "They check in at the hotel at three.",
+          "ru": "Они заселяются в отель в три."
+        },
+        {
+          "kind": "order",
+          "answer": "Are you booking the city tour today?",
+          "ru": "Ты бронируешь обзорную экскурсию сегодня?"
+        },
+        {
+          "kind": "choice",
+          "q": "Which sentence is correct?",
+          "qRu": "Какое предложение правильное?",
+          "options": [
+            "We are preparing the documents now.",
+            "We preparing the documents now.",
+            "We are prepare the documents now."
+          ],
+          "answer": 0,
+          "explain": "Present Continuous: **am / is / are + глагол-ing**.",
+          "ru": "Мы сейчас готовим документы."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Interactive Dialogue",
+      "title": "Customer Communication",
+      "icon": "☎️",
+      "goal": "Повторяем: вопросы в Present Simple (Does the tour include…?), pick someone up",
+      "instruction": {
+        "en": "A foreign client calls with questions about a winter tour. Answer professionally.",
+        "ru": "Иностранный клиент звонит с вопросами о зимнем туре. Ответь профессионально."
+      },
+      "steps": [
+        {
+          "kind": "dialogue",
+          "scene": "📞 Incoming call",
+          "lines": [
+            {
+              "who": "Client",
+              "emoji": "🧔",
+              "en": "Hello, I'm calling about the Winter Moscow tour. Does the price include flights?",
+              "ru": "Здравствуйте, я звоню по поводу тура «Зимняя Москва». В цену входят перелёты?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "No, it doesn't. It includes the hotel and excursions.",
+                "No, it isn't. It includes the hotel and excursions.",
+                "No, it don't. It includes the hotel and excursions."
+              ],
+              "answer": 0,
+              "explain": "Вопрос с **Does** → ответ **No, it doesn't.**",
+              "ru": "Нет. В неё входят отель и экскурсии."
+            },
+            {
+              "who": "Client",
+              "emoji": "🧔",
+              "en": "I see. Do you pick guests up at the airport?",
+              "ru": "Понятно. Вы встречаете гостей в аэропорту?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, we do. Our driver picks you up and takes you to the hotel.",
+                "Yes, we are. Our driver pick you up.",
+                "Yes, we do. Our driver picking you up."
+              ],
+              "answer": 0,
+              "explain": "Our driver = he → pick**s**.",
+              "ru": "Да. Наш водитель встречает вас и отвозит в отель."
+            },
+            {
+              "who": "Client",
+              "emoji": "🧔",
+              "en": "Great. What time does check-in start?",
+              "ru": "Отлично. Во сколько начинается заселение?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Check-in starts at 2 pm.",
+                "Check-in start at 2 pm.",
+                "Check-in is start at 2 pm."
+              ],
+              "answer": 0,
+              "ru": "Заселение начинается в 14:00."
+            },
+            {
+              "who": "Client",
+              "emoji": "🧔",
+              "en": "And is the hotel near the centre?",
+              "ru": "А отель рядом с центром?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Yes, it is. It's a cozy hotel ten minutes from Red Square.",
+                "Yes, it does. It's a cozy hotel.",
+                "Yes, it's. It's a cozy hotel."
+              ],
+              "answer": 0,
+              "explain": "Вопрос с **is** → **Yes, it is.** (в конце не сокращаем)",
+              "ru": "Да. Это уютный отель в десяти минутах от Красной площади."
+            },
+            {
+              "who": "Client",
+              "emoji": "🧔",
+              "en": "Perfect, thank you!",
+              "ru": "Отлично, спасибо!"
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "___ the tour include breakfast?",
+          "options": [
+            "Does",
+            "Do",
+            "Is"
+          ],
+          "answer": "Does",
+          "explain": "the tour = it → **Does**…?",
+          "ru": "В тур входит завтрак?"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Spot the Mistake",
+      "title": "Client Emails",
+      "icon": "📧",
+      "goal": "Повторяем: -s в 3-м лице, do / does, am / is / are + -ing",
+      "instruction": {
+        "en": "Your new colleague wrote these emails. Find the mistake before you send them!",
+        "ru": "Новый коллега написал эти письма. Найди ошибку, пока их не отправили!"
+      },
+      "steps": [
+        {
+          "kind": "mistake",
+          "sentence": "The hotel offer free Wi-Fi.",
+          "wrong": "offer",
+          "correct": "The hotel offers free Wi-Fi.",
+          "explain": "the hotel = it → offer**s**.",
+          "ru": "Отель предоставляет бесплатный Wi-Fi."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Our guide speak English and Korean.",
+          "wrong": "speak",
+          "correct": "Our guide speaks English and Korean.",
+          "explain": "our guide = he / she → speak**s**.",
+          "ru": "Наш гид говорит по-английски и по-корейски."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "We are prepare your documents right now.",
+          "wrong": "prepare",
+          "correct": "We are preparing your documents right now.",
+          "explain": "Present Continuous: are + **preparing**.",
+          "ru": "Мы прямо сейчас готовим ваши документы."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Do the room have a sea view?",
+          "wrong": "Do",
+          "correct": "Does the room have a sea view?",
+          "explain": "the room = it → **Does**.",
+          "ru": "Из номера есть вид на море?"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The transfer doesn't includes lunch.",
+          "wrong": "includes",
+          "correct": "The transfer doesn't include lunch.",
+          "explain": "После **doesn't** — без -s.",
+          "ru": "Трансфер не включает обед."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I am write to confirm your booking.",
+          "wrong": "write",
+          "correct": "I am writing to confirm your booking.",
+          "explain": "Деловая фраза: **I am writing to** confirm… — Я пишу, чтобы подтвердить…",
+          "ru": "Пишу, чтобы подтвердить ваше бронирование."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Fill in the Gaps",
+      "title": "My Last Business Trip",
+      "icon": "✈️",
+      "goal": "Повторяем: Past Simple — правильные и неправильные глаголы",
+      "instruction": {
+        "en": "Tell a colleague about a business trip. Put the verbs in the Past Simple.",
+        "ru": "Расскажи коллеге о командировке. Поставь глаголы в Past Simple."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Past Simple",
+          "text": "Правильные: + **ed** — visit → visit**ed**, arrive → arriv**ed**.\nНеправильные: go → **went**, fly → **flew**, take → **took**, have → **had**, meet → **met**.\nОтрицание: **didn't** + глагол."
+        },
+        {
+          "kind": "gaps",
+          "text": "Last month I ___ to a tourism fair in Seoul.",
+          "hint": "go",
+          "answer": "went",
+          "ru": "В прошлом месяце я ездила на туристическую выставку в Сеул."
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ with Korean Air.",
+          "hint": "fly",
+          "answer": "flew",
+          "ru": "Мы летели Korean Air."
+        },
+        {
+          "kind": "gaps",
+          "text": "The flight ___ late because of the snow.",
+          "hint": "arrive",
+          "answer": "arrived",
+          "ru": "Рейс прибыл поздно из-за снега."
+        },
+        {
+          "kind": "gaps",
+          "text": "I ___ a lot of new partners at the fair.",
+          "hint": "meet",
+          "answer": "met",
+          "explain": "meet → **met**.",
+          "ru": "Я познакомилась с множеством новых партнёров на выставке."
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ time to see the city.",
+          "hint": "not / have",
+          "answer": [
+            "didn't have",
+            "did not have"
+          ],
+          "explain": "Отрицание: **didn't** + have.",
+          "ru": "У нас не было времени посмотреть город."
+        },
+        {
+          "kind": "gaps",
+          "text": "___ you like Korean food? — Yes, I loved it!",
+          "answer": "Did",
+          "explain": "Вопрос в прошлом: **Did** you…?",
+          "ru": "Тебе понравилась корейская еда? — Да, очень!"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Reading",
+      "title": "Christmas in Seoul",
+      "icon": "🏮",
+      "goal": "Повторяем: Present Simple в тексте. Вводим: туристическая лексика (sights, light show, public holiday)",
+      "instruction": {
+        "en": "Read a short guide for your clients. Answer the questions.",
+        "ru": "Прочитай короткий гид для клиентов и ответь на вопросы."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "New words",
+          "words": [
+            {
+              "en": "public holiday",
+              "ru": "государственный праздник, выходной",
+              "emoji": "📅"
+            },
+            {
+              "en": "light show",
+              "ru": "световое шоу",
+              "emoji": "✨"
+            },
+            {
+              "en": "department store",
+              "ru": "универмаг",
+              "emoji": "🏬"
+            },
+            {
+              "en": "below zero",
+              "ru": "ниже нуля",
+              "emoji": "🥶"
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "Christmas in Seoul: a short guide",
+          "text": [
+            {
+              "en": "In South Korea, Christmas is a public holiday.",
+              "ru": "В Южной Корее Рождество — государственный праздник."
+            },
+            {
+              "en": "Many people spend it with friends or a partner, not with their family.",
+              "ru": "Многие проводят его с друзьями или со второй половинкой, а не с семьёй."
+            },
+            {
+              "en": "The big family holiday in Korea is Seollal, the Lunar New Year.",
+              "ru": "Главный семейный праздник в Корее — Соллаль, Новый год по лунному календарю."
+            },
+            {
+              "en": "In December, the department stores in Myeongdong have amazing light shows on their buildings.",
+              "ru": "В декабре на зданиях универмагов в Мёндоне показывают потрясающие световые шоу."
+            },
+            {
+              "en": "Bakeries sell beautiful Christmas cakes, and people often buy them for parties.",
+              "ru": "Пекарни продают красивые рождественские торты, их часто покупают для вечеринок."
+            },
+            {
+              "en": "Seoul is cold in December: the temperature is often below zero, so tell your clients to bring warm clothes!",
+              "ru": "В декабре в Сеуле холодно: температура часто ниже нуля, так что скажи клиентам взять тёплую одежду!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Christmas in South Korea is…",
+              "qRu": "Рождество в Южной Корее — это…",
+              "options": [
+                "a public holiday",
+                "a working day",
+                "a family holiday only"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Who do many Koreans spend Christmas with?",
+              "qRu": "С кем многие корейцы проводят Рождество?",
+              "options": [
+                "friends or a partner",
+                "only their parents",
+                "colleagues"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is Seollal?",
+              "qRu": "Что такое Соллаль?",
+              "options": [
+                "the Lunar New Year",
+                "a Christmas cake",
+                "a street in Seoul"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Where can tourists see light shows?",
+              "qRu": "Где туристы могут увидеть световые шоу?",
+              "options": [
+                "on department stores in Myeongdong",
+                "at the airport",
+                "in every bakery"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What advice does the guide give?",
+              "qRu": "Какой совет даёт гид?",
+              "options": [
+                "Bring warm clothes.",
+                "Bring a swimsuit.",
+                "Don't buy cakes."
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Interactive Dialogue",
+      "title": "Hotel Reservation by Phone",
+      "icon": "🏨",
+      "goal": "Вводим: Booking — I'd like to book…, available, double room, for … nights",
+      "instruction": {
+        "en": "Call a hotel in Seoul and book rooms for your clients.",
+        "ru": "Позвони в отель в Сеуле и забронируй номера для клиентов."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Booking phrases",
+          "words": [
+            {
+              "en": "I'd like to book…",
+              "ru": "Я бы хотела забронировать…",
+              "emoji": "📞"
+            },
+            {
+              "en": "available",
+              "ru": "свободный, доступный",
+              "emoji": "✅"
+            },
+            {
+              "en": "double room",
+              "ru": "двухместный номер (одна большая кровать)",
+              "emoji": "🛏️"
+            },
+            {
+              "en": "for three nights",
+              "ru": "на три ночи",
+              "emoji": "🌙"
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "scene": "📞 Hotel Namsan, Seoul",
+          "lines": [
+            {
+              "who": "Receptionist",
+              "emoji": "👩‍💼",
+              "en": "Good morning, Hotel Namsan. How can I help you?",
+              "ru": "Доброе утро, отель «Намсан». Чем могу помочь?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Good morning! I'd like to book two double rooms, please.",
+                "Good morning! I like book two double rooms.",
+                "Good morning! I'd like book two double rooms."
+              ],
+              "answer": 0,
+              "explain": "**I'd like to** + глагол: I'd like to book.",
+              "ru": "Доброе утро! Я бы хотела забронировать два двухместных номера."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "👩‍💼",
+              "en": "Of course. For which dates?",
+              "ru": "Конечно. На какие даты?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "From December 27 to December 30, for three nights.",
+                "In December 27 for three nights.",
+                "At December 27, three night."
+              ],
+              "answer": 0,
+              "explain": "С датами: **from … to …**; для ночей — **for three nights**.",
+              "ru": "С 27 по 30 декабря, на три ночи."
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "👩‍💼",
+              "en": "Let me check… Yes, we have two double rooms available.",
+              "ru": "Сейчас проверю… Да, у нас есть два свободных двухместных номера."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Great! Is breakfast included?",
+                "Great! Does breakfast included?",
+                "Great! Is breakfast include?"
+              ],
+              "answer": 0,
+              "explain": "**Is … included?** — включён ли…?",
+              "ru": "Отлично! Завтрак включён?"
+            },
+            {
+              "who": "Receptionist",
+              "emoji": "👩‍💼",
+              "en": "Yes, it is. Could I have your name and email, please?",
+              "ru": "Да. Могу я узнать ваше имя и email?"
+            },
+            {
+              "who": "You",
+              "options": [
+                "Sure. It's Anzhelika from Snow Travel. I'll spell my email for you.",
+                "Sure. I am email Anzhelika.",
+                "No, you couldn't."
+              ],
+              "answer": 0,
+              "ru": "Конечно. Анжелика из Snow Travel. Сейчас продиктую email по буквам."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "The receptionist says: “Sorry, we have no rooms available.” This means the hotel is…",
+          "qRu": "Администратор говорит: «Простите, свободных номеров нет». Значит, отель…",
+          "options": [
+            "fully booked",
+            "closed",
+            "cheap"
+          ],
+          "optionsRu": [
+            "полностью забронирован",
+            "закрыт",
+            "дешёвый"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Speaking",
+      "title": "American Pronunciation: Hotel Phrases",
+      "icon": "🎙️",
+      "goal": "Произношение: reservation, available, schedule, Wi-Fi, suite (американский вариант)",
+      "instruction": {
+        "en": "Listen to the American pronunciation, then record yourself.",
+        "ru": "Послушай американское произношение, потом запиши себя."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Tricky words (American English)",
+          "text": "**schedule** — в американском /ˈskedʒuːl/: «скеджул» (в британском «шеджул»).\n**suite** (номер люкс) — звучит как **sweet**.\n**available** — ударение на второй слог: a-**VAI**-la-ble.\n**reservation** — ударение на **VAY**: re-ser-**VAY**-tion.",
+          "examples": [
+            {
+              "en": "Here is your schedule for the tour."
+            },
+            {
+              "en": "We have a suite available."
+            },
+            {
+              "en": "I'd like to confirm my reservation."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "say": "suite",
+          "q": "The word “suite” sounds like…",
+          "qRu": "Слово «suite» звучит как…",
+          "options": [
+            "sweet",
+            "suit",
+            "site"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Listen to each phrase (🔊), then record yourself saying all four.",
+            "ru": "Послушай каждую фразу (🔊), потом запиши, как ты произносишь все четыре."
+          },
+          "questions": [
+            {
+              "en": "I'd like to confirm my reservation.",
+              "ru": "Я бы хотела подтвердить бронь."
+            },
+            {
+              "en": "Is there a suite available for New Year's Eve?",
+              "ru": "Есть ли свободный люкс на новогоднюю ночь?"
+            },
+            {
+              "en": "Could you send me the schedule, please?",
+              "ru": "Не могли бы вы прислать мне расписание?"
+            },
+            {
+              "en": "What's the Wi-Fi password?",
+              "ru": "Какой пароль от Wi-Fi?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Christmas Mystery",
+      "title": "Lost Luggage at Incheon",
+      "icon": "🕵️",
+      "goal": "Вводим: Problems While Travelling (lost luggage, baggage claim, tag). Past Simple: Did you…?",
+      "instruction": {
+        "en": "Your client's suitcase is lost at Incheon Airport. Ask the right questions and find it!",
+        "ru": "Чемодан клиента потерялся в аэропорту Инчхон. Задай правильные вопросы и найди его!"
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Lost luggage words",
+          "words": [
+            {
+              "en": "baggage claim",
+              "ru": "зона выдачи багажа",
+              "emoji": "🛄"
+            },
+            {
+              "en": "luggage tag",
+              "ru": "багажная бирка",
+              "emoji": "🏷️"
+            },
+            {
+              "en": "lost and found",
+              "ru": "бюро находок",
+              "emoji": "📦"
+            },
+            {
+              "en": "to connect (a flight)",
+              "ru": "пересаживаться на стыковочный рейс",
+              "emoji": "🔁"
+            }
+          ]
+        },
+        {
+          "kind": "dialogue",
+          "instruction": {
+            "en": "Ask your client the right questions.",
+            "ru": "Задай клиенту правильные вопросы."
+          },
+          "lines": [
+            {
+              "who": "Mr. Kim",
+              "emoji": "👨",
+              "en": "My suitcase didn't arrive! It's black with a red ribbon.",
+              "ru": "Мой чемодан не прилетел! Он чёрный с красной лентой."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Did you connect in another airport?",
+                "Did you connected in another airport?",
+                "Do you connected in another airport?"
+              ],
+              "answer": 0,
+              "explain": "**Did** + глагол без -ed: Did you connect?",
+              "ru": "У вас была пересадка в другом аэропорту?"
+            },
+            {
+              "who": "Mr. Kim",
+              "emoji": "👨",
+              "en": "Yes, I flew via Beijing. The connection was only forty minutes.",
+              "ru": "Да, я летел через Пекин. Пересадка была всего сорок минут."
+            },
+            {
+              "who": "You",
+              "options": [
+                "Did you keep your luggage tag?",
+                "Did you kept your luggage tag?",
+                "Were you keep your luggage tag?"
+              ],
+              "answer": 0,
+              "ru": "Вы сохранили багажную бирку?"
+            },
+            {
+              "who": "Mr. Kim",
+              "emoji": "👨",
+              "en": "Yes, here it is. The number is ICN 4471.",
+              "ru": "Да, вот она. Номер ICN 4471."
+            },
+            {
+              "who": "Lost & Found",
+              "emoji": "👩‍✈️",
+              "en": "Thank you. Bag ICN 4471 stayed in Beijing because the connection was too short. It's arriving on the next flight at 8 pm. We'll deliver it to your hotel.",
+              "ru": "Спасибо. Сумка ICN 4471 осталась в Пекине, потому что пересадка была слишком короткой. Она прилетит следующим рейсом в 20:00. Мы доставим её в ваш отель."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Why didn't the suitcase arrive?",
+          "qRu": "Почему чемодан не прилетел?",
+          "options": [
+            "The connection in Beijing was too short.",
+            "Mr. Kim forgot it at home.",
+            "Someone stole it."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Where will Mr. Kim get his suitcase?",
+          "qRu": "Где мистер Ким получит чемодан?",
+          "options": [
+            "at his hotel",
+            "at baggage claim tomorrow",
+            "in Beijing"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "Where did you last see your bag?",
+          "ru": "Где вы в последний раз видели свою сумку?"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Match the Pairs",
+      "title": "Getting Around Seoul",
+      "icon": "🚇",
+      "goal": "Вводим: Transportation — subway, transfer, T-money card, airport limousine bus, KTX",
+      "instruction": {
+        "en": "Prepare a transport guide for your clients. Match the words.",
+        "ru": "Подготовь для клиентов гид по транспорту. Соедини пары."
+      },
+      "steps": [
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "subway",
+              "🚇 метро"
+            ],
+            [
+              "transfer",
+              "🔁 пересадка"
+            ],
+            [
+              "T-money card",
+              "💳 транспортная карта в Корее"
+            ],
+            [
+              "airport limousine bus",
+              "🚌 автобус-экспресс до аэропорта"
+            ],
+            [
+              "KTX",
+              "🚄 скоростной поезд"
+            ],
+            [
+              "fare",
+              "💵 стоимость проезда"
+            ]
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Your clients want to go from Seoul to Busan fast. What do you recommend?",
+          "qRu": "Клиенты хотят быстро доехать из Сеула в Пусан. Что посоветуешь?",
+          "options": [
+            "the KTX",
+            "the subway",
+            "a bicycle"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "What can tourists use to pay for the subway and buses?",
+          "qRu": "Чем туристы могут оплачивать метро и автобусы?",
+          "options": [
+            "a T-money card",
+            "a luggage tag",
+            "a boarding pass"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "Take Line 4 and make a ___ at Seoul Station.",
+          "options": [
+            "transfer",
+            "fare",
+            "delay"
+          ],
+          "answer": "transfer",
+          "ru": "Поезжайте по 4-й линии и сделайте пересадку на станции «Сеул»."
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Multiple Choice",
+      "title": "Plans and Decisions",
+      "icon": "📅",
+      "goal": "Вводим: будущее время — will (решение сейчас, обещание) и going to (план)",
+      "instruction": {
+        "en": "Will or going to? Choose the best form.",
+        "ru": "Will или going to? Выбери лучший вариант."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Will vs going to",
+          "text": "**will** — решение прямо сейчас, обещание, предложение помощи: The phone is ringing — I**'ll** answer it!\n**going to** — план, который уже есть: We**'re going to** open a new office in Seoul next year.",
+          "examples": [
+            {
+              "en": "Don't worry, I'll call the hotel.",
+              "ru": "Не волнуйтесь, я позвоню в отель."
+            },
+            {
+              "en": "We're going to visit Busan in March.",
+              "ru": "Мы собираемся поехать в Пусан в марте."
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "The client's flight is delayed. — Don't worry, I ___ the driver.",
+          "options": [
+            "'ll call",
+            "'m going to call"
+          ],
+          "answer": 0,
+          "explain": "Решение в момент речи → **will**.",
+          "ru": "Не волнуйтесь, я позвоню водителю."
+        },
+        {
+          "kind": "choice",
+          "q": "Next year our agency ___ tours to Jeju Island. We have already planned them.",
+          "options": [
+            "is going to offer",
+            "will offer"
+          ],
+          "answer": 0,
+          "explain": "План уже есть → **going to**.",
+          "ru": "В следующем году наше агентство собирается предлагать туры на Чеджу."
+        },
+        {
+          "kind": "choice",
+          "q": "I promise I ___ send you the tickets today.",
+          "options": [
+            "will",
+            "am going to"
+          ],
+          "answer": 0,
+          "explain": "Обещание → **will**.",
+          "ru": "Обещаю, я отправлю вам билеты сегодня."
+        },
+        {
+          "kind": "choice",
+          "q": "That suitcase looks heavy. I ___ help you.",
+          "options": [
+            "'ll",
+            "'m going to"
+          ],
+          "answer": 0,
+          "explain": "Предложение помощи → **will**.",
+          "ru": "Этот чемодан выглядит тяжёлым. Я помогу."
+        },
+        {
+          "kind": "choice",
+          "q": "What ___ you ___ do on New Year's Eve? — We're going to watch the fireworks.",
+          "options": [
+            "are … going to",
+            "will … going to"
+          ],
+          "answer": 0,
+          "ru": "Что вы собираетесь делать в новогоднюю ночь? — Мы собираемся смотреть фейерверк."
+        },
+        {
+          "kind": "choice",
+          "q": "Will the tour start at 9? — No, it ___. It starts at 10.",
+          "options": [
+            "won't",
+            "willn't",
+            "doesn't will"
+          ],
+          "answer": 0,
+          "explain": "will not = **won't**."
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Fill in the Gaps",
+      "title": "Customer Service: Polite Requests",
+      "icon": "🤝",
+      "goal": "Вводим: модальные для просьб и предложений — Could you…? Would you like…? Shall I…? Can I…?",
+      "instruction": {
+        "en": "Be a polite travel manager. Choose the best phrase.",
+        "ru": "Будь вежливым менеджером. Выбери лучшую фразу."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Polite phrases",
+          "text": "**Could you** + глагол? — просьба (вежливо): Could you spell your name?\n**Would you like** + существительное / to + глагол? — предложение: Would you like a window seat?\n**Shall I** + глагол? — предлагаем помощь: Shall I book a taxi?\n**Can I** + глагол? — спрашиваем разрешения: Can I see your passport?"
+        },
+        {
+          "kind": "gaps",
+          "text": "___ you spell your surname, please?",
+          "options": [
+            "Could",
+            "Shall",
+            "Would like"
+          ],
+          "answer": "Could",
+          "explain": "Просьба → **Could you**…?",
+          "ru": "Не могли бы вы продиктовать фамилию по буквам?"
+        },
+        {
+          "kind": "gaps",
+          "text": "___ you like a window seat or an aisle seat?",
+          "options": [
+            "Would",
+            "Could",
+            "Shall"
+          ],
+          "answer": "Would",
+          "explain": "Предлагаем выбор → **Would you like**…?",
+          "ru": "Вы бы хотели место у окна или у прохода?"
+        },
+        {
+          "kind": "gaps",
+          "text": "It's raining. ___ I book a taxi for you?",
+          "options": [
+            "Shall",
+            "Would",
+            "Do"
+          ],
+          "answer": "Shall",
+          "explain": "Предлагаем помощь → **Shall I**…?",
+          "ru": "Идёт дождь. Вызвать вам такси?"
+        },
+        {
+          "kind": "gaps",
+          "text": "___ I see your passport, please?",
+          "options": [
+            "Can",
+            "Would",
+            "Shall"
+          ],
+          "answer": "Can",
+          "explain": "Просим разрешения → **Can I**…?",
+          "ru": "Можно ваш паспорт, пожалуйста?"
+        },
+        {
+          "kind": "gaps",
+          "text": "Would you like ___ the city tour?",
+          "answer": "to join",
+          "explain": "**Would you like to** + глагол.",
+          "ru": "Хотите присоединиться к обзорной экскурсии?",
+          "hint": "join"
+        },
+        {
+          "kind": "choice",
+          "q": "Which is the most polite for a client?",
+          "qRu": "Что вежливее всего сказать клиенту?",
+          "options": [
+            "Could you wait a moment, please?",
+            "Wait.",
+            "You must wait."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Listening",
+      "title": "Plan a Winter Trip",
+      "icon": "❄️",
+      "goal": "Закрепляем: future (going to / will), booking. Аудирование: понять запрос клиента",
+      "instruction": {
+        "en": "Listen to a client's voicemail. Choose the best tour for her.",
+        "ru": "Послушай голосовое сообщение клиентки и выбери для неё лучший тур."
+      },
+      "steps": [
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Hi, this is Laura Smith. My husband and I are going to travel in January."
+            },
+            {
+              "en": "We'd like to see snow and mountains, but we don't want to ski."
+            },
+            {
+              "en": "We love food, so a cooking class would be great."
+            },
+            {
+              "en": "Our budget is about two thousand dollars for both of us, for five days."
+            },
+            {
+              "en": "Could you call me back tomorrow morning? Thanks!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "When are they going to travel?",
+              "qRu": "Когда они собираются путешествовать?",
+              "options": [
+                "in January",
+                "in December",
+                "in June"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Do they want to ski?",
+              "qRu": "Они хотят кататься на лыжах?",
+              "options": [
+                "No, they don't.",
+                "Yes, they do."
+              ],
+              "answer": 0,
+              "shuffle": false
+            },
+            {
+              "q": "What is their budget?",
+              "qRu": "Какой у них бюджет?",
+              "options": [
+                "about $2,000 for two",
+                "about $2,000 per person",
+                "about $5,000"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Which tour is the best for Laura?",
+              "qRu": "Какой тур лучше всего подходит Лауре?",
+              "options": [
+                "Gangwon Winter Escape: 5 days, mountain views, Korean cooking class, $980 per person",
+                "Ski Master: 5 days, ski lessons every day, $950 per person",
+                "Seoul Luxury: 5 days, five-star hotel, $2,400 per person"
+              ],
+              "answer": 0,
+              "explain": "Горы и снег ✔️, кулинарный класс ✔️, без лыж ✔️, бюджет: 2 × 980 = 1 960 $ ✔️"
+            }
+          ]
+        },
+        {
+          "kind": "gaps",
+          "text": "Good morning, Laura! I ___ send you the details by email today.",
+          "answer": "will",
+          "explain": "Обещание клиенту → **will**.",
+          "ru": "Доброе утро, Лаура! Я сегодня отправлю вам подробности по email.",
+          "hint": "обещание → ?"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Writing",
+      "title": "Travel Manager Challenge",
+      "icon": "💼",
+      "goal": "Профессиональное письмо: future (will / going to) + вежливые модальные",
+      "instruction": {
+        "en": "Write a short email to Laura and confirm her tour.",
+        "ru": "Напиши Лауре короткое письмо и подтверди её тур."
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Email phrases",
+          "examples": [
+            {
+              "en": "Dear Ms. Smith,",
+              "ru": "Уважаемая г-жа Смит,"
+            },
+            {
+              "en": "Thank you for your message.",
+              "ru": "Спасибо за ваше сообщение."
+            },
+            {
+              "en": "I'm happy to confirm your booking.",
+              "ru": "Рада подтвердить ваше бронирование."
+            },
+            {
+              "en": "Our driver will pick you up at…",
+              "ru": "Наш водитель встретит вас в…"
+            },
+            {
+              "en": "Could you send me copies of your passports?",
+              "ru": "Не могли бы вы прислать копии паспортов?"
+            },
+            {
+              "en": "Best regards,",
+              "ru": "С уважением,"
+            }
+          ]
+        },
+        {
+          "kind": "write",
+          "task": {
+            "en": "Write 5–7 sentences: confirm the tour, say who will pick them up, ask for a document, and offer help.",
+            "ru": "Напиши 5–7 предложений: подтверди тур, скажи, кто их встретит, попроси документ и предложи помощь."
+          },
+          "frame": "Dear Ms. Smith,\n\nThank you for your message. I'm happy to confirm …\n\nOur driver will …\nThe cooking class is going to …\nCould you …?\nWould you like …?\n\nBest regards,\nAnzhelika\nSnow Travel",
+          "minWords": 55,
+          "model": [
+            {
+              "en": "I'm happy to confirm your Gangwon Winter Escape tour from January 12 to 16.",
+              "ru": "Рада подтвердить ваш тур Gangwon Winter Escape с 12 по 16 января."
+            },
+            {
+              "en": "Our driver will pick you up at Incheon Airport and take you to the hotel.",
+              "ru": "Наш водитель встретит вас в аэропорту Инчхон и отвезёт в отель."
+            },
+            {
+              "en": "The cooking class is going to be on your third day.",
+              "ru": "Кулинарный класс будет на третий день."
+            },
+            {
+              "en": "Could you send me copies of your passports, please?",
+              "ru": "Не могли бы вы прислать копии паспортов?"
+            },
+            {
+              "en": "Would you like a room with a mountain view?",
+              "ru": "Хотите номер с видом на горы?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "Travel Manager of the Year",
+      "icon": "🎆",
+      "goal": "Повторяем всё: времена, будущее, вежливые просьбы, аэропорт, отель, транспорт",
+      "instruction": {
+        "en": "The final challenge of the year! Show your skills.",
+        "ru": "Финальное испытание года! Покажи, что ты умеешь."
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "q": "Sorry, I can't talk. I ___ a group to Seoul right now.",
+          "options": [
+            "am arranging",
+            "arrange"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Our driver ___ guests up at the airport.",
+          "options": [
+            "picks",
+            "pick",
+            "is pick"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "say": "Flight OZ522 to Busan is cancelled. Please go to the transfer desk.",
+          "q": "What happened to the flight?",
+          "qRu": "Что случилось с рейсом?",
+          "options": [
+            "It's cancelled.",
+            "It's delayed.",
+            "It's boarding."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "Last year we ___ 300 tourists to Korea.",
+          "hint": "send",
+          "answer": "sent",
+          "explain": "send → **sent**.",
+          "ru": "В прошлом году мы отправили в Корею 300 туристов."
+        },
+        {
+          "kind": "choice",
+          "q": "It's snowing. ___ I call a taxi for you?",
+          "options": [
+            "Shall",
+            "Would",
+            "Do"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "I promise I ___ send the invoice today.",
+          "options": [
+            "will",
+            "am going"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "I'd like book a double room, please.",
+          "wrong": "book",
+          "correct": "I'd like to book a double room, please.",
+          "explain": "**I'd like to** + глагол."
+        },
+        {
+          "kind": "order",
+          "answer": "Could you send me the schedule, please?",
+          "ru": "Не могли бы вы прислать мне расписание?"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Anzhelika,\nthis December you managed delays, lost luggage, bookings and demanding clients — all in English! You arranged a trip to Seoul, wrote a professional email and sounded more and more confident. You are a real Travel Manager of the Year!\nHappy New Year — I wish you amazing trips, happy clients and maybe Christmas in Seoul next year! 🏮✨",
+      "ru": "Дорогая Анжелика,\nв этом декабре ты справлялась с задержками, потерянным багажом, бронированиями и требовательными клиентами — и всё на английском! Ты организовала поездку в Сеул, написала профессиональное письмо и звучала всё увереннее. Ты настоящий Travel Manager of the Year!\nС Новым годом! Желаю потрясающих поездок, довольных клиентов и, может быть, Рождества в Сеуле в следующем году! 🏮✨"
+    },
+    "signature": "Your teacher 🎄"
+  }
+}

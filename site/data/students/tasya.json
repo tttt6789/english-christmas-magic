@@ -1,0 +1,1247 @@
+{
+  "id": "tasya",
+  "name": "Tasya",
+  "translations": false,
+  "days": [
+    {
+      "day": 1,
+      "type": "Word Formation",
+      "title": "OGE Christmas Word Formation",
+      "icon": "🔤",
+      "goal": "Повторяем: словообразование (формат ОГЭ) — суффиксы и приставки",
+      "instruction": {
+        "en": "Form a word from the word in capitals so that it fits the sentence.",
+        "ru": ""
+      },
+      "timer": 240,
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Exam tip",
+          "text": "Сначала определи, **какая часть речи** нужна: после артикля — существительное, перед существительным — прилагательное, после глагола — часто наречие.\nНе забывай про **отрицательные приставки** (un-, im-, dis-) и **множественное число**."
+        },
+        {
+          "kind": "gaps",
+          "text": "Christmas is the most ___ time of the year for many families.",
+          "word": "WONDER",
+          "answer": "wonderful",
+          "explain": "Перед существительным time нужно прилагательное: wonder → **wonderful**."
+        },
+        {
+          "kind": "gaps",
+          "text": "The ___ of the city's main Christmas tree took place on Friday.",
+          "word": "DECORATE",
+          "answer": "decoration",
+          "explain": "После The … of — существительное: decorate → **decoration**."
+        },
+        {
+          "kind": "gaps",
+          "text": "The children waited ___ for Santa Claus.",
+          "word": "PATIENT",
+          "answer": "patiently",
+          "explain": "Как ждали? — наречие: patient → **patiently**."
+        },
+        {
+          "kind": "gaps",
+          "text": "It was ___ to find a free table in the café on Christmas Eve.",
+          "word": "POSSIBLE",
+          "answer": "impossible",
+          "explain": "По смыслу нужно отрицание: **im**possible."
+        },
+        {
+          "kind": "gaps",
+          "text": "Two famous ___ sang Christmas songs in the square.",
+          "word": "SING",
+          "answer": "singers",
+          "explain": "Two … — существительное во **множественном числе**: sing → **singers**."
+        },
+        {
+          "kind": "gaps",
+          "text": "We were full of ___ when we saw the snow.",
+          "word": "EXCITE",
+          "answer": "excitement",
+          "explain": "full of + существительное: excite → **excitement**."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Find the Mistake",
+      "title": "Grammar Mistakes",
+      "icon": "🔍",
+      "goal": "Типичные ошибки: времена, артикли, предлоги",
+      "instruction": {
+        "en": "Each sentence has one typical exam mistake. Find it.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "mistake",
+          "sentence": "I am waiting for the holidays since November.",
+          "wrong": "am",
+          "correct": "I have been waiting for the holidays since November.",
+          "explain": "**since** + действие, которое продолжается до сих пор → Present Perfect (Continuous): **have been waiting**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "We usually go to the Moscow on New Year holidays.",
+          "wrong": "the",
+          "correct": "We usually go to Moscow on New Year holidays.",
+          "explain": "С названиями городов артикль не нужен."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "My birthday is in 25 December.",
+          "wrong": "in",
+          "correct": "My birthday is on 25 December.",
+          "explain": "С датами — **on**: on 25 December."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "Yesterday we have decorated the Christmas tree.",
+          "wrong": "have",
+          "correct": "Yesterday we decorated the Christmas tree.",
+          "explain": "**Yesterday** → Past Simple, не Present Perfect."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "She is good in drawing Christmas cards.",
+          "wrong": "in",
+          "correct": "She is good at drawing Christmas cards.",
+          "explain": "Устойчивое сочетание: good **at** something."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "If it will snow tomorrow, we will go skating.",
+          "wrong": "will",
+          "correct": "If it snows tomorrow, we will go skating.",
+          "explain": "В части с **if** (1st Conditional) — Present Simple, не will."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Listening",
+      "title": "Christmas Listening",
+      "icon": "🎧",
+      "goal": "Аудирование: понимание запрашиваемой информации",
+      "instruction": {
+        "en": "Listen to a radio announcement about a winter festival. Answer the questions.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Exam tip",
+          "text": "Прочитай вопросы **до** прослушивания и подчеркни, что нужно услышать: число, время, место. В аудио часто звучат **несколько** чисел — выбирай то, что отвечает на вопрос."
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "Good morning! This is City Radio with the latest news about the Winter Lights Festival."
+            },
+            {
+              "en": "The festival opens on the twentieth of December and runs until the seventh of January."
+            },
+            {
+              "en": "This year it takes place in Central Park, not on the main square, because of the building works there."
+            },
+            {
+              "en": "Tickets for adults cost five hundred roubles, but students can get in for half price."
+            },
+            {
+              "en": "The ice show starts every evening at seven, and the light parade begins an hour later."
+            },
+            {
+              "en": "Don't forget: you can buy tickets online, but not at the gate on weekends."
+            }
+          ],
+          "questions": [
+            {
+              "q": "When does the festival finish?",
+              "options": [
+                "on 7 January",
+                "on 20 December",
+                "on 31 December"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Where is the festival this year?",
+              "options": [
+                "in Central Park",
+                "on the main square",
+                "at the ice stadium"
+              ],
+              "answer": 0,
+              "explain": "Главная площадь упоминается, но фестиваль там **не** проходит — классическая ловушка."
+            },
+            {
+              "q": "How much is a student ticket?",
+              "options": [
+                "250 roubles",
+                "500 roubles",
+                "free"
+              ],
+              "answer": 0,
+              "explain": "half price = половина от 500 → **250**."
+            },
+            {
+              "q": "What time does the light parade start?",
+              "options": [
+                "at 8 pm",
+                "at 7 pm",
+                "at 9 pm"
+              ],
+              "answer": 0,
+              "explain": "Ice show — в 7, parade — **an hour later**, то есть в 8."
+            },
+            {
+              "q": "On weekends, you can buy tickets…",
+              "options": [
+                "only online",
+                "only at the gate",
+                "online and at the gate"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Unscramble the Sentence",
+      "title": "Adjective Order",
+      "icon": "🎁",
+      "goal": "Повторяем: порядок прилагательных (opinion – size – age – shape – colour – origin – material – purpose)",
+      "instruction": {
+        "en": "Put the words in the correct order.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "OSASCOMP",
+          "text": "**O**pinion → **S**ize → **A**ge → **S**hape → **C**olour → **O**rigin → **M**aterial → **P**urpose + noun\nlovely · big · old · round · red · Italian · glass · Christmas · ball"
+        },
+        {
+          "kind": "order",
+          "answer": "She bought a beautiful long red scarf.",
+          "explain": "opinion (beautiful) → size (long) → colour (red)."
+        },
+        {
+          "kind": "order",
+          "answer": "We found an old wooden Christmas box.",
+          "explain": "age (old) → material (wooden) → purpose (Christmas)."
+        },
+        {
+          "kind": "order",
+          "answer": "He gave me a lovely small German snow globe.",
+          "explain": "opinion → size → origin → noun (snow globe)."
+        },
+        {
+          "kind": "choice",
+          "q": "Choose the correct order.",
+          "options": [
+            "a cosy little wooden house",
+            "a little cosy wooden house",
+            "a wooden cosy little house"
+          ],
+          "answer": 0,
+          "explain": "opinion (cosy) → size (little) → material (wooden)."
+        },
+        {
+          "kind": "choice",
+          "q": "Choose the correct order.",
+          "options": [
+            "delicious hot Russian pancakes",
+            "hot delicious Russian pancakes",
+            "Russian delicious hot pancakes"
+          ],
+          "answer": 0,
+          "explain": "opinion (delicious) → ‘температура/качество’ (hot) → origin (Russian)."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Reading",
+      "title": "Christmas Reading: Headings",
+      "icon": "📖",
+      "goal": "Чтение: соотнесение текстов и заголовков",
+      "instruction": {
+        "en": "Read the short texts and choose the best heading for each one.",
+        "ru": ""
+      },
+      "timer": 300,
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Exam tip",
+          "text": "Ищи **главную мысль**, а не совпадающие слова. Заголовок-ловушка часто повторяет слово из текста, но говорит о другом."
+        },
+        {
+          "kind": "read",
+          "title": "Text A",
+          "text": [
+            {
+              "en": "In some countries people don't buy a real tree any more. They rent one in a pot, and after the holidays the company takes it back and plants it in a forest. It's cheaper than you think and much better for nature."
+            }
+          ],
+          "questions": [
+            {
+              "q": "The best heading for Text A:",
+              "options": [
+                "A tree that comes back to the forest",
+                "The most expensive Christmas trees",
+                "How to decorate a tree"
+              ],
+              "answer": 0,
+              "explain": "Главная мысль — дерево в аренду, которое потом высаживают. Слово «expensive» — ловушка: в тексте сказано, что это дешевле."
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "Text B",
+          "text": [
+            {
+              "en": "Every year thousands of children write to Father Frost in Veliky Ustyug. Volunteers read every letter, and many children get an answer. Some letters ask for toys, but more and more ask for health for their parents or peace in the world."
+            }
+          ],
+          "questions": [
+            {
+              "q": "The best heading for Text B:",
+              "options": [
+                "Wishes that are not about presents",
+                "A town with no snow",
+                "Why toys are popular"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "read",
+          "title": "Text C",
+          "text": [
+            {
+              "en": "Doctors say that the long winter holidays are a good time to sleep more, but many teenagers do the opposite. They stay up until 3 am playing games or watching series and then feel tired when school starts again."
+            }
+          ],
+          "questions": [
+            {
+              "q": "The best heading for Text C:",
+              "options": [
+                "Holidays can be bad for your sleep",
+                "The best games of the year",
+                "Why doctors work on holidays"
+              ],
+              "answer": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Fill in the Gaps",
+      "title": "Grammar Transformation: Tenses",
+      "icon": "⏰",
+      "goal": "Грамматика ОГЭ: видовременные формы глагола",
+      "instruction": {
+        "en": "Put the verb in capitals into the correct form.",
+        "ru": ""
+      },
+      "timer": 240,
+      "steps": [
+        {
+          "kind": "gaps",
+          "text": "Last winter my family ___ to Kazan for the holidays.",
+          "word": "GO",
+          "answer": "went",
+          "explain": "Last winter → Past Simple."
+        },
+        {
+          "kind": "gaps",
+          "text": "Look! It ___ outside!",
+          "word": "SNOW",
+          "answer": [
+            "is snowing",
+            "'s snowing"
+          ],
+          "explain": "Look! → действие сейчас: Present Continuous."
+        },
+        {
+          "kind": "gaps",
+          "text": "I ___ never ___ a real Christmas market.",
+          "word": "SEE",
+          "answer": [
+            "have … seen",
+            "have seen"
+          ],
+          "hint": "впиши: have … seen",
+          "explain": "never + опыт до сих пор → Present Perfect: **have** never **seen**.",
+          "full": "I have never seen a real Christmas market."
+        },
+        {
+          "kind": "gaps",
+          "text": "While we ___ the tree, the cat jumped on it.",
+          "word": "DECORATE",
+          "answer": "were decorating",
+          "explain": "Длительное действие в прошлом, которое прервали → Past Continuous."
+        },
+        {
+          "kind": "gaps",
+          "text": "The New Year concert ___ on TV every year.",
+          "word": "SHOW",
+          "answer": "is shown",
+          "explain": "Концерт сам не показывает — его показывают → Passive, Present Simple: **is shown**."
+        },
+        {
+          "kind": "gaps",
+          "text": "By the time we arrived, the guests ___ all the salad.",
+          "word": "EAT",
+          "answer": "had eaten",
+          "explain": "Раньше другого действия в прошлом → Past Perfect: **had eaten**."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Speaking",
+      "title": "Telephone Survey: Winter Holidays",
+      "icon": "📞",
+      "goal": "Говорение: ответы на 6 вопросов (полные ответы, 2–3 предложения)",
+      "instruction": {
+        "en": "You are taking part in a telephone survey. Answer six questions. Give full answers.",
+        "ru": ""
+      },
+      "timer": 240,
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Exam tip",
+          "text": "Отвечай **полными** предложениями, 2–3 предложения на вопрос. Не начинай с «Yes» / «No» и стоп — добавь причину или пример: **because…, for example…**.\nНа каждый ответ — около 40 секунд."
+        },
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Listen to each question (🔊) and record your answers. Speak for about 40 seconds per question.",
+            "ru": ""
+          },
+          "questions": [
+            {
+              "en": "What is your favourite winter holiday and why?",
+              "hint": "My favourite holiday is… because…"
+            },
+            {
+              "en": "How does your family usually celebrate New Year?",
+              "hint": "Usually we… At midnight we…"
+            },
+            {
+              "en": "What do you like to do on winter holidays?",
+              "hint": "I like… / I enjoy… -ing"
+            },
+            {
+              "en": "Do you prefer to give or to get presents? Why?",
+              "hint": "I prefer… because…"
+            },
+            {
+              "en": "What was the best present you have ever got?",
+              "hint": "The best present I've ever got was…"
+            },
+            {
+              "en": "What advice would you give to a foreign student who is spending New Year in Russia?",
+              "hint": "I would advise them to… They should…"
+            }
+          ],
+          "model": [
+            {
+              "en": "My favourite winter holiday is New Year because the whole family gets together and we stay up until late."
+            },
+            {
+              "en": "I would advise them to try Olivier salad and to watch the fireworks at midnight. They should also take warm clothes!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Multiple Choice",
+      "title": "Phrasal Verbs & Collocations",
+      "icon": "🧩",
+      "goal": "Вводим: put up, look forward to, make a wish, do / make, run out of, get together",
+      "instruction": {
+        "en": "Choose the correct word.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "q": "We usually ___ the Christmas tree on 28 December.",
+          "options": [
+            "put up",
+            "put off",
+            "put on"
+          ],
+          "answer": 0,
+          "explain": "**put up** a tree / decorations — ставить, вешать. put off — откладывать."
+        },
+        {
+          "kind": "choice",
+          "q": "I'm really looking forward ___ the holidays.",
+          "options": [
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "look forward **to** + сущ. / -ing."
+        },
+        {
+          "kind": "choice",
+          "q": "At midnight everyone ___ a wish.",
+          "options": [
+            "makes",
+            "does",
+            "takes"
+          ],
+          "answer": 0,
+          "explain": "**make** a wish."
+        },
+        {
+          "kind": "choice",
+          "q": "Can you help me? I need to ___ my homework before the party.",
+          "options": [
+            "do",
+            "make",
+            "take"
+          ],
+          "answer": 0,
+          "explain": "**do** homework, но **make** a cake / a mistake / a wish."
+        },
+        {
+          "kind": "choice",
+          "q": "Oh no, we've run ___ of sugar! I can't finish the cookies.",
+          "options": [
+            "out",
+            "away",
+            "off"
+          ],
+          "answer": 0,
+          "explain": "**run out of** — закончиться (о запасах)."
+        },
+        {
+          "kind": "choice",
+          "q": "On 1 January our whole family ___ together at Grandma's.",
+          "options": [
+            "gets",
+            "takes",
+            "puts"
+          ],
+          "answer": 0,
+          "explain": "**get together** — собираться вместе."
+        },
+        {
+          "kind": "choice",
+          "q": "Sorry, I ___ a mistake in your card.",
+          "options": [
+            "made",
+            "did",
+            "got"
+          ],
+          "answer": 0,
+          "explain": "**make** a mistake."
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Multiple Choice",
+      "title": "Email Builder",
+      "icon": "✉️",
+      "goal": "Письмо: структура и критерии электронного письма (обращение, благодарность, ответы, вопросы, завершение)",
+      "instruction": {
+        "en": "Build a correct exam email step by step.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Exam email: checklist",
+          "text": "1. Обращение: **Dear Tom,**\n2. Благодарность за письмо + ссылка на прошлые контакты: **Thanks for your letter. It was great to hear from you.**\n3. Ответы на **все** вопросы друга.\n4. Фраза перед завершением: **I have to go now. Write back soon!**\n5. Завершающая фраза: **Best wishes,**\n6. Подпись — только **имя**.\nНеофициальный стиль: сокращения (I'm, don't) — можно."
+        },
+        {
+          "kind": "choice",
+          "q": "How should the email start?",
+          "options": [
+            "Dear Tom,",
+            "Hello, my dear friend Tom!!!",
+            "To Tom from Tasya"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which is the best first paragraph?",
+          "options": [
+            "Thanks for your letter. It was great to hear from you.",
+            "I am fine. Bye.",
+            "Here are my answers to your questions."
+          ],
+          "answer": 0,
+          "explain": "Благодарность + ссылка на прошлые контакты — обязательный элемент."
+        },
+        {
+          "kind": "choice",
+          "q": "Tom asked: “What do you usually do on 31 December?” Which answer is the best?",
+          "options": [
+            "We usually decorate the flat in the afternoon and have a big dinner with my family.",
+            "Yes, I do.",
+            "On 31 December I was at home."
+          ],
+          "answer": 0,
+          "explain": "Полный ответ на заданный вопрос, правильное время (usually → Present Simple)."
+        },
+        {
+          "kind": "choice",
+          "q": "Which phrase comes before the ending?",
+          "options": [
+            "I have to go now. Write back soon!",
+            "Thanks for your letter.",
+            "Dear Tom,"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "How should you sign the email?",
+          "options": [
+            "Tasya",
+            "Tasya Ivanova, 15 years old",
+            "Your friend from Russia Tasya Ivanova"
+          ],
+          "answer": 0,
+          "explain": "Подпись — **только имя**."
+        },
+        {
+          "kind": "choice",
+          "q": "Which sentence would cost you a point for style?",
+          "options": [
+            "Dear Sir or Madam, I am writing to inform you…",
+            "Thanks for your letter!",
+            "Write back soon!"
+          ],
+          "answer": 0,
+          "explain": "Письмо другу — неофициальный стиль; официальная фраза здесь неуместна."
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Christmas Mystery",
+      "title": "The Stolen Christmas Pudding",
+      "icon": "🕵️",
+      "goal": "Чтение: True / False / Not Stated",
+      "instruction": {
+        "en": "Read the story. Decide if the statements are True, False or Not stated.",
+        "ru": ""
+      },
+      "timer": 300,
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Exam tip",
+          "text": "**True** — в тексте сказано то же самое (другими словами).\n**False** — в тексте сказано обратное.\n**Not stated** — в тексте об этом **ничего нет**. Не додумывай!"
+        },
+        {
+          "kind": "read",
+          "title": "The Stolen Christmas Pudding",
+          "text": [
+            {
+              "en": "On the morning of 24 December, Mrs Parker made a Christmas pudding and left it on the kitchen window to cool."
+            },
+            {
+              "en": "At 2 pm she came back, and the pudding was gone. Only a few crumbs and some snow were left on the windowsill."
+            },
+            {
+              "en": "Her son Jack said he had been at football practice all afternoon. His sister Emma was at home, but she was asleep with headphones on."
+            },
+            {
+              "en": "The neighbour, Mr Brown, said he hadn't left his house because of his bad leg."
+            },
+            {
+              "en": "Then Mrs Parker noticed small paw prints in the snow — and a very happy dog in the garden next door."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Mrs Parker made the pudding on Christmas Eve.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0,
+              "explain": "24 December = Christmas Eve."
+            },
+            {
+              "q": "The pudding was left in the fridge.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "explain": "Он стоял на окне: **on the kitchen window**."
+            },
+            {
+              "q": "Jack's football team won the match.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 2,
+              "explain": "О результате матча в тексте ничего нет."
+            },
+            {
+              "q": "Emma heard nothing because she was sleeping.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "Mr Brown went for a walk that afternoon.",
+              "options": [
+                "True",
+                "False",
+                "Not stated"
+              ],
+              "answer": 1,
+              "explain": "He hadn't left his house."
+            },
+            {
+              "q": "Who took the pudding?",
+              "options": [
+                "the neighbour's dog",
+                "Jack",
+                "Mr Brown"
+              ],
+              "answer": 0,
+              "explain": "Следы лап в снегу и очень довольная собака у соседей 🐶."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Multiple Choice",
+      "title": "Christmas Wishes: Conditionals",
+      "icon": "🌠",
+      "goal": "Грамматика: 1-й и 2-й Conditional",
+      "instruction": {
+        "en": "Choose the correct form.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Conditionals",
+          "text": "**1st** — реальное будущее: If it **snows**, we **will go** skiing.\n**2nd** — нереальное, мечта: If I **had** a million, I **would travel** around the world.\nВ 2nd с I / he / she часто **were**: If I **were** you, I would…"
+        },
+        {
+          "kind": "choice",
+          "q": "If I ___ enough money, I'll buy my mum a nice present.",
+          "options": [
+            "save",
+            "will save",
+            "saved"
+          ],
+          "answer": 0,
+          "explain": "1st Conditional: If + Present Simple."
+        },
+        {
+          "kind": "choice",
+          "q": "If I were Santa, I ___ presents to everyone in the world.",
+          "options": [
+            "would bring",
+            "will bring",
+            "bring"
+          ],
+          "answer": 0,
+          "explain": "2nd Conditional: were → **would** + глагол."
+        },
+        {
+          "kind": "choice",
+          "q": "We will miss the fireworks if we ___ now.",
+          "options": [
+            "don't leave",
+            "won't leave",
+            "didn't leave"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "If I ___ you, I would start preparing for the exam now.",
+          "options": [
+            "were",
+            "am",
+            "will be"
+          ],
+          "answer": 0,
+          "explain": "Совет: **If I were you**, …"
+        },
+        {
+          "kind": "choice",
+          "q": "What would you do if you ___ a free ticket to any country?",
+          "options": [
+            "got",
+            "get",
+            "will get"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "If it ___ (snow) tomorrow, we'll make a snowman.",
+          "answer": "snows"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Fill in the Gaps",
+      "title": "Christmas Facts in Passive",
+      "icon": "📜",
+      "goal": "Грамматика: Passive Voice (Present / Past Simple)",
+      "instruction": {
+        "en": "Put the verb into the correct passive form.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Passive Voice",
+          "text": "**be + V3**\nPresent: Millions of cards **are sent** every year.\nPast: The first card **was designed** in 1843.\nКто сделал — через **by**: …**by** Henry Cole."
+        },
+        {
+          "kind": "gaps",
+          "text": "The first commercial Christmas card ___ in London in 1843.",
+          "word": "PRINT",
+          "answer": "was printed",
+          "explain": "1843 → Past Simple Passive: **was printed**."
+        },
+        {
+          "kind": "gaps",
+          "text": "It ___ by Sir Henry Cole, who didn't have time to write lots of letters.",
+          "word": "ORDER",
+          "answer": "was ordered",
+          "explain": "Past Simple Passive + by."
+        },
+        {
+          "kind": "gaps",
+          "text": "Today millions of Christmas cards ___ all over the world every year.",
+          "word": "SEND",
+          "answer": "are sent",
+          "explain": "Today / every year → Present Simple Passive."
+        },
+        {
+          "kind": "gaps",
+          "text": "The Christmas tree in Trafalgar Square ___ to London by Norway every year since 1947.",
+          "word": "GIVE",
+          "answer": "has been given",
+          "explain": "since 1947 → Present Perfect Passive: **has been given**."
+        },
+        {
+          "kind": "gaps",
+          "text": "In Russia, presents ___ under the New Year tree, not the Christmas tree.",
+          "word": "USUALLY / PUT",
+          "answer": [
+            "are usually put",
+            "are put usually"
+          ],
+          "explain": "Present Simple Passive, наречие между are и V3: **are usually put**."
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Speaking",
+      "title": "Describe a Christmas Picture",
+      "icon": "🖼️",
+      "goal": "Монолог по плану (12–15 предложений), таймер",
+      "instruction": {
+        "en": "Imagine you are showing a photo from your holiday album to a friend. Talk about it.",
+        "ru": ""
+      },
+      "timer": 150,
+      "steps": [
+        {
+          "kind": "info",
+          "title": "The photo 📸",
+          "text": "🎄❄️👨‍👩‍👧‍👦🏠\nНа фото: семья у ёлки в гостиной, за окном снег. Дети открывают подарки, бабушка держит торт, на столе мандарины.\n\n**Exam tip:** говори 12–15 предложений, по **каждому** пункту плана. Начни с фразы: **I'd like to show you a photo from my family album.**"
+        },
+        {
+          "kind": "speak",
+          "task": {
+            "en": "Talk for 1.5–2 minutes. Remember to say:",
+            "ru": ""
+          },
+          "questions": [
+            {
+              "en": "when you took the photo",
+              "hint": "I took this photo last New Year / on 1 January…"
+            },
+            {
+              "en": "what or who is in the photo",
+              "hint": "In the photo you can see… / In the background there is…"
+            },
+            {
+              "en": "what is happening",
+              "hint": "The children are opening… My grandma is holding…"
+            },
+            {
+              "en": "why you keep the photo in your album",
+              "hint": "I keep it because it reminds me of…"
+            },
+            {
+              "en": "why you decided to show the photo to your friend",
+              "hint": "I wanted to show it to you because…"
+            }
+          ],
+          "model": [
+            {
+              "en": "I'd like to show you a photo from my family album. I took it last New Year at my grandparents' house."
+            },
+            {
+              "en": "In the photo you can see my family next to the New Year tree. In the background there is a window, and it's snowing outside."
+            },
+            {
+              "en": "My little cousins are opening their presents, and my grandma is holding a big chocolate cake."
+            },
+            {
+              "en": "I keep this photo because it reminds me of a really happy evening. I wanted to show it to you because you asked me how we celebrate New Year in Russia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Listening",
+      "title": "Listening Challenge",
+      "icon": "🎧",
+      "goal": "Аудирование: True / False (понимание деталей в диалоге)",
+      "instruction": {
+        "en": "Listen to two friends talking about New Year plans. Are the statements true or false?",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "who": "Kate",
+              "en": "Hi Max! Are you going to the school party on the twenty-eighth?"
+            },
+            {
+              "who": "Max",
+              "en": "I wanted to, but I can't. We're flying to my aunt's in Sochi on the twenty-seventh."
+            },
+            {
+              "who": "Kate",
+              "en": "Lucky you! Is it warm there in winter?"
+            },
+            {
+              "who": "Max",
+              "en": "Warmer than here, but it's not beach weather. We're actually going skiing in the mountains."
+            },
+            {
+              "who": "Kate",
+              "en": "Sounds great. I'm staying at home. My grandparents are coming, so we'll have a big family dinner."
+            },
+            {
+              "who": "Max",
+              "en": "That's nice too. Send me photos of your famous cake!"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Max is going to the school party.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "shuffle": false,
+              "explain": "I wanted to, **but I can't**."
+            },
+            {
+              "q": "Max's family is flying to Sochi on 27 December.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "shuffle": false
+            },
+            {
+              "q": "Max is going to swim in the sea.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "shuffle": false,
+              "explain": "It's **not** beach weather — they're going skiing."
+            },
+            {
+              "q": "Kate is going to visit her grandparents.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 1,
+              "shuffle": false,
+              "explain": "Наоборот: бабушка и дедушка **приезжают к ней** — My grandparents are coming."
+            },
+            {
+              "q": "Kate is known for her cake.",
+              "options": [
+                "True",
+                "False"
+              ],
+              "answer": 0,
+              "shuffle": false,
+              "explain": "your **famous** cake."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Find the Extra Word",
+      "title": "Find the Extra Word",
+      "icon": "✂️",
+      "goal": "Лишнее слово: порядок слов, Reported Speech",
+      "instruction": {
+        "en": "Each sentence has one extra word. Tap it.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Reported Speech",
+          "text": "В косвенной речи **нет вопросительного порядка слов** и нет do / does / did:\n“Where **do you live**?” → She asked me where **I lived**.\nОбщие вопросы — через **if**: “Are you ready?” → He asked **if** I was ready.\nПросьбы — через **to**: “Close the door.” → She asked me **to** close the door."
+        },
+        {
+          "kind": "mistake",
+          "instruction": {
+            "en": "Tap the extra word.",
+            "ru": ""
+          },
+          "sentence": "She wants to know what do I want for Christmas.",
+          "wrong": "do",
+          "correct": "She wants to know what I want for Christmas.",
+          "explain": "В косвенном вопросе нет do / does / did и прямого порядка слов вопроса."
+        },
+        {
+          "kind": "mistake",
+          "instruction": {
+            "en": "Tap the extra word.",
+            "ru": ""
+          },
+          "sentence": "He said that he was is tired after the party.",
+          "wrong": "is",
+          "correct": "He said that he was tired after the party."
+        },
+        {
+          "kind": "mistake",
+          "instruction": {
+            "en": "Tap the extra word.",
+            "ru": ""
+          },
+          "sentence": "Mum asked me if that I had bought the bread.",
+          "wrong": "that",
+          "correct": "Mum asked me if I had bought the bread.",
+          "explain": "if и that вместе не ставятся."
+        },
+        {
+          "kind": "mistake",
+          "instruction": {
+            "en": "Tap the extra word.",
+            "ru": ""
+          },
+          "sentence": "She said me that she was busy on Friday.",
+          "wrong": "me",
+          "correct": "She said that she was busy on Friday.",
+          "explain": "**say** — без дополнения (said that…), а **tell** — с ним: She **told me** that…"
+        },
+        {
+          "kind": "mistake",
+          "instruction": {
+            "en": "Tap the extra word.",
+            "ru": ""
+          },
+          "sentence": "We have been lived here since 2015.",
+          "wrong": "been",
+          "correct": "We have lived here since 2015."
+        },
+        {
+          "kind": "mistake",
+          "instruction": {
+            "en": "Tap the extra word.",
+            "ru": ""
+          },
+          "sentence": "I am enjoy decorating the tree with my sister.",
+          "wrong": "am",
+          "correct": "I enjoy decorating the tree with my sister."
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Writing",
+      "title": "Letter to Santa (OGE email)",
+      "icon": "🎅",
+      "goal": "Письмо по рамке: ответы на 3 вопроса, 100–120 слов, критерии ОГЭ",
+      "instruction": {
+        "en": "Santa is your pen friend this time! Reply to his email.",
+        "ru": ""
+      },
+      "timer": 420,
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Santa's email 🎅",
+          "text": "*…We're very busy here in Lapland: the elves are packing presents day and night! By the way, I'd love to know more about New Year in Russia. **How do people in your family prepare for New Year? What present would you like to get and why? What do you usually do on 1 January?***\n\nWrite back to Santa. Answer his **3 questions**. Write **100–120 words**. Remember the rules of email writing."
+        },
+        {
+          "kind": "write",
+          "task": {
+            "en": "Write an email to Santa (100–120 words). Answer all three questions.",
+            "ru": ""
+          },
+          "frame": "Dear Santa,\n\nThanks for your email. It was great to hear from you! …\n\n\n\nI have to go now. Write back soon!\n\nBest wishes,\nTasya",
+          "minWords": 100,
+          "maxWords": 130,
+          "model": [
+            {
+              "en": "Dear Santa,\nThanks for your email. It was great to hear from you! I'm glad the elves are working hard.\nIn my family we start preparing for New Year a week before. We put up the tree, clean the flat and buy presents for everyone. My mum always cooks Olivier salad.\nThis year I'd like to get new headphones because my old ones are broken and I listen to music every day.\nOn 1 January we usually sleep late, then visit my grandparents and eat everything that is left after the party!\nI have to go now. Write back soon!\nBest wishes,\nTasya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Quiz",
+      "title": "Exam Blitz",
+      "icon": "⚡",
+      "goal": "Повторяем всё: словообразование, времена, Passive, Conditionals, лексика, письмо",
+      "instruction": {
+        "en": "The final exam blitz! Answer quickly and carefully.",
+        "ru": ""
+      },
+      "timer": 300,
+      "steps": [
+        {
+          "kind": "gaps",
+          "text": "Thank you for the ___ present!",
+          "word": "WONDER",
+          "answer": "wonderful"
+        },
+        {
+          "kind": "gaps",
+          "text": "We ___ just ___ the tree when the guests arrived.",
+          "word": "DECORATE",
+          "answer": [
+            "had … decorated",
+            "had decorated"
+          ],
+          "hint": "впиши: had … decorated",
+          "explain": "Раньше другого действия в прошлом → Past Perfect.",
+          "full": "We had just decorated the tree when the guests arrived."
+        },
+        {
+          "kind": "choice",
+          "q": "I'm looking forward ___ you on holiday.",
+          "options": [
+            "to seeing",
+            "to see",
+            "seeing"
+          ],
+          "answer": 0,
+          "explain": "look forward to + **-ing**."
+        },
+        {
+          "kind": "choice",
+          "q": "If I ___ a dragon, I would fly to the North Pole.",
+          "options": [
+            "had",
+            "have",
+            "will have"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Choose the correct order.",
+          "options": [
+            "a beautiful old Russian samovar",
+            "an old beautiful Russian samovar",
+            "a Russian beautiful old samovar"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The New Year speech is watch by millions of people.",
+          "wrong": "watch",
+          "correct": "The New Year speech is watched by millions of people.",
+          "explain": "Passive: is + **V3**."
+        },
+        {
+          "kind": "choice",
+          "say": "The museum is closed on the first and second of January, but it opens again on the third at ten a.m.",
+          "q": "When does the museum open again?",
+          "options": [
+            "3 January, 10 am",
+            "1 January, 10 am",
+            "2 January, 3 pm"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which is the correct ending for an email to a friend?",
+          "options": [
+            "Best wishes, Tasya",
+            "Yours faithfully, Tasya Ivanova",
+            "Goodbye forever, T."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Happy New Year 2027! 🎆",
+    "message": {
+      "en": "Dear Tasya,\nseventeen days, seventeen exam challenges — word formation, tricky tenses, listening traps, a mystery, a speech and a whole email to Santa! You did all of this in a very busy December, and that says a lot about you.\nThe OGE will feel much less scary now: you already know the formats and the traps. Take a proper rest over the holidays — you've earned it.\nHappy New Year! I wish you energy, free time for the things you love, and a top score in 2027! ⭐",
+      "ru": ""
+    },
+    "signature": "Your teacher 🎄"
+  }
+}
