@@ -23,11 +23,9 @@ const today = () => todayInTz(cfg.timezone, new Date(now()));
 const starStr = (n) => '⭐'.repeat(n) + '☆'.repeat(Math.max(0, 3 - n));
 
 function dayMeta(n) {
-  const date = addDays(cfg.start, n - 1);
-  let unlockAt = zonedMidnight(date, cfg.timezone);
-  // Досрочное открытие для конкретного ученика: "openEarly": { "1": "2026-12-13" } в config.json
-  const early = meta?.openEarly?.[n];
-  if (early) unlockAt = Math.min(unlockAt, zonedMidnight(early, cfg.timezone));
+  // У ученика может быть свой старт: "start": "2026-12-13" в config.json (окошек столько же)
+  const date = addDays(meta?.start || cfg.start, n - 1);
+  const unlockAt = zonedMidnight(date, cfg.timezone);
   return {
     n, date, unlockAt,
     unlocked: DEBUG || now() >= unlockAt,
@@ -138,7 +136,7 @@ function doorEl(n) {
   el('div', { class: 'inside' }, icon),
   el('div', { class: 'leaf' },
     el('span', { class: 'num' }, n),
-    el('span', { class: 'date' }, m.isFinal ? `${fmtDate(m.date)} · New Year's Eve 🎆` : fmtDate(m.date)),
+    el('span', { class: 'date' }, m.isFinal && m.date.endsWith('-12-31') ? `${fmtDate(m.date)} · New Year's Eve 🎆` : m.isFinal ? `${fmtDate(m.date)} · Final 🎆` : fmtDate(m.date)),
     state === 'locked' ? el('span', { class: 'lock' }, '🔒', el('small', { class: 'cd', dataset: { n } }))
       : state === 'done' ? el('span', { class: 'stars' }, starStr(st.stars || 0))
         : el('span', { class: 'icon' }, icon)));

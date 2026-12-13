@@ -45,9 +45,7 @@
       "name": "Dimasik",
       "theme": "runway",
       "emoji": "🛫",
-      "openEarly": {
-        "1": "2026-12-13"
-      }
+      "start": "2026-12-13"
     }
   ]
 }

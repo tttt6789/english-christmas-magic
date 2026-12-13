@@ -30,6 +30,7 @@ async function main() {
       const inp = el('input', { value: url, readonly: true, onclick: (e) => e.target.select() });
       return el('div', { class: 'lnk' },
         el('div', { class: 'top' }, s.emoji || '🎁', ' ', s.name, el('span', { class: 'prog-badge' }, `заполнено ${ready}/${N}`)),
+        s.start ? el('div', { class: 'muted small' }, `Свой старт: ${fmtDate(s.start)} – ${fmtDate(addDays(s.start, N - 1))}`) : null,
         inp,
         el('div', { class: 'row' },
           el('button', { type: 'button', class: 'btn', onclick: async () => toast((await copyText(url)) ? `Ссылка для ${s.name} скопирована` : 'Не получилось скопировать') }, '📋 Скопировать'),
