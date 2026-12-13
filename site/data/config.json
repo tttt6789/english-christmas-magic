@@ -44,7 +44,10 @@
       "id": "dimas",
       "name": "Dimasik",
       "theme": "runway",
-      "emoji": "🛫"
+      "emoji": "🛫",
+      "openEarly": {
+        "1": "2026-12-13"
+      }
     }
   ]
 }

@@ -24,7 +24,10 @@ const starStr = (n) => '⭐'.repeat(n) + '☆'.repeat(Math.max(0, 3 - n));
 
 function dayMeta(n) {
   const date = addDays(cfg.start, n - 1);
-  const unlockAt = zonedMidnight(date, cfg.timezone);
+  let unlockAt = zonedMidnight(date, cfg.timezone);
+  // Досрочное открытие для конкретного ученика: "openEarly": { "1": "2026-12-13" } в config.json
+  const early = meta?.openEarly?.[n];
+  if (early) unlockAt = Math.min(unlockAt, zonedMidnight(early, cfg.timezone));
   return {
     n, date, unlockAt,
     unlocked: DEBUG || now() >= unlockAt,
