@@ -1,0 +1,2319 @@
+{
+  "id": "dimas-pro",
+  "name": "Dimasik",
+  "translations": false,
+  "greeting": "Ready for take-off, Dimasik?",
+  "days": [
+    {
+      "day": 1,
+      "type": "Airframe",
+      "title": "Know Your Aircraft",
+      "icon": "🛫",
+      "goal": "Airframe structure: fuselage, wing, empennage, nacelle, pylon",
+      "instruction": {
+        "en": "Level 1. Name the parts of the airframe.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "fuselage",
+              "ru": "фюзеляж"
+            },
+            {
+              "en": "empennage",
+              "ru": "хвостовое оперение"
+            },
+            {
+              "en": "vertical stabilizer / fin",
+              "ru": "киль"
+            },
+            {
+              "en": "horizontal stabilizer",
+              "ru": "стабилизатор"
+            },
+            {
+              "en": "nacelle",
+              "ru": "гондола двигателя"
+            },
+            {
+              "en": "pylon",
+              "ru": "пилон"
+            },
+            {
+              "en": "spar",
+              "ru": "лонжерон"
+            },
+            {
+              "en": "rib",
+              "ru": "нервюра"
+            },
+            {
+              "en": "stringer",
+              "ru": "стрингер"
+            },
+            {
+              "en": "winglet",
+              "ru": "законцовка крыла"
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "fuselage",
+              "main body of the aircraft"
+            ],
+            [
+              "empennage",
+              "tail section"
+            ],
+            [
+              "nacelle",
+              "housing around the engine"
+            ],
+            [
+              "pylon",
+              "attaches the engine to the wing"
+            ],
+            [
+              "winglet",
+              "reduces wingtip vortices"
+            ]
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Which part is the main structural member running along the length of the wing?",
+          "options": [
+            "the spar",
+            "the rib",
+            "the skin"
+          ],
+          "answer": 0,
+          "explain": "**Spars** carry the main bending loads; **ribs** give the wing its aerofoil shape."
+        },
+        {
+          "kind": "choice",
+          "q": "Ribs in a wing mainly…",
+          "options": [
+            "give the wing its aerofoil shape",
+            "store hydraulic fluid",
+            "reduce engine noise"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Stringers are…",
+          "options": [
+            "longitudinal members that stiffen the skin",
+            "cables for the flight controls",
+            "parts of the landing gear"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "What do winglets reduce?",
+          "options": [
+            "induced drag",
+            "parasite drag only",
+            "engine thrust"
+          ],
+          "answer": 0,
+          "explain": "Winglets weaken wingtip vortices, which reduces **induced drag** and fuel burn."
+        },
+        {
+          "kind": "choice",
+          "q": "The fin and rudder are part of the…",
+          "options": [
+            "empennage",
+            "nacelle",
+            "wing box"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A “wet wing” means that…",
+          "options": [
+            "the wing structure itself is used as a fuel tank",
+            "the wing has been de-iced",
+            "the wing is leaking hydraulic fluid"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "The engine hangs under the wing on a ___.",
+          "answer": "pylon",
+          "explain": "Also called a **strut** on Boeing aircraft."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "type": "Flight Controls",
+      "title": "Roll, Pitch and Yaw",
+      "icon": "🕹️",
+      "goal": "Primary and secondary flight controls",
+      "instruction": {
+        "en": "Level 2. Which surface does what?",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "aileron",
+              "ru": "элерон"
+            },
+            {
+              "en": "elevator",
+              "ru": "руль высоты"
+            },
+            {
+              "en": "rudder",
+              "ru": "руль направления"
+            },
+            {
+              "en": "flap",
+              "ru": "закрылок"
+            },
+            {
+              "en": "slat",
+              "ru": "предкрылок"
+            },
+            {
+              "en": "spoiler",
+              "ru": "интерцептор"
+            },
+            {
+              "en": "trim tab",
+              "ru": "триммер"
+            },
+            {
+              "en": "longitudinal axis",
+              "ru": "продольная ось"
+            }
+          ]
+        },
+        {
+          "kind": "match",
+          "pairs": [
+            [
+              "ailerons",
+              "roll"
+            ],
+            [
+              "elevator",
+              "pitch"
+            ],
+            [
+              "rudder",
+              "yaw"
+            ],
+            [
+              "slats",
+              "leading-edge high-lift devices"
+            ],
+            [
+              "ground spoilers",
+              "dump lift after touchdown"
+            ]
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Roll happens around the…",
+          "options": [
+            "longitudinal axis",
+            "lateral axis",
+            "vertical axis"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Pitch happens around the…",
+          "options": [
+            "lateral axis",
+            "longitudinal axis",
+            "vertical axis"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which statement about flaps is correct?",
+          "options": [
+            "They increase lift and drag, allowing slower approach speeds.",
+            "They only increase thrust.",
+            "They are used only at cruise."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Flight spoilers deployed in the air can…",
+          "options": [
+            "help roll the aircraft and act as speed brakes",
+            "increase lift for take-off",
+            "steer the nose wheel"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "What is the main purpose of trim?",
+          "options": [
+            "to remove the control forces the pilot has to hold",
+            "to lower the landing gear",
+            "to start the engines"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Many airliners trim in pitch by moving the whole…",
+          "options": [
+            "horizontal stabilizer",
+            "rudder",
+            "aileron"
+          ],
+          "answer": 0,
+          "explain": "A **trimmable horizontal stabilizer (THS)** is used on most modern airliners."
+        },
+        {
+          "kind": "gaps",
+          "text": "To yaw the nose to the left, the pilot presses the left ___ pedal.",
+          "answer": "rudder"
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The ailerons controls the aircraft in roll.",
+          "wrong": "controls",
+          "correct": "The ailerons control the aircraft in roll.",
+          "explain": "Plural subject → **control**."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "type": "Engines",
+      "title": "Inside a Turbofan",
+      "icon": "🌀",
+      "goal": "Turbofan architecture: fan, compressor, combustor, turbine, spools",
+      "instruction": {
+        "en": "Level 3. Follow the air through the engine.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "fan",
+              "ru": "вентилятор"
+            },
+            {
+              "en": "compressor",
+              "ru": "компрессор"
+            },
+            {
+              "en": "combustion chamber / combustor",
+              "ru": "камера сгорания"
+            },
+            {
+              "en": "turbine",
+              "ru": "турбина"
+            },
+            {
+              "en": "spool / shaft",
+              "ru": "вал (ротор)"
+            },
+            {
+              "en": "bypass air",
+              "ru": "воздух внешнего контура"
+            },
+            {
+              "en": "core",
+              "ru": "внутренний контур (газогенератор)"
+            },
+            {
+              "en": "exhaust nozzle",
+              "ru": "реактивное сопло"
+            }
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "Air passes through the fan, the compressor, the combustor and the turbine.",
+          "explain": "Intake → **compress** → **burn** → **expand** → exhaust (“suck, squeeze, bang, blow”)."
+        },
+        {
+          "kind": "choice",
+          "q": "In a high-bypass turbofan, most of the thrust at take-off comes from…",
+          "options": [
+            "the fan (bypass air)",
+            "the core exhaust",
+            "the APU"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The high-pressure turbine drives the…",
+          "options": [
+            "high-pressure compressor",
+            "fan",
+            "landing gear"
+          ],
+          "answer": 0,
+          "explain": "HPT → HPC on the **N2** (high-pressure) spool."
+        },
+        {
+          "kind": "choice",
+          "q": "The low-pressure turbine drives the…",
+          "options": [
+            "fan and low-pressure compressor",
+            "high-pressure compressor",
+            "fuel pumps only"
+          ],
+          "answer": 0,
+          "explain": "LPT → fan + LPC on the **N1** (low-pressure) spool."
+        },
+        {
+          "kind": "choice",
+          "q": "“Bypass ratio” is the ratio of…",
+          "options": [
+            "air that goes around the core to air that goes through the core",
+            "fuel to air in the combustor",
+            "N1 to N2 speed"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Modern engines like the CFM LEAP or the PW1000G have a bypass ratio of roughly…",
+          "options": [
+            "10–12 : 1",
+            "1 : 1",
+            "50 : 1"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Where is fuel added and burned?",
+          "options": [
+            "in the combustion chamber",
+            "in the fan",
+            "in the exhaust nozzle"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which section is the hottest part of the engine that rotates?",
+          "options": [
+            "the high-pressure turbine",
+            "the fan",
+            "the low-pressure compressor"
+          ],
+          "answer": 0,
+          "explain": "HPT blades sit right behind the combustor and need internal cooling."
+        },
+        {
+          "kind": "gaps",
+          "text": "A turbofan with two shafts is called a twin-___ engine.",
+          "answer": "spool",
+          "explain": "Rolls-Royce Trent engines are **three-spool**."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "type": "Engine Instruments",
+      "title": "Read the Gauges",
+      "icon": "📟",
+      "goal": "Engine parameters: N1, N2, EGT, fuel flow, oil, vibration, EPR",
+      "instruction": {
+        "en": "Level 4. What is the engine display telling you?",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "EGT — exhaust gas temperature",
+              "ru": "температура выходящих газов"
+            },
+            {
+              "en": "fuel flow (FF)",
+              "ru": "расход топлива"
+            },
+            {
+              "en": "oil pressure",
+              "ru": "давление масла"
+            },
+            {
+              "en": "vibration",
+              "ru": "вибрация"
+            },
+            {
+              "en": "EPR — engine pressure ratio",
+              "ru": "степень повышения давления"
+            },
+            {
+              "en": "exceedance",
+              "ru": "превышение ограничения"
+            },
+            {
+              "en": "idle",
+              "ru": "малый газ"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "N1 shows…",
+          "options": [
+            "the speed of the low-pressure spool in %",
+            "the temperature of the oil",
+            "the fuel quantity"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which parameter is the most critical temperature limit during engine start?",
+          "options": [
+            "EGT",
+            "oil temperature",
+            "cabin temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Some engines (e.g. older Pratt & Whitney and Rolls-Royce) use ___ as the main thrust-setting parameter instead of N1.",
+          "options": [
+            "EPR",
+            "EGT",
+            "fuel flow"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Fuel flow is usually shown in…",
+          "options": [
+            "kg/h or lb/h",
+            "% RPM",
+            "°C"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Oil pressure drops to zero but oil quantity and temperature are normal. The most likely cause is…",
+          "options": [
+            "an indication (sensor) problem",
+            "an engine fire",
+            "a bird strike"
+          ],
+          "answer": 0,
+          "explain": "Cross-check! A real loss of oil pressure usually shows other symptoms too."
+        },
+        {
+          "kind": "choice",
+          "q": "High vibration + rising EGT + loud bang. You should suspect…",
+          "options": [
+            "engine damage (e.g. compressor stall or bird strike)",
+            "a normal climb",
+            "a faulty clock"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "What does “EGT margin” mean?",
+          "options": [
+            "how far the EGT is below its limit at take-off power",
+            "the time between oil changes",
+            "the difference between N1 and N2"
+          ],
+          "answer": 0,
+          "explain": "EGT margin shrinks as engines wear — a key trend for maintenance."
+        },
+        {
+          "kind": "gaps",
+          "text": "An EGT ___ must be reported and recorded in the tech log.",
+          "answer": [
+            "exceedance",
+            "overtemp",
+            "overtemperature",
+            "over-temperature"
+          ],
+          "hint": "going above the limit"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "type": "Engine Start",
+      "title": "Start Sequence",
+      "icon": "🔑",
+      "goal": "APU, bleed air, start sequence, hot / hung / wet start",
+      "instruction": {
+        "en": "Level 5. Start the engines — carefully!",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "APU — auxiliary power unit",
+              "ru": "ВСУ"
+            },
+            {
+              "en": "bleed air",
+              "ru": "отбираемый воздух"
+            },
+            {
+              "en": "starter",
+              "ru": "стартер"
+            },
+            {
+              "en": "igniter",
+              "ru": "свеча зажигания"
+            },
+            {
+              "en": "light-off",
+              "ru": "воспламенение"
+            },
+            {
+              "en": "hot start",
+              "ru": "горячий запуск"
+            },
+            {
+              "en": "hung start",
+              "ru": "зависание запуска"
+            },
+            {
+              "en": "wet start",
+              "ru": "холодный (мокрый) запуск без воспламенения"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "On the ground, the APU usually provides…",
+          "options": [
+            "bleed air and electrical power",
+            "thrust for taxi",
+            "hydraulic fluid"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "What turns the engine during a normal start?",
+          "options": [
+            "an air (pneumatic) starter driven by bleed air",
+            "the wind",
+            "the fuel pumps"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "On many jets, fuel is introduced at about…",
+          "options": [
+            "20–25 % N2",
+            "90 % N1",
+            "0 % N2"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "EGT rises very fast and is about to exceed the limit. This is a…",
+          "options": [
+            "hot start",
+            "hung start",
+            "wet start"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "N2 stops increasing and stays below idle. This is a…",
+          "options": [
+            "hung start",
+            "hot start",
+            "normal start"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Fuel flows but there is no light-off. This is a…",
+          "options": [
+            "wet start",
+            "hot start",
+            "hung start"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "In all these cases the standard action is to…",
+          "options": [
+            "abort the start",
+            "add more fuel",
+            "taxi to the runway"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "The captain aborted the start because of a hot start."
+        },
+        {
+          "kind": "gaps",
+          "text": "If the APU is inoperative, the engines can be started with a ground air ___ (cart).",
+          "answer": [
+            "start",
+            "starter",
+            "supply",
+            "unit"
+          ],
+          "hint": "ground ___ cart / unit"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "type": "Engine Malfunctions",
+      "title": "Bang, Smoke, Silence",
+      "icon": "💥",
+      "goal": "Compressor stall, surge, flameout, FOD, engine fire, shutdown",
+      "instruction": {
+        "en": "Level 6. Diagnose the engine problem.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "compressor stall",
+              "ru": "срыв в компрессоре"
+            },
+            {
+              "en": "surge",
+              "ru": "помпаж"
+            },
+            {
+              "en": "flameout",
+              "ru": "погасание (срыв пламени)"
+            },
+            {
+              "en": "FOD — foreign object damage",
+              "ru": "повреждение посторонним предметом"
+            },
+            {
+              "en": "fire handle",
+              "ru": "рукоятка пожаротушения"
+            },
+            {
+              "en": "fire bottle / extinguisher",
+              "ru": "огнетушитель"
+            },
+            {
+              "en": "relight",
+              "ru": "повторный запуск в полёте"
+            },
+            {
+              "en": "windmilling",
+              "ru": "авторотация"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Loud bangs, flames from the exhaust, fluctuating N1 and EGT. Most likely?",
+          "options": [
+            "compressor surge",
+            "flameout",
+            "fuel imbalance"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Heavy rain or ice ingestion can cause…",
+          "options": [
+            "a flameout",
+            "a hung start",
+            "a tyre burst"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A bird strike damages the fan blades. This is a type of…",
+          "options": [
+            "FOD",
+            "EGT margin",
+            "trim"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "During a flameout at altitude, the engine keeps turning because of the airflow. This is called…",
+          "options": [
+            "windmilling",
+            "spooling up",
+            "taxiing"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Engine fire warning. In most procedures, which comes first?",
+          "options": [
+            "thrust lever to idle and fuel cut-off, then pull the fire handle",
+            "open the passenger doors",
+            "lower the landing gear"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "After discharging the first fire bottle, the fire warning is still on after 30 seconds. Typically you…",
+          "options": [
+            "discharge the second bottle",
+            "restart the engine",
+            "do nothing"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A twin-engine aircraft certified to fly far from diversion airports operates under…",
+          "options": [
+            "ETOPS",
+            "CAVOK",
+            "QNH"
+          ],
+          "answer": 0,
+          "explain": "**ETOPS** — Extended-range Twin-engine Operational Performance Standards."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The engine was shut down because it has caught fire.",
+          "wrong": "has",
+          "correct": "The engine was shut down because it had caught fire.",
+          "explain": "The fire happened **before** the shutdown → Past Perfect."
+        },
+        {
+          "kind": "gaps",
+          "text": "After a flameout, the crew may try to ___ the engine.",
+          "answer": "relight"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "type": "Landing Gear",
+      "title": "Three Greens",
+      "icon": "🛞",
+      "goal": "Landing gear, brakes, anti-skid, autobrake, tyres",
+      "instruction": {
+        "en": "Level 7. Gear down, three greens?",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "main landing gear",
+              "ru": "основные опоры шасси"
+            },
+            {
+              "en": "nose gear",
+              "ru": "передняя опора"
+            },
+            {
+              "en": "oleo strut",
+              "ru": "амортстойка"
+            },
+            {
+              "en": "downlock",
+              "ru": "замок выпущенного положения"
+            },
+            {
+              "en": "uplock",
+              "ru": "замок убранного положения"
+            },
+            {
+              "en": "anti-skid",
+              "ru": "противоюзовая система"
+            },
+            {
+              "en": "autobrake",
+              "ru": "автоторможение"
+            },
+            {
+              "en": "wheel well",
+              "ru": "ниша шасси"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "“Three greens” means…",
+          "options": [
+            "all three gear legs are down and locked",
+            "three engines are running",
+            "the cabin is ready"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "An oleo strut absorbs shocks using…",
+          "options": [
+            "oil and compressed nitrogen",
+            "springs only",
+            "water"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Anti-skid…",
+          "options": [
+            "prevents the wheels from locking during braking",
+            "steers the nose wheel",
+            "retracts the gear"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Aircraft tyres are usually inflated with…",
+          "options": [
+            "nitrogen",
+            "oxygen",
+            "helium"
+          ],
+          "answer": 0,
+          "explain": "Nitrogen is inert and doesn't support fire; its pressure changes less with temperature."
+        },
+        {
+          "kind": "choice",
+          "q": "The gear will not extend with the normal system. What do you use?",
+          "options": [
+            "the alternate / gravity extension",
+            "the thrust reversers",
+            "the APU"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which braking material is used on most modern airliners?",
+          "options": [
+            "carbon",
+            "wood",
+            "rubber"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Most airliners steer on the ground with…",
+          "options": [
+            "nose wheel steering (tiller)",
+            "the ailerons",
+            "differential spoilers"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "After a rejected take-off at high speed, the brakes may be very hot. Firefighters watch for…",
+          "options": [
+            "fusible plugs releasing tyre pressure",
+            "oil in the cabin",
+            "smoke from the APU"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "The gear lever is up, but one red light stays on: the left main gear is not ___ up.",
+          "answer": [
+            "locked",
+            "locked up"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "type": "Hydraulics & Pneumatics",
+      "title": "Under Pressure",
+      "icon": "💧",
+      "goal": "Hydraulic systems, PTU, RAT, bleed air uses, pressurisation",
+      "instruction": {
+        "en": "Level 8. Power for the controls.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "hydraulic reservoir",
+              "ru": "гидробак"
+            },
+            {
+              "en": "engine-driven pump (EDP)",
+              "ru": "насос с приводом от двигателя"
+            },
+            {
+              "en": "PTU — power transfer unit",
+              "ru": "блок передачи мощности"
+            },
+            {
+              "en": "RAT — ram air turbine",
+              "ru": "турбина набегающего потока"
+            },
+            {
+              "en": "pressurisation",
+              "ru": "наддув (герметизация)"
+            },
+            {
+              "en": "pack",
+              "ru": "установка кондиционирования"
+            },
+            {
+              "en": "outflow valve",
+              "ru": "выпускной клапан"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Hydraulic power typically moves…",
+          "options": [
+            "flight controls, landing gear and brakes",
+            "the passenger seats",
+            "the fuel gauges"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The PTU on many airliners…",
+          "options": [
+            "transfers hydraulic power between systems without mixing the fluid",
+            "pumps fuel",
+            "provides cabin air"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "When it deploys automatically, the RAT provides…",
+          "options": [
+            "emergency electrical and/or hydraulic power",
+            "extra thrust",
+            "cabin oxygen"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Bleed air is NOT normally used for…",
+          "options": [
+            "moving the ailerons directly",
+            "cabin pressurisation",
+            "wing anti-ice"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which aircraft uses mostly electrical power instead of bleed air for the cabin?",
+          "options": [
+            "Boeing 787",
+            "Boeing 737",
+            "Airbus A320"
+          ],
+          "answer": 0,
+          "explain": "The 787 is a “more electric” aircraft with no traditional bleed system for the cabin."
+        },
+        {
+          "kind": "choice",
+          "q": "The cabin altitude is controlled mainly by the…",
+          "options": [
+            "outflow valve",
+            "rudder",
+            "fuel pump"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The packs…",
+          "options": [
+            "condition (cool and regulate) the air for the cabin",
+            "store luggage",
+            "pump hydraulic fluid"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The hydraulic fluid quantity are low in system B.",
+          "wrong": "are",
+          "correct": "The hydraulic fluid quantity is low in system B."
+        },
+        {
+          "kind": "gaps",
+          "text": "Cabin altitude is rising quickly: the aircraft is losing ___.",
+          "answer": [
+            "pressurisation",
+            "pressurization",
+            "pressure",
+            "cabin pressure"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "type": "Electrical",
+      "title": "AC, DC and the Bus",
+      "icon": "⚡",
+      "goal": "Generators, IDG, TRU, batteries, buses, load shedding",
+      "instruction": {
+        "en": "Level 9. Keep the lights on.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "IDG — integrated drive generator",
+              "ru": "интегрированный привод-генератор"
+            },
+            {
+              "en": "TRU — transformer rectifier unit",
+              "ru": "выпрямительное устройство"
+            },
+            {
+              "en": "bus / busbar",
+              "ru": "шина"
+            },
+            {
+              "en": "inverter",
+              "ru": "инвертор (преобразователь)"
+            },
+            {
+              "en": "load shedding",
+              "ru": "отключение потребителей"
+            },
+            {
+              "en": "ground power unit (GPU)",
+              "ru": "аэродромный источник питания"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Most airliners' main AC system is…",
+          "options": [
+            "115 V, 400 Hz",
+            "220 V, 50 Hz",
+            "12 V DC"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A TRU converts…",
+          "options": [
+            "AC to DC (28 V)",
+            "DC to AC",
+            "fuel to electricity"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "An inverter converts…",
+          "options": [
+            "DC to AC",
+            "AC to DC",
+            "air to hydraulic power"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The IDG keeps the generator frequency constant even when…",
+          "options": [
+            "engine speed changes",
+            "the aircraft is parked",
+            "the battery is flat"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "If one engine generator fails in flight, power often comes from…",
+          "options": [
+            "the APU generator or the other engine's generator",
+            "the GPU",
+            "the RAT only"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“Load shedding” means…",
+          "options": [
+            "automatically switching off non-essential consumers (e.g. galleys)",
+            "dumping fuel",
+            "reducing thrust"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "On the stand, without the APU or engines running, power usually comes from the…",
+          "options": [
+            "GPU",
+            "RAT",
+            "IDG"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“Disconnect the IDG” — once disconnected in flight, it…",
+          "options": [
+            "usually cannot be reconnected until maintenance on the ground",
+            "reconnects automatically",
+            "restarts the engine"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "Essential instruments stay powered by the ___ if all generators fail.",
+          "answer": [
+            "battery",
+            "batteries",
+            "RAT",
+            "standby battery"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "type": "Fuel System",
+      "title": "Fuel on Board",
+      "icon": "⛽",
+      "goal": "Tanks, pumps, crossfeed, jettison, imbalance, weights",
+      "instruction": {
+        "en": "Level 10. Manage the fuel.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "centre tank",
+              "ru": "центральный бак"
+            },
+            {
+              "en": "boost pump",
+              "ru": "подкачивающий насос"
+            },
+            {
+              "en": "crossfeed",
+              "ru": "кольцевание (перекрёстная подача)"
+            },
+            {
+              "en": "fuel jettison / dump",
+              "ru": "аварийный слив топлива"
+            },
+            {
+              "en": "fuel imbalance",
+              "ru": "дисбаланс топлива"
+            },
+            {
+              "en": "MTOW",
+              "ru": "максимальная взлётная масса"
+            },
+            {
+              "en": "MLW",
+              "ru": "максимальная посадочная масса"
+            },
+            {
+              "en": "fuel leak",
+              "ru": "утечка топлива"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Crossfeed allows…",
+          "options": [
+            "one side's tank to feed the opposite engine",
+            "fuel to be dumped overboard",
+            "the APU to start"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Why do you open the crossfeed with a fuel imbalance?",
+          "options": [
+            "to use fuel from the heavier side and balance the wings",
+            "to increase thrust",
+            "to cool the engines"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Unexplained imbalance + fuel used doesn't match fuel remaining. You should suspect…",
+          "options": [
+            "a fuel leak",
+            "a normal climb",
+            "a strong headwind"
+          ],
+          "answer": 0,
+          "explain": "Before crossfeeding, rule out a **leak** — otherwise you could pump fuel overboard."
+        },
+        {
+          "kind": "choice",
+          "q": "An aircraft must return soon after take-off but it is above MLW. Options include…",
+          "options": [
+            "jettisoning fuel or an overweight landing",
+            "landing without flaps",
+            "climbing higher"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which aircraft typically has NO fuel jettison system?",
+          "options": [
+            "Airbus A320 / Boeing 737",
+            "Boeing 777",
+            "Airbus A350"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Boost pumps in the tanks…",
+          "options": [
+            "supply fuel under pressure to the engines",
+            "measure fuel temperature",
+            "fill the tanks on the ground"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which is true?",
+          "options": [
+            "MTOW is higher than MLW.",
+            "MLW is higher than MTOW.",
+            "They are always equal."
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "The centre tank is usually used ___ the wing tanks.",
+          "answer": [
+            "before",
+            "first, before"
+          ],
+          "hint": "first or later?",
+          "explain": "Wing fuel helps relieve wing bending loads, so the centre tank is normally used **first**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "We have less fuel then planned.",
+          "wrong": "then",
+          "correct": "We have less fuel than planned.",
+          "explain": "Comparison → **than**."
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "type": "Avionics",
+      "title": "Glass Cockpit",
+      "icon": "🖥️",
+      "goal": "PFD, ND, FMS, autopilot, ILS, TCAS, EGPWS",
+      "instruction": {
+        "en": "Level 11. Read the glass cockpit.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "PFD — primary flight display",
+              "ru": "основной пилотажный дисплей"
+            },
+            {
+              "en": "ND — navigation display",
+              "ru": "навигационный дисплей"
+            },
+            {
+              "en": "FMS / FMC",
+              "ru": "система управления полётом"
+            },
+            {
+              "en": "localizer",
+              "ru": "курсовой радиомаяк"
+            },
+            {
+              "en": "glideslope",
+              "ru": "глиссадный радиомаяк"
+            },
+            {
+              "en": "TCAS",
+              "ru": "система предупреждения столкновений"
+            },
+            {
+              "en": "EGPWS",
+              "ru": "система раннего предупреждения о близости земли"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "On an ILS, the localizer gives…",
+          "options": [
+            "lateral guidance",
+            "vertical guidance",
+            "distance only"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The glideslope gives…",
+          "options": [
+            "vertical guidance",
+            "lateral guidance",
+            "wind information"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "TCAS says “Climb, climb!” but ATC tells you to descend. You…",
+          "options": [
+            "follow the TCAS RA",
+            "follow ATC",
+            "do nothing"
+          ],
+          "answer": 0,
+          "explain": "A TCAS **Resolution Advisory** has priority; then report “TCAS RA” to ATC."
+        },
+        {
+          "kind": "choice",
+          "q": "“Traffic, traffic” is a…",
+          "options": [
+            "Traffic Advisory (TA)",
+            "Resolution Advisory (RA)",
+            "stall warning"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“Terrain, terrain — pull up!” comes from the…",
+          "options": [
+            "EGPWS",
+            "TCAS",
+            "FMS"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The flight plan route and performance data are entered into the…",
+          "options": [
+            "FMS (MCDU)",
+            "PFD",
+            "transponder"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which display shows attitude, airspeed and altitude?",
+          "options": [
+            "PFD",
+            "ND",
+            "EICAS"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Engine and system alerts on a Boeing are shown on EICAS; on an Airbus on…",
+          "options": [
+            "ECAM",
+            "ATIS",
+            "TCAS"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "The autopilot disconnected, so the captain flew the approach ___.",
+          "answer": [
+            "manually",
+            "by hand",
+            "hand-flown"
+          ],
+          "hint": "not automatically"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "type": "Aerodynamics",
+      "title": "Lift, Drag & V-Speeds",
+      "icon": "📐",
+      "goal": "Angle of attack, stall, drag types, V1/VR/V2/Vref, Mach",
+      "instruction": {
+        "en": "Level 12. A bit of theory — the hard way.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "angle of attack (AoA)",
+              "ru": "угол атаки"
+            },
+            {
+              "en": "chord line",
+              "ru": "хорда"
+            },
+            {
+              "en": "relative airflow",
+              "ru": "набегающий поток"
+            },
+            {
+              "en": "induced drag",
+              "ru": "индуктивное сопротивление"
+            },
+            {
+              "en": "parasite drag",
+              "ru": "паразитное сопротивление"
+            },
+            {
+              "en": "critical Mach number",
+              "ru": "критическое число Маха"
+            },
+            {
+              "en": "stall",
+              "ru": "сваливание"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Angle of attack is the angle between the…",
+          "options": [
+            "chord line and the relative airflow",
+            "wing and the fuselage",
+            "horizon and the nose"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A wing stalls when…",
+          "options": [
+            "the critical angle of attack is exceeded — at any speed",
+            "the speed is below 100 kt",
+            "the engines fail"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Induced drag is highest…",
+          "options": [
+            "at low speed / high angle of attack",
+            "at high speed",
+            "on the ground"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "V1 is…",
+          "options": [
+            "the maximum speed at which the take-off can be rejected",
+            "the rotation speed",
+            "the landing speed"
+          ],
+          "answer": 0,
+          "explain": "After V1 you **continue** the take-off, even with an engine failure."
+        },
+        {
+          "kind": "choice",
+          "q": "VR is…",
+          "options": [
+            "rotation speed",
+            "reference landing speed",
+            "maximum flap speed"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "V2 is…",
+          "options": [
+            "take-off safety speed (with one engine inoperative)",
+            "the speed of sound",
+            "taxi speed"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Vref is…",
+          "options": [
+            "the reference landing speed",
+            "the cruise speed",
+            "the stall speed in cruise"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Above the critical Mach number…",
+          "options": [
+            "local airflow over the wing becomes supersonic",
+            "the engines stop",
+            "lift doubles"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "order",
+          "answer": "If you exceed the critical angle of attack, the wing will stall."
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "type": "Maintenance English",
+      "title": "AOG at Midnight",
+      "icon": "🔧",
+      "goal": "MEL, AMM, deferred defects, borescope, checks, airworthiness",
+      "instruction": {
+        "en": "Level 13. The aircraft has a defect — can it fly?",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "MEL — minimum equipment list",
+              "ru": "перечень минимального оборудования"
+            },
+            {
+              "en": "AMM — aircraft maintenance manual",
+              "ru": "руководство по ТО"
+            },
+            {
+              "en": "deferred defect",
+              "ru": "отложенный дефект"
+            },
+            {
+              "en": "AOG — aircraft on ground",
+              "ru": "самолёт простаивает (срочно нужна запчасть)"
+            },
+            {
+              "en": "borescope inspection",
+              "ru": "бороскопический осмотр"
+            },
+            {
+              "en": "airworthy",
+              "ru": "лётнопригодный"
+            },
+            {
+              "en": "CRS — certificate of release to service",
+              "ru": "свидетельство о допуске к эксплуатации"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "The MEL tells you…",
+          "options": [
+            "which equipment may be inoperative for dispatch, and under which conditions",
+            "the menu for the crew",
+            "the cabin crew roster"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "An aircraft waiting for an urgent spare part and unable to fly is…",
+          "options": [
+            "AOG",
+            "MEL",
+            "ETOPS"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "To look inside the engine without taking it apart, engineers do a…",
+          "options": [
+            "borescope inspection",
+            "walkaround",
+            "weight and balance"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A defect is deferred under the MEL. It must be…",
+          "options": [
+            "fixed within the time limit stated (category A, B, C, D)",
+            "ignored forever",
+            "fixed before the next flight in all cases"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which check is the heaviest?",
+          "options": [
+            "C-check (or D-check / heavy maintenance)",
+            "daily check",
+            "A-check"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "After the work is done, the engineer signs the…",
+          "options": [
+            "CRS (certificate of release to service)",
+            "boarding pass",
+            "load sheet"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The aircraft can't be released because it isn't airworthiness.",
+          "wrong": "airworthiness",
+          "correct": "The aircraft can't be released because it isn't airworthy.",
+          "explain": "Adjective after **be** → **airworthy**."
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The fan blade was inspect and no cracks were found.",
+          "wrong": "inspect",
+          "correct": "The fan blade was inspected and no cracks were found."
+        },
+        {
+          "kind": "gaps",
+          "text": "Torque the bolts ___ the values in the AMM.",
+          "answer": [
+            "to",
+            "according to",
+            "in accordance with",
+            "as per"
+          ],
+          "hint": "torque X ___ the value"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "type": "Weather Hazards",
+      "title": "Shear, Ice and Bumps",
+      "icon": "⛈️",
+      "goal": "Wind shear, microburst, CAT, icing, SIGMET",
+      "instruction": {
+        "en": "Level 14. Hazardous weather.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "wind shear",
+              "ru": "сдвиг ветра"
+            },
+            {
+              "en": "microburst",
+              "ru": "микропорыв"
+            },
+            {
+              "en": "clear air turbulence (CAT)",
+              "ru": "турбулентность ясного неба"
+            },
+            {
+              "en": "icing conditions",
+              "ru": "условия обледенения"
+            },
+            {
+              "en": "SIGMET",
+              "ru": "сообщение об опасных явлениях погоды"
+            },
+            {
+              "en": "go-around",
+              "ru": "уход на второй круг"
+            },
+            {
+              "en": "escape manoeuvre",
+              "ru": "манёвр выхода"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "A microburst on final first gives you…",
+          "options": [
+            "a headwind (airspeed increase), then a strong downdraft and tailwind",
+            "only a crosswind",
+            "better performance all the way"
+          ],
+          "answer": 0,
+          "explain": "The first gain in airspeed is a trap — then the airspeed drops sharply."
+        },
+        {
+          "kind": "choice",
+          "q": "“Wind shear ahead” on take-off roll before V1. Typically you…",
+          "options": [
+            "reject the take-off",
+            "continue at idle",
+            "retract the flaps"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Clear air turbulence is dangerous because…",
+          "options": [
+            "it is invisible on weather radar",
+            "it only happens on the ground",
+            "it causes icing"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Icing conditions for engine anti-ice usually include…",
+          "options": [
+            "visible moisture and temperature around +10 °C or below",
+            "any temperature above +30 °C",
+            "clear skies only"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A SIGMET warns about…",
+          "options": [
+            "significant weather hazards en route (severe icing, severe turbulence, volcanic ash…)",
+            "runway changes",
+            "taxi routes"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Volcanic ash is a danger to engines because…",
+          "options": [
+            "it can melt in the hot section and cause flameout",
+            "it makes the fuel freeze",
+            "it blocks the radio"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "The crew performed a ___ because of wind shear on short final.",
+          "answer": [
+            "go-around",
+            "go around",
+            "missed approach"
+          ]
+        },
+        {
+          "kind": "order",
+          "answer": "We experienced moderate turbulence for about ten minutes."
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "type": "Emergencies",
+      "title": "Depressurisation!",
+      "icon": "😷",
+      "goal": "Rapid decompression, emergency descent, QRH, evacuation, ditching",
+      "instruction": {
+        "en": "Level 15. Memory items and checklists.",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "rapid decompression",
+              "ru": "быстрая разгерметизация"
+            },
+            {
+              "en": "emergency descent",
+              "ru": "экстренное снижение"
+            },
+            {
+              "en": "oxygen mask",
+              "ru": "кислородная маска"
+            },
+            {
+              "en": "QRH — quick reference handbook",
+              "ru": "краткое руководство по действиям"
+            },
+            {
+              "en": "memory items",
+              "ru": "действия по памяти"
+            },
+            {
+              "en": "evacuation",
+              "ru": "эвакуация"
+            },
+            {
+              "en": "ditching",
+              "ru": "приводнение"
+            },
+            {
+              "en": "slide",
+              "ru": "надувной трап"
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "After a rapid decompression at FL380, the very first action for the pilots is…",
+          "options": [
+            "oxygen masks on, establish communication",
+            "call the cabin crew",
+            "start the APU"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The aim of an emergency descent is to reach about…",
+          "options": [
+            "10,000 ft or the minimum safe altitude",
+            "FL250",
+            "ground level"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Passenger oxygen masks drop automatically when the cabin altitude reaches about…",
+          "options": [
+            "14,000 ft",
+            "4,000 ft",
+            "40,000 ft"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Memory items are…",
+          "options": [
+            "actions done from memory before opening the checklist",
+            "the crew's lunch order",
+            "items in the overhead bins"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Landing on water in a controlled way is called…",
+          "options": [
+            "ditching",
+            "parking",
+            "go-around"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "In an evacuation, passengers should…",
+          "options": [
+            "leave everything behind and jump onto the slide",
+            "take their hand luggage",
+            "wait for the engines to stop completely before unfastening seat belts"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“Cabin crew, at stations!” means…",
+          "options": [
+            "the cabin crew should go to their positions — possible evacuation",
+            "start the meal service",
+            "boarding is complete"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "mistake",
+          "sentence": "The crew put on there oxygen masks immediately.",
+          "wrong": "there",
+          "correct": "The crew put on their oxygen masks immediately."
+        },
+        {
+          "kind": "gaps",
+          "text": "Without oxygen, the time of useful ___ at FL400 is only about 15–20 seconds.",
+          "answer": "consciousness",
+          "explain": "**Time of useful consciousness (TUC)**."
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "type": "Listening",
+      "title": "Complex Clearance",
+      "icon": "🎧",
+      "goal": "Listening: a long ATC clearance with numbers and constraints",
+      "instruction": {
+        "en": "Level 16. Copy the clearance — no second chance!",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "info",
+          "title": "Key terms — tap to see the translation",
+          "words": [
+            {
+              "en": "SID — standard instrument departure",
+              "ru": "стандартный маршрут вылета"
+            },
+            {
+              "en": "initial climb",
+              "ru": "первоначальный набор"
+            },
+            {
+              "en": "squawk",
+              "ru": "код ответчика"
+            },
+            {
+              "en": "expect",
+              "ru": "ожидайте"
+            },
+            {
+              "en": "cross ... at or above",
+              "ru": "пройти ... на высоте не ниже"
+            }
+          ]
+        },
+        {
+          "kind": "listen",
+          "audio": [
+            {
+              "en": "SantaAir two five one two, cleared to Rovaniemi via the Lima Uniform two Bravo departure."
+            },
+            {
+              "en": "Climb initially to fife tousand feet, expect flight level tree four zero ten minutes after departure."
+            },
+            {
+              "en": "Cross Golf Echo at or above tree tousand feet."
+            },
+            {
+              "en": "Squawk six two one fife, departure frequency one two fife decimal two seven fife."
+            }
+          ],
+          "questions": [
+            {
+              "q": "What is the destination?",
+              "options": [
+                "Rovaniemi",
+                "Riga",
+                "Rome"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is the initial climb?",
+              "options": [
+                "5,000 ft",
+                "3,000 ft",
+                "FL340"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "When can you expect FL340?",
+              "options": [
+                "10 minutes after departure",
+                "immediately",
+                "at Golf Echo"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is the constraint at Golf Echo?",
+              "options": [
+                "at or above 3,000 ft",
+                "at or below 3,000 ft",
+                "exactly 5,000 ft"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is the squawk?",
+              "options": [
+                "6215",
+                "6251",
+                "2615"
+              ],
+              "answer": 0
+            },
+            {
+              "q": "What is the departure frequency?",
+              "options": [
+                "125.275",
+                "125.725",
+                "127.525"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "kind": "choice",
+          "q": "Which part of this clearance would you NOT have to read back?",
+          "options": [
+            "None — all of it must be read back",
+            "the squawk",
+            "the frequency"
+          ],
+          "answer": 0,
+          "explain": "Route, levels, constraints, squawk and frequency are all readback items."
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "type": "Final Boss",
+      "title": "Captain's Exam",
+      "icon": "🏆",
+      "goal": "Everything: airframe, engines, systems, aerodynamics, maintenance, emergencies",
+      "instruction": {
+        "en": "Final level. Pass the Captain's Exam!",
+        "ru": ""
+      },
+      "steps": [
+        {
+          "kind": "choice",
+          "q": "The pylon connects the…",
+          "options": [
+            "engine to the wing",
+            "wing to the fuselage",
+            "tail to the fin"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Which surface controls pitch?",
+          "options": [
+            "elevator",
+            "aileron",
+            "rudder"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "HPT drives the…",
+          "options": [
+            "HPC (N2 spool)",
+            "fan (N1 spool)",
+            "APU"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "EGT rising rapidly toward the limit during start:",
+          "options": [
+            "hot start — abort",
+            "hung start — wait",
+            "normal — continue"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Anti-skid prevents…",
+          "options": [
+            "wheel lock-up",
+            "engine surge",
+            "fuel imbalance"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "The RAT provides…",
+          "options": [
+            "emergency power",
+            "thrust",
+            "cabin air"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "A TRU converts…",
+          "options": [
+            "AC to DC",
+            "DC to AC",
+            "fuel to thrust"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Before using crossfeed for an imbalance, first rule out…",
+          "options": [
+            "a fuel leak",
+            "a hot start",
+            "a TCAS RA"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "TCAS RA vs ATC instruction:",
+          "options": [
+            "follow the RA",
+            "follow ATC",
+            "ask the passengers"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "V1 is the…",
+          "options": [
+            "maximum speed to reject the take-off",
+            "rotation speed",
+            "landing speed"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "“AOG” means…",
+          "options": [
+            "aircraft on ground, needs urgent parts",
+            "all operations good",
+            "autopilot off, go"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "choice",
+          "q": "Rapid decompression — first action:",
+          "options": [
+            "oxygen masks on",
+            "call the company",
+            "reduce cabin lights"
+          ],
+          "answer": 0
+        },
+        {
+          "kind": "gaps",
+          "text": "A flameout at altitude: the crew will try to ___ the engine.",
+          "answer": "relight"
+        },
+        {
+          "kind": "gaps",
+          "text": "Most airliners' main AC power is 115 V, ___ Hz.",
+          "answer": "400"
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Captain's Exam passed! 🏆",
+    "message": {
+      "en": "Dear Captain Dimasik,\nyou went all the way from the airframe to the Captain's Exam: engines, systems, avionics, aerodynamics, maintenance and emergencies — in English!\nI'm really proud of you. Blue skies, smooth landings and a happy New Year! ✈️❤️",
+      "ru": ""
+    },
+    "signature": "With love ❤️"
+  }
+}

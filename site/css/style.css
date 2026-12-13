@@ -281,3 +281,10 @@ span.spoiler, small.spoiler { display: inline-block; padding: 0 4px; }
 /* опечатка и ручной зачёт */
 .fb-typo { font-size: .95em; color: #6b5a2a; background: rgba(255, 214, 102, .25); border-radius: 8px; padding: 4px 8px; }
 .btn.accept { margin-top: 10px; width: 100%; font-size: 15px; }
+
+/* звания */
+.rank { margin: 14px auto 0; max-width: 420px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); border-radius: 16px; padding: 10px 14px; color: #fff; text-align: center; }
+.rank-title { font-size: 18px; }
+.rank-bar { height: 8px; border-radius: 6px; background: rgba(255,255,255,.15); margin: 8px 0 6px; overflow: hidden; }
+.rank-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent2), var(--accent)); border-radius: 6px; }
+.rank-next { font-size: 13px; opacity: .8; }

@@ -28,7 +28,7 @@ function dayMeta(n) {
   const unlockAt = zonedMidnight(date, cfg.timezone);
   return {
     n, date, unlockAt,
-    unlocked: DEBUG || now() >= unlockAt,
+    unlocked: DEBUG || !!meta?.allOpen || now() >= unlockAt,
     d: data.days.find((x) => x.day === n),
     isFinal: n === N,
   };
@@ -105,19 +105,38 @@ function renderHome() {
           type: 'button', class: 'sound-btn', 'aria-label': 'Звук',
           onclick: (e) => { const on = sfx.toggle(); e.currentTarget.textContent = on ? '🔔' : '🔕'; toast(on ? 'Звуки включены' : 'Звуки выключены'); },
         }, sfx.on ? '🔔' : '🔕')),
-      el('h1', {}, `Merry Christmas, ${name}!`, ' ', meta.emoji || '🎄'),
+      el('h1', {}, data.greeting || `Merry Christmas, ${name}!`, ' ', meta.emoji || '🎄'),
       el('div', { class: 'stats' },
         stat('⭐', `${t.stars}`, 'звёзд'),
         stat('🔥', store.streak(today()), 'дней подряд'),
-        stat('🎁', `${t.done}/${N}`, 'окошек'))),
+        stat('🎁', `${t.done}/${N}`, meta.allOpen ? 'уровней' : 'окошек')),
+      meta.ranks ? rankEl(t.stars) : null),
     DEBUG ? el('div', { class: 'debug' }, '🛠 Режим проверки: все окошки открыты, прогресс хранится отдельно. ',
       el('button', { type: 'button', class: 'btn ghost small-btn', onclick: (e) => { const b = e.currentTarget; if (b.dataset.sure) { store.reset(); renderHome(); toast('Прогресс сброшен'); } else { b.dataset.sure = '1'; b.textContent = 'Точно сбросить?'; } } }, 'Сбросить')) : null,
     el('div', { class: 'next', id: 'next' }),
     el('div', { class: 'grid' }, Array.from({ length: N }, (_, i) => doorEl(i + 1))),
     store.day(N).done ? el('button', { type: 'button', class: 'btn big', onclick: () => openSummary() }, '🏆 Мои итоги') : null,
-    el('footer', {}, 'Новое окошко открывается каждый день в 00:00 по московскому времени. Пропущенные окошки можно открыть позже.'),
+    el('footer', {}, meta.allOpen ? 'Все уровни открыты: проходи в любом порядке и возвращайся, чтобы набрать больше звёзд. Звание растёт вместе со звёздами.' : 'Новое окошко открывается каждый день в 00:00 по московскому времени. Пропущенные окошки можно открыть позже.'),
   ].filter(Boolean));
   tick();
+}
+
+// Игровые звания за звёзды (включается в config.json: "ranks": true)
+const RANKS = [
+  [0, '🎓', 'Cadet'], [0.15, '🛩️', 'Student Pilot'], [0.35, '🧭', 'Second Officer'],
+  [0.55, '👨‍✈️', 'First Officer'], [0.75, '✈️', 'Captain'], [0.92, '🏆', 'Chief Pilot'],
+];
+function rankEl(stars) {
+  const max = N * 3;
+  let i = 0;
+  while (i + 1 < RANKS.length && stars >= Math.ceil(RANKS[i + 1][0] * max)) i++;
+  const [, icon, title] = RANKS[i];
+  const next = RANKS[i + 1];
+  const need = next ? Math.ceil(next[0] * max) - stars : 0;
+  return el('div', { class: 'rank' },
+    el('div', { class: 'rank-title' }, `${icon} Rank: `, el('b', {}, title)),
+    el('div', { class: 'rank-bar' }, el('i', { style: `width:${Math.min(100, Math.round(stars / max * 100))}%` })),
+    el('div', { class: 'rank-next' }, next ? `До звания ${next[2]} ${next[1]} — ещё ${need} ⭐` : 'Высшее звание! 🎉'));
 }
 
 function stat(icon, val, label) {
@@ -136,7 +155,7 @@ function doorEl(n) {
   el('div', { class: 'inside' }, icon),
   el('div', { class: 'leaf' },
     el('span', { class: 'num' }, n),
-    el('span', { class: 'date' }, m.isFinal && m.date.endsWith('-12-31') ? `${fmtDate(m.date)} · New Year's Eve 🎆` : m.isFinal ? `${fmtDate(m.date)} · Final 🎆` : fmtDate(m.date)),
+    el('span', { class: 'date' }, meta.allOpen ? (m.isFinal ? 'Final 🏆' : `Level ${n}`) : m.isFinal && m.date.endsWith('-12-31') ? `${fmtDate(m.date)} · New Year's Eve 🎆` : m.isFinal ? `${fmtDate(m.date)} · Final 🎆` : fmtDate(m.date)),
     state === 'locked' ? el('span', { class: 'lock' }, '🔒', el('small', { class: 'cd', dataset: { n } }))
       : state === 'done' ? el('span', { class: 'stars' }, starStr(st.stars || 0))
         : el('span', { class: 'icon' }, icon)));
@@ -176,7 +195,7 @@ function tick() {
     for (let i = 1; i <= N; i++) { const m = dayMeta(i); if (!m.unlocked) { firstLocked = m; break; } }
     next.textContent = firstLocked
       ? `🎁 Окошко ${firstLocked.n} откроется через ${fmtLeft(firstLocked.unlockAt - now())}`
-      : '✨ Все окошки открыты!';
+      : (meta.allOpen ? '✈️ Все уровни открыты — выбирай любой!' : '✨ Все окошки открыты!');
   }
 }
 
@@ -223,7 +242,7 @@ function openDay(n) {
   const m = dayMeta(n);
   const d = m.d;
   showOverlay(n);
-  const body = overlayShell(`Day ${n} · ${fmtDate(m.date)}`);
+  const body = overlayShell(meta.allOpen ? `Level ${n} / ${N}` : `Day ${n} · ${fmtDate(m.date)}`);
   store.setDay(n, { opened: true });
   if (!d || !d.steps?.length) {
     body.append(el('div', { class: 'card center' }, el('div', { class: 'big-icon' }, '🎁'), el('p', {}, 'Задание скоро появится!')));
@@ -275,7 +294,7 @@ async function runDay(n) {
   const body = ov.querySelector('.ov-body');
   const ctx = {
     translations: !!data.translations, name: data.name || meta.name, studentId: meta.id,
-    day: n, dateLabel: fmtDate(m.date), dayTitle: d.title, store, stepIndex: 0,
+    day: n, dateLabel: meta.allOpen ? `Level ${n}` : fmtDate(m.date), dayTitle: d.title, store, stepIndex: 0,
   };
   let score = 0, max = 0, creative = false;
   const answers = { ...(store.day(n).answers || {}) };

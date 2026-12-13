@@ -46,6 +46,14 @@
       "theme": "runway",
       "emoji": "🛫",
       "start": "2026-12-13"
+    },
+    {
+      "id": "dimas-pro",
+      "name": "Dimasik · Challenge",
+      "theme": "runway",
+      "emoji": "🏆",
+      "allOpen": true,
+      "ranks": true
     }
   ]
 }
