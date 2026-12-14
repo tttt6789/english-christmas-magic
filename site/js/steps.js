@@ -121,7 +121,7 @@ function choiceQ(host, q, ctx) {
       card.append(
         q.say ? el('div', { class: 'reveal' }, '🎧 ', el('i', {}, q.say)) : null,
         feedback({ ok, explain: q.explain, correct, ru: q.ru, ctx }));
-      resolve({ score: ok ? 1 : 0, max: 1 });
+      resolve({ score: ok ? 1 : 0, max: 1, answer: ok ? q.options[i] : `${q.options[i]}   ✗ верно: ${ans}` });
     }
   });
 }

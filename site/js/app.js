@@ -1,5 +1,6 @@
 // Календарь ученика: окошки, замки, обратный отсчёт, прохождение дня, итоги.
 import { el, toast, fetchJSON, fmtLeft, confetti, clearConfetti, md, spoiler } from './util.js';
+import { sendResult, flush } from './sync.js';
 import { addDays, zonedMidnight, todayInTz, dayCount, fmtDate, parseNow } from './time.js';
 import { makeStore, starsFor } from './storage.js';
 import { sfx } from './sounds.js';
@@ -16,6 +17,7 @@ let cfg, meta, data, store, N;
 let clockShift = 0;
 let runToken = 0;
 let lastUnlocked = -1;
+let SYNC = false;
 let examTimer = null;
 
 const now = () => Date.now() + clockShift;
@@ -77,6 +79,23 @@ async function main() {
   data.days ||= [];
   N = dayCount(cfg.start, cfg.end);
   store = makeStore(id, DEBUG);
+  SYNC = !!cfg.resultsUrl && !DEBUG && !P.get('now');
+  if (SYNC) {
+    // Дни, пройденные до подключения таблицы (или без интернета), досылаем при открытии.
+    for (let i = 1; i <= N; i++) {
+      const st = store.day(i);
+      if (st.done && !st.synced) {
+        sendResult(cfg.resultsUrl, {
+          student: id, day: i, score: st.score, max: st.max, stars: st.stars, steps: [], answers: st.answers || {},
+          accepted: st.accepted || [], attempt: st.attempts || 1, backfill: true,
+          bestScore: st.score, bestMax: st.max, bestStars: st.stars, doneOn: st.doneOn,
+        });
+        store.setDay(i, { synced: true });
+      }
+    }
+    flush(cfg.resultsUrl);
+    addEventListener('online', () => flush(cfg.resultsUrl));
+  }
   document.body.classList.add('theme-' + (meta.theme || 'evergreen'));
   document.title = `${data.name || meta.name} · English Christmas Magic`;
   renderHome();
@@ -297,6 +316,7 @@ async function runDay(n) {
     day: n, dateLabel: meta.allOpen ? `Level ${n}` : fmtDate(m.date), dayTitle: d.title, store, stepIndex: 0,
   };
   let score = 0, max = 0, creative = false;
+  const stepRes = [];
   const answers = { ...(store.day(n).answers || {}) };
   if (d.timer) startTimer(d.timer);
   const prog = el('div', { class: 'prog' }, d.steps.map(() => el('i')));
@@ -310,6 +330,7 @@ async function runDay(n) {
     const r = await runStep(host, d.steps[i], ctx);
     if (my !== runToken) return;
     score += r.score || 0; max += r.max || 0;
+    stepRes[i] = [r.score || 0, r.max || 0];
     if (r.creative) creative = true;
     if (r.answer != null) answers[i] = r.answer;
     prog.children[i].classList.replace('cur', 'done');
@@ -328,6 +349,16 @@ async function runDay(n) {
     doneOn: prev.doneOn || today(),
   });
   store.markActivity(today());
+  if (SYNC) {
+    const best = store.day(n);
+    sendResult(cfg.resultsUrl, {
+      student: meta.id, day: n, score, max, stars, steps: stepRes, answers,
+      accepted: ctx.accepted || [], attempt: (prev.attempts || 0) + 1,
+      bestScore: best.score, bestMax: best.max, bestStars: best.stars, doneOn: best.doneOn,
+    });
+    store.setDay(n, { synced: true });
+  }
+  store.setDay(n, { attempts: (prev.attempts || 0) + 1 });
   stopTimer();
   document.getElementById('exam-timer')?.remove();
   if (m.isFinal) renderSummary(body, { stars, score, max, final: true });
